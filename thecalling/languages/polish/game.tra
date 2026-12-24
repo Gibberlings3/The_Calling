@@ -6,51 +6,58 @@
 /////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
 /////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
 
-@102 = ~Perły złożone są z warstw aragonitu odkładającego się wokół ziarenka piasku czy innych drażniących zanieczyszczeń, które utkną w muszlach ostryg lub innych małży. Powstały w ten sposób klejnot posiada bogaty, głęboki poblask. Większość występujących w krainach pereł jest koloru białego, ale zdarzają się też rzadsze odmiany, tęczowe czy czarne. Ta właśnie jest barwy czarnej, cenionej szczególnie przez mistrzów poznania, za swoje unikalne magiczne właściwości.~
-  @103 = ~Górnik Sal~
-  @104 = ~Górnik James~
-  @105 = ~Gracja~
-  @106 = ~Narzędzie wróżebne~
-  @107 = ~Irysa Zgodna~
-  @108 = ~Largo Zgodny~
-  @109 = ~Magiczny proszek~
-  @110 = ~Thalantyr poprosił o dostarczenie tego proszku do Taeroma Fuiruima. Po dosypaniu go do swojej kuźni, Taerom będzie w stanie w jej ogniu zniszczyć bransolety.~
-  @111 = ~Cyrkon jest brązowawym kryształem, występującym w skałach wulkanicznych. Znajduje często zastosowanie w narzędziach wróżebnych. Zazwyczaj nabiera jasnobłękitny odcień podczas podgrzewania i szlifowania (zazwyczaj w fasety).~
-  @112 = ~Ruda Taeroma~
-  @113 = ~To ruda zebrana dla Taeroma w Kopalniach Nashkel przez Melicampa i Grację.~
-  @114 = ~Przeklęte bransolety~
-  @115 = ~To te, wreszcie odnalezione bransolety odpowiadają za przekleństwo Melicampa. Pomimo ich niezwykłego i interesującego charakteru Thalantyr uznał, że ryzyko płynące z ich zatrzymania, przewyższa wiedzę, którą można zdobyć podczas ich dalszych badań.
+// @102 mirrors the description of the black pearls from the Balduran's Seatower mod, @547 there, minus the last sentence from BST
+@102 = ~Perła składa się z warstw aragonitu, powoli nakładanych na ziarnko piasku lub inny podobny obiekt, który dostanie się do środka muszli ostrygi lub innych mięczaków. Powstały w ten sposób klejnot ma głęboki połysk. Większość pereł jest biała, jednak występują również dużo rzadsze odmiany czarne i tęczowe. Ta właśnie jest barwy czarnej, cenionej szczególnie przez mistrzów poznania, za swoje unikalne magiczne właściwości.~
+@103 = ~Górnik Sal~
+@104 = ~Górnik James~
+@105 = ~Gracja~
+@106 = ~Narzędzie wróżebne~
+@107 = ~Irysa Zgodna~
+@108 = ~Largo Zgodny~
+@109 = ~Magiczny proszek~
+@110 = ~Thalantyr poprosił o dostarczenie tego proszku do Taeroma Fuiruima. Po dosypaniu go do paleniska w swojej kuźni, Taerom będzie w stanie w jego ogniu zniszczyć bransolety.~
+@111 = ~Cyrkon jest brązowawym kryształem, występującym w skałach wulkanicznych. Zazwyczaj nabiera jasnobłękitny odcień podczas podgrzewania i szlifowania (zazwyczaj w fasety).~
+@112 = ~Ruda Taeroma~
+@113 = ~To ruda zebrana dla Taeroma w Kopalniach Nashkel przez Melicampa i Grację.~
+@114 = ~Przeklęte bransolety~
+@115 = ~To te – wreszcie odnalezione – bransolety odpowiadają za przekleństwo Melicampa. Pomimo ich niezwykłej i interesującej natury Thalantyr uznał, że ryzyko płynące z ich zatrzymania, przewyższa wiedzę, którą można zdobyć podczas ich dalszych badań.
 
-Ponieważ nierozsądnie byłoby próbować ich używać, Thalantyr zaczarował je, by były zbyt małe, by je nosić.~
-  @116 = ~Uszkodzony kawałek pergaminu~
-  @117 = ~Wygląda na to, że ten poprzypalany na brzegach pergamin został wyrwany z jakiejś księgi. Tylko niewielką jego część wciąż da się odczytać:
+Ponieważ nierozsądnie byłoby próbować ich używać, Thalantyr zaczarował je, by były zbyt małe do noszenia.~
+@116 = ~Uszkodzony kawałek pergaminu~
+@117 = ~Wygląda na to, że ten poprzypalany na brzegach pergamin został wyrwany z jakiejś księgi. Tylko niewielką jego część wciąż da się odczytać:
 
-Prawie każdy kryształ może być użyty do sztuki wróżenia, jeśli tylko odpowiednio się go przygotuje. Niektóre jednak mają do tego naturalne predyspozycje. Częstym błędem osób studiujących magię jest przekonanie, że drogie, trudne do zdobycia klejnoty są nieodzownym składnikiem zaklęć, podczas gdy często wystarczy im zwykła cyrkonia. Nawet przy prawidłowo skonstruowanym urządzeniu wyniki wróżenia są często niejasne, co sprawia, że jest to szczególnie trudna do studiowania gałąź magii.~
-  @118 = ~Taerom Fuiruim zbudował to urządzenie na zamówienie Thalantyra. Czarodziej zamierza dzięki niemu odnaleźć bransolety, które ściągnęły przekleństwo na Melicampa. W centralnej części urządzenia widoczne są trzy oprawy na kamienie szlachetne.~
-  @119 = ~Amulet ochrony przed kwasem~
-  @120 = ~Kwas, gdy tylko jest dostępny, stanowi skuteczną broń przeciw magom, często przerywając rzucane przez nich czary. Sinosta, pomniejszy mag z Waterdeep, zaprojektował ten amulet, aby uchronić się przed działaniem kwasu. Niestety amulet nie zdążył mu pomóc, gdyż Sinosta został zamordowany w ciemnej alejce po tym, jak naraził się lokalnej gildii złodziei.
-
-PARAMETRY:
-
-+25% do odporności na kwas~
-  @121 = ~Amulet dławienia~
-  @122 = ~Ten pozornie niewinny naszyjnik po założeniu zaciska się wokół szyi. Oddychanie w nim jest wciąż możliwe, ale skomplikowane inkantacje konieczne do rzucania czarów już nie. Amuletów dławienia używano nie tylko w ramach żartów między studentami magii, ale także jako narzędzia ułatwiającego zabójstwa potężnych czarodziejów.
+Prawie każdy kryształ może być użyty do sztuki wróżenia, jeśli tylko odpowiednio się go przygotuje. Niektóre jednak mają do tego naturalne predyspozycje. Częstym błędem osób studiujących magię jest przekonanie, że drogie, trudne do zdobycia klejnoty są nieodzownym składnikiem zaklęć, podczas gdy często wystarczy im zwykły cyrkon. Nawet przy prawidłowo skonstruowanym urządzeniu wyniki wróżenia są często niejasne, co sprawia, że jest to szczególnie trudna do studiowania gałąź magii.~
+@118 = ~Taerom Fuiruim zbudował to urządzenie na zamówienie Thalantyra. Czarodziej zamierza dzięki niemu odnaleźć bransolety, które ściągnęły przekleństwo na Melicampa. W środkowej części urządzenia widoczne są trzy oprawy na kamienie szlachetne.~
+@119 = ~Amulet ochrony przed kwasem~
+@120 = ~Kwas – gdy tylko jest dostępny – stanowi skuteczną broń przeciw magom, często przerywając rzucane przez nich czary. Sinosta, pomniejszy mag z Waterdeep, zaprojektował ten amulet, aby uchronić się przed działaniem kwasu. Niestety amulet nie zdążył mu pomóc, gdyż Sinosta został zamordowany w ciemnej alejce po tym, jak naraził się lokalnej gildii złodziei.
 
 PARAMETRY:
 
-Uniemożliwia rzucanie czarów~
-  @123 = ~Amulet durnia~
-  @124 = ~Takie amulety są bardzo popularne wśród pozbawionych skrupułów kupców. Te przedmioty wydają się ozdobnymi, drogimi naszyjnikami i często są wręczane jako prezenty potencjalnym klientom lub rywalom w interesach. Zostały zaprojektowane jedynie po to, by przytępić rozum ofiary, ale w niezbyt zauważalny sposób. Umożliwia to kupcowi uzyskanie i wykorzystanie przewagi podczas skomplikowanych negocjacji.
+Specjalne:
+ +25% do odporności na kwas~
+@121 = ~Amulet dławienia~
+@122 = ~Ten pozornie niewinny naszyjnik po założeniu zaciska się wokół szyi. Oddychanie w nim jest wciąż możliwe, ale skomplikowane inkantacje konieczne do rzucania czarów już nie. Amuletów dławienia używano nie tylko w ramach żartów między studentami magii, ale także jako narzędzia ułatwiającego zabójstwa potężnych czarodziejów.
 
 PARAMETRY:
 
-Po założeniu obniża o dwa Inteligencję, Mądrość i Charyzmę~
-  @125 = ~Czarna perła~
-  @126 = ~Biała perła~
-@127 = ~Niewyłuskana czarna perła~
+Specjalne:
+ Uniemożliwia rzucanie czarów
+ Można zdjąć jedynie po rzuceniu czaru Zdjęcie klątwy~
+@123 = ~Amulet durnia~
+@124 = ~Takie amulety są bardzo popularne wśród pozbawionych skrupułów kupców. Te przedmioty wydają się ozdobnymi, drogimi naszyjnikami i często są wręczane jako prezenty potencjalnym klientom lub rywalom w interesach. Zostały zaprojektowane jedynie po to, by przytępić rozum ofiary, ale w niezbyt zauważalny sposób. Umożliwia to kupcowi uzyskanie i wykorzystanie przewagi podczas skomplikowanych negocjacji.
+
+PARAMETRY:
+
+Specjalne:
+ Po założeniu obniża o dwa Inteligencję, Mądrość i Charyzmę
+ Można zdjąć jedynie po rzuceniu czaru Zdjęcie klątwy~
+@125 = ~Czarna perła~
+@126 = ~Biała perła~
+@127 = ~Czarna perła w muszli~ // Black pearl from Balduran's Seatower, @546 in that mod
+
 
 @1000 = ~Dobrze. Naprawdę dopisało ci szczęście, że nie zachowałeś skrzydeł zamiast ramion. Zawsze byłeś kurzym móżdżkiem, ale przypuszczam, że to bez znaczenia.~
-@1001 = ~Musimy się postarać, odnaleźć te bransolety, zanim ściągną przekleństwo na kolejną biedną duszę. <CHARNAME>, będę potrzebował każdej dostępnej pomocy, a ty parasz się przecież magią. Pomożesz mi?~
+@1001 = ~Musimy się postarać, odnaleźć te bransolety, nim ściągną przekleństwo na kolejną biedną duszę. <CHARNAME>, będę potrzebował każdej dostępnej pomocy, a ty parasz się przecież magią. Pomożesz mi?~
 @1002 = ~Oczywiście, że pomogę.~
 @1003 = ~Czego ode mnie oczekujesz?~
 @1004 = ~Mam lepsze pomysły na spędzanie wolnego czasu.~
@@ -67,7 +74,7 @@ Po założeniu obniża o dwa Inteligencję, Mądrość i Charyzmę~
 @1015 = ~Tak, cóż... czegoś dziwniejszego, niż gdakanie.~
 @1016 = ~Teraz, <CHARNAME>, będę potrzebował twojej pomocy przy zasileniu urządzenia. Użyjemy do tego trzech różnych kamieni szlachetnych.~
 @1017 = ~Zostawię twojemu osądowi, które klejnoty najlepiej się nadadzą do wróżenia.~
-@1018 = ~Skąd będę wiedział, który kamień zadziała?~ ~Skąd będę wiedziała, który kamień zadziała?~
+@1018 = ~Skąd będę wiedzieć, który kamień zadziała?~
 @1019 = ~Gdzie mam zacząć poszukiwania?~
 @1020 = ~Masz jakieś preferencje?~
 @1021 = ~Dobrze, wrócę z kamieniami.~
@@ -76,16 +83,16 @@ Po założeniu obniża o dwa Inteligencję, Mądrość i Charyzmę~
 @1024 = ~Samo zniszczenie ich powinno być proste, ale ich lokalizacja to palący problem. Jeśli są już gdzieś daleko, to niewiele możemy zrobić.~
 @1025 = ~Jeśli ktoś inny je odnalazł, to to też na pewno nam nie pomoże.~
 @1026 = ~Nie mogę obiecać ci żadnej nagrody pieniężnej, ale dzięki nietypowej naturze magii zawartej w bransoletach, będziesz mieć szansę nauczenia się rzeczy, których na pewno nie dane ci było dotąd poznać.~
-@1027 = ~Pomogę, choćby po to, żeby podnieść moje umiejętności.~
+@1027 = ~Pomogę, choćby po to, by podnieść moje umiejętności.~
 @1028 = ~Nie ma pieniędzy, nie ma pomocy. Idę stąd.~
 @1029 = ~Każdy zadziała, choć niektóre nadają się do wróżenia bardziej niż inne i znacznie ułatwią pozostałą część zadania. <CHARNAME>, do ciebie należy ustalenie, które to kamienie.~
 @1030 = ~Nie wygłupiaj się, kamienie szlachetne są wszędzie. Po prostu bądź uważny podczas swoich podróży.~ ~Nie wygłupiaj się, kamienie szlachetne są wszędzie. Po prostu bądź uważna podczas swoich podróży.~
 @1031 = ~Czarne perły nadają się świetnie do narzędzi wróżebnych. Doceniają je też siriny. Poza tym będziesz musiał przeprowadzić własne badania.~ ~Czarne perły nadają się świetnie do narzędzi wróżebnych. Doceniają je też siriny. Poza tym będziesz musiała przeprowadzić własne badania.~
 @1032 = ~A więc powodzenia w twoim zadaniu. Miłego dnia.~
-//@1033 = ~<CHARNAME>, witaj z powrotem. Jakieś postępy?~
-//@1034 = ~Jeszcze nie. Mogę tymczasem obejrzeć twoje towary?~
+//@1033 = ~Welcome back, <CHARNAME>. Any progress?~
+//@1034 = ~Not yet. In the meantime, can I see your wares?~
 @1035 = ~Mam kilka kamieni do narzędzia wróżebnego.~
-//@1036 = ~Żadnych wyników, póki co.~
+//@1036 = ~Nothing to report yet.~
 @1037 = ~Którego kamienia chciałbyś użyć?~ ~Którego kamienia chciałabyś użyć?~
 @1038 = ~Właściwie to poszukam jeszcze trochę i wtedy wrócę.~
 @1039 = ~Zmieniłem zdanie. Mogę zamiast tego obejrzeć twoje towary?~ ~Zmieniłam zdanie. Mogę zamiast tego obejrzeć twoje towary?~
@@ -98,7 +105,7 @@ Po założeniu obniża o dwa Inteligencję, Mądrość i Charyzmę~
 @1046 = ~Na razie to wszystko.~
 @1047 = ~Nie, nie mam. Ale skoro już tu jestem, to może obejrzę twoje towary?~
 @1048 = ~I tak oto dokonałeś wyboru; mamy wszystkie trzy.~ ~I tak oto dokonałaś wyboru; mamy wszystkie trzy.~
-@1049 = ~Nie wydaje mi się, żebyś włożył w swój wybór jakąś głębszą myśl, ale stało się.~ ~Nie wydaje mi się, żebyś włożyła w swój wybór jakąś głębszą myśl, ale stało się.~
+@1049 = ~Nie wydaje mi się, byś włożył w swój wybór jakąś głębszą myśl, ale stało się.~ ~Nie wydaje mi się, byś włożyła w swój wybór jakąś głębszą myśl, ale stało się.~
 @1050 = ~Mogłeś się bardziej postarać... o wiele bardziej... ale jakoś przez to przebrniemy.~ ~Mogłaś się bardziej postarać... o wiele bardziej... ale jakoś przez to przebrniemy.~
 @1051 = ~W sumie dokonałeś solidnych wyborów.~ ~W sumie dokonałaś solidnych wyborów.~
 @1052 = ~Kilka doskonałych decyzji. <CHARNAME>, myślę, że nie będziemy mieć żadnych problemów z wróżeniem.~
@@ -126,7 +133,7 @@ Po założeniu obniża o dwa Inteligencję, Mądrość i Charyzmę~
 @1074 = ~Te perły są piękne, ale nie możesz dzięki nim pomóc osobom w potrzebie, prawda?~
 @1075 = ~Wiesz, jak wiele dobrego dla was zrobiliśmy. Nie możesz w zamian pomóc nam?~
 @1076 = ~Na pewno znajdziemy rozwiązanie korzystne dla obu stron.~
-@1077 = ~Ta cenna perła należała do skarbów Świątyni, więc jest nam bardzo miło, że postanowiłeś nam ją oddać.~
+@1077 = ~Ta cenna perła należała do skarbów Świątyni, więc jest nam bardzo miło, że postanowiliście nam ją oddać.~
 @1078 = ~Podczas naszych podróży znaleźliśmy kolejną czarną perłę. Chcielibyśmy złożyć ją w darze dla Świątyni w zamian za tę, którą dostaliśmy od ciebie.~
 @1079 = ~Nie sądzę! Nie zamierzam wymieniać pereł na złoto jak jakiś pospolity sklepikarz.~
 @1080 = ~Myślę, że datek w wysokości... pięciuset sztuk złota wyrównałby tę stratę.~
@@ -141,11 +148,11 @@ Po założeniu obniża o dwa Inteligencję, Mądrość i Charyzmę~
 @1089 = ~Słyszę od mieszkańców miasteczka same dobre rzeczy o waszych wyczynach.~
 @1090 = ~A więc weźcie perłę z błogosławieństwem Pana Poranka. Będzie to strata dla Świątyni, ale perła lepiej się przysłuży dobru w waszych rękach, niż w świątynnej gablocie.~
 @1091 = ~Thalantyrowi, mieszkańcowi Wysokiego Żywopłotu? A co robicie wraz z nim?~
-@1092 = ~Jego uczeń uległ przekleństwu i staramy się odnaleźć i zniszczyć przedmiot, który na niego ściągnął tę biedę.~
+@1092 = ~Jego uczeń uległ przekleństwu, a my staramy się odnaleźć i zniszczyć przedmiot, który wpędził go w te kłopoty.~
 @1093 = ~To sprawa między nami a Thalantyrem.~
 @1094 = ~Thalantyr chciałby zbudować urządzenie wróżebne.~
-@1095 = ~Znam i Thalantyra i waszą drużynę.~
-@1096 = ~Nie mogę odstąpić daru dla Lathandera, dopóki się nie dowiem, jak zostanie wykorzystany.~
+@1095 = ~Znam i Thalantyra, i waszą drużynę.~
+@1096 = ~Nie mogę odstąpić daru dla Lathandera, póki się nie dowiem, jak zostanie wykorzystany.~
 @1097 = ~Dobrze znam Thalantyra, ale o was wiem niewiele. Może porozmawiamy o tym, gdy poznam was trochę lepiej.~
 @1098 = ~Póki co muszę wam odmówić. Życzę miłego dnia.~
 @1099 = ~Niech będzie.~
@@ -166,7 +173,7 @@ Po założeniu obniża o dwa Inteligencję, Mądrość i Charyzmę~
 @1114 = ~Powoli, Melicampie. Powiedz, o co chodzi.~
 @1115 = ~Przestań bełkotać!~
 @1116 = ~*gdak*~
-@1117 = ~Po rozmowie z Gracją zszedłem *gdak* tutaj, żeby zebrać resztę rudy dla Taeroma.~
+@1117 = ~Po rozmowie z Gracją zszedłem *gdak* tutaj, by zebrać resztę rudy dla Taeroma.~
 @1118 = ~Osaczyły mnie *gdak* koboldy. Walczyłem z nimi, ale... cóż... *gdak*~
 @1119 = ~Część mojej magii, hmm... jakby... *gdak*... rykoszetowała.~
 @1120 = ~Ci dwaj górnicy wpadli *gdak* w ten podmuch i chyba *gdak* coś jest nie tak z ich pamięcią.~
@@ -178,19 +185,19 @@ Po założeniu obniża o dwa Inteligencję, Mądrość i Charyzmę~
 @1126 = ~Kim jesteś?~
 @1127 = ~Hę?~
 @1128 = ~Spotkamy się *gdak* w Wysokim Żywopłocie, gdy tylko to załatwię.~
-@1129 = ~Ta, łatwo wam *gdak* mówić. Jakoś nie słyszę, żebyście gdakali.~
+@1129 = ~Ta, łatwo wam *gdak* mówić. Jakoś nie słyszę, byście gdakali.~
 @1130 = ~Utrata pamięci to nie aż taki wielki problem, może nawet sama ustąpić.~
 @1131 = ~Ale ja czuję się paskudnie, przecież nie mogę ich tak zostawić. Może moglibyśmy trochę odświeżyć ich pamięć...~
 @1132 = ~Może inni górnicy będą mogli jakoś tu pomóc. Popytajcie ich, a może dowiemy się czegoś o tej dwójce.~
 @1133 = ~Ciężko to nazwać planem, ale spróbujemy.~
 @1134 = ~Porozmawiamy z innymi górnikami i wrócimy.~
-@1135 = ~Zostanę tutaj i dopilnuję, żeby ci dwaj gdzieś nie powędrowali.~
+@1135 = ~Zostanę tutaj i dopilnuję, by ci dwaj gdzieś nie powędrowali.~
 @1136 = ~Jak się tu znalazłem?~
 @1137 = ~Jak to się robi?~
 @1138 = ~Gdzie jest ten zaprzęg z wołami?~
 @1139 = ~Co to za piękny dom?~
 @1140 = ~Dokąd prowadzi ta droga?~
-@1141 = ~Mam rację? ...czy nie mam?~
+@1141 = ~Mam rację? ... czy nie mam?~
 @1142 = ~Wiesz coś może o Salu lub Jamesie? Obaj stracili pamięć.~
 @1143 = ~Nie mogę wam pomóc.~
 @1144 = ~Wybaczcie, ale ja nic o niczym nie wiem.~
@@ -205,7 +212,7 @@ Po założeniu obniża o dwa Inteligencję, Mądrość i Charyzmę~
 @1153 = ~Hej, Sal, pamiętasz swoich synków bliźniaków? Boba i Neda?~
 @1154 = ~Hej, Sal, pamiętasz swoich synków bliźniaków? Boba i Teda?~
 @1155 = ~Hej, Sal, pamiętasz swoich synków bliźniaków? Roba i Neda?~
-@1156 = ~Hej, Sal, pamiętasz swoich synków bliźniaków? Roba i Ted?~
+@1156 = ~Hej, Sal, pamiętasz swoich synków bliźniaków? Roba i Teda?~
 @1157 = ~Czuję, jakby rozwiewała się mgła... tak, moi chłopcy... Zaraz, co?~
 @1158 = ~Rob i Ned! Natychmiast muszę się z nimi zobaczyć.~
 @1159 = ~Czuję, jakby rozwiewała się mgła... tak, moi chłopcy...~
@@ -228,26 +235,26 @@ Po założeniu obniża o dwa Inteligencję, Mądrość i Charyzmę~
 @1176 = ~Hej, to *gdak* działa! Żebyśmy jeszcze tylko znaleźli *gdak* coś dla tego drugiego...~
 @1177 = ~Jestem pewien, że ktoś *gdak*, gdzieś tutaj musi coś wiedzieć. Pytajcie dalej.~
 @1178 = ~Uff, naprawdę uratowaliście mi *gdak* kuper.~
-@1179 = ~Ruszam do *gdak* Thalantyra, zanim coś jeszcze się tu wydarzy. Zabierzcie tę rudę *gdak* do Taeroma, proszę.~
+@1179 = ~Ruszam do *gdak* Thalantyra, nim coś jeszcze się tu wydarzy. Zabierzcie tę rudę *gdak* do Taeroma, proszę.~
 @1180 = ~Thalantyr chciałby ci zlecić wykonanie urządzenia wróżebnego. Przynieśliśmy rudę potrzebną do tego zadania.~
 @1181 = ~Tak, Thalantyr przesłał mi instrukcje i wspomniał, że młody Melicamp pokaże się tu z rudą.~
 @1182 = ~Zgaduję, ze skoro tu jesteście, to Melicamp sobie odpuścił. Czyżby się... hm... znowu wkurzył?~
-@1183 = ~Dajcie mi, powiedzmy, ze dwa dni i będę miał tę rzecz gotową dla Thalantyra.~
+@1183 = ~Dajcie mi, powiedzmy, ze dwa dni i będę miał to urządzenie gotowe dla Thalantyra.~
 @1184 = ~Nie, jeszcze nie. Dajcie mi trochę więcej czasu.~
 @1185 = ~Witajcie. Mam już gotowe to urządzenie dla Thalantyra. Zapłacił z góry, więc możecie to śmiało do niego zabrać. I pozdrówcie go ode mnie.~
 @1186 = ~Dziękujemy, Taeromie. Tak zrobimy.~
 @1187 = ~Dzięki. Skoro już tu jesteśmy, to możemy obejrzeć twoje towary?~
 @1188 = ~Chcieliśmy tylko sprawdzić, czy masz już gotowy ten projekt dla Thalantyra.~
 @1189 = ~Witajcie z powrotem. Widzę, że przynieśliście też dzieło Taeroma.~
-@1190 = ~Przygotowałem już klejnoty, więc zostało nam tylko umieścić je w oprawach...~
+@1190 = ~Przygotowałem już klejnoty, zostało nam zatem tylko umieścić je w oprawach...~
 @1191 = ~I gotowe! Zaczynamy?~
 @1192 = ~Mistrzu Thalantyrze, *gdak* wróciłem.~
-@1193 = ~Co cię zatrzymało tak długo, Melicampie?~
+@1193 = ~Dlaczego tak długo ci to zajęło, Melicampie?~
 @1194 = ~Drobne *gdak* komplikacje, ale nic wielkiego. Oto twoje nowe *gdak* urządzenie od Taeroma.~
 @1195 = ~Tak, nie krępuj się.~
 @1196 = ~Jak dokładnie to będzie działało?~
-@1197 = ~Sztuka wróżenia jest, nawet w idealnych warunkach, dość niedokładna. Ale jako mistrz poznania już o tym wiesz, prawda?~ ~Sztuka wróżenia jest, nawet w idealnych warunkach, dość niedokładna. Ale jako mistrzyni poznania już o tym wiesz, prawda?~
-@1198 = ~Sztuka wróżenia jest, nawet w idealnych warunkach, dość niedokładna.~
+@1197 = ~Sztuka wróżenia jest – nawet w idealnych warunkach – dość niedokładna. Ale jako mistrz poznania już o tym wiesz, prawda?~ ~Sztuka wróżenia jest – nawet w idealnych warunkach – dość niedokładna. Ale jako mistrzyni poznania już o tym wiesz, prawda?~
+@1198 = ~Sztuka wróżenia jest – nawet w idealnych warunkach – dość niedokładna.~
 @1199 = ~Wiele będzie zależeć od magicznych komponentów, których użyliśmy do zasilenia urządzenia. Twój dobór kamieni szlachetnych będzie miał decydujący wpływ.~
 @1200 = ~Wobec tego zaczynajmy.~
 @1201 = ~I jak to mówią, to by było na tyle.~
@@ -263,10 +270,10 @@ Po założeniu obniża o dwa Inteligencję, Mądrość i Charyzmę~
 @1211 = ~A teraz ruszajcie i wróćcie z bransoletami.~
 @1212 = ~Proszę podróżnicy, musicie mi pomóc.~
 @1213 = ~Moja żona, Irysa znalazła te bransolety i przemieniła się w wiewiórkę!~
-@1214 = ~Już sam nie wiem co począć!~
+@1214 = ~Już sam nie wiem, co począć!~
 @1215 = ~Uspokój się. Jesteśmy w Gullykin właśnie z powodu tych bransolet.~
 @1216 = ~Oczywiście, że możemy pomóc. Za odpowiednią cenę.~
-@1217 = ~Wygląda na to, że odnaleźliśmy przeklęte bransolety.~
+@1217 = ~Wygląda na to, że odnaleźliśmy te przeklęte bransolety.~
 @1218 = ~Jestem tylko biednym niziołkiem, ale oddam nawet i tę garść złota, którą mam, całe czterdzieści monet, byście tylko uratowali moją żonę.~
 @1219 = ~Wybacz, ale to będzie cię kosztowało więcej.~
 @1220 = ~Po czterdzieści sztuk złota nawet nie opłaca się schylać. Przestań karzełku, i tak ci pomożemy. Zachowaj swoje złoto.~
@@ -276,7 +283,7 @@ Po założeniu obniża o dwa Inteligencję, Mądrość i Charyzmę~
 @1224 = ~Weźcie, weźcie!~
 @1225 = ~Proszę... co możecie zrobić?~
 @1226 = ~Pewien mag spod Beregostu szuka tych bransolet. Musicie udać się do Wysokiego Żywopłotu.~
-@1227 = ~Pomożemy wam, ale musicie się udać do Wysokiego Żywopłotu, na zachód od Beregostu i spotkać się z magiem Thalantyrem.~
+@1227 = ~Pomożemy wam, ale musicie się udać do Wysokiego Żywopłotu, na zachód od Beregostu i spotkać z magiem Thalantyrem.~
 @1228 = ~Z magiem? A nie z kapłanem? Alvanhendar z naszej wioski zajmował się takimi sprawami w przeszłości.~
 @1229 = ~Te bransolety obłożono wyjątkową klątwą. Alvanhendar może ją nawet zdjąć, ale bransolety wtedy znikną.~
 @1230 = ~Alvanhendar nie będzie w stanie ci pomóc.~
@@ -285,7 +292,7 @@ Po założeniu obniża o dwa Inteligencję, Mądrość i Charyzmę~
 @1233 = ~Przeniosą się na inną zupełnie niewinną osobę tak, jak przeniosły się na twoją żonę.~
 @1234 = ~Zapewne masz rację. Udaj się więc do świątyni.~
 @1235 = ~Zaufaj nam, będzie bezpieczniej udać się do Thalantyra.~
-@1236 = ~O tym nie pomyślałem. Tak, nie chciałbym, żeby ktoś inny musiał przez to przechodzić.~
+@1236 = ~O tym nie pomyślałem. Tak, nie chciałbym, by ktoś inny musiał przez to przechodzić.~
 @1237 = ~Wobec tego spotkamy się w Wysokim Żywopłocie.~
 @1238 = ~Skąd ta pewność?~
 @1239 = ~Nie wędrowalibyśmy przez pół Wybrzeża Mieczy z jakiegoś błahego powodu. Zaufaj nam.~
@@ -296,7 +303,7 @@ Po założeniu obniża o dwa Inteligencję, Mądrość i Charyzmę~
 @1244 = ~Dotarliśmy bezpiecznie.~
 @1245 = ~Dobrze, <CHARNAME>, miałem nadzieję, że wkrótce się pojawisz.~
 @1246 = ~Podczas, gdy wy zajmowaliście się sprowadzeniem państwa Zgodnych, razem z Melicampem przeprowadziliśmy pewne badania.~
-@1247 = ~Wydaje nam się, że znaleźliśmy *gdak* sposób na zdjęcie bransolet, po którym znowu nie znikną.~
+@1247 = ~Wydaje nam się, że znaleźliśmy *gdak* sposób na zdjęcie bransolet, po którym nie znikną ponownie.~
 @1248 = ~Ale zaklęcie wymaga zaangażowania trójki magów, więc będziemy potrzebować twojej pomocy. Panie Zgodny, czy pan i pana żona jesteście gotowi?~
 @1249 = ~Tak, jak to tylko możliwe, jak mniemam.~
 @1250 = ~Dobrze, wobec tego zaczynajmy.~
@@ -312,8 +319,8 @@ Po założeniu obniża o dwa Inteligencję, Mądrość i Charyzmę~
 @1260 = ~Destius ennui *gdak* fristias!~
 @1261 = ~Bebeshia kikirt lalaji!~
 @1262 = ~Kukuty *gdak* nenerzuo poposh!~
-@1263 = ~Lopitaph heuroz zampe!~
-@1264 = ~Ephestues solidar *gdak* rillan!~
+@1263 = ~Lopitaf heuroz zampe!~
+@1264 = ~Efestues solidar *gdak* rillan!~
 @1265 = ~Nozika abersto omerth!~
 @1266 = ~Amari estus culirn!~
 @1267 = ~Gharmas huegas inferita!~
@@ -335,8 +342,8 @@ Po założeniu obniża o dwa Inteligencję, Mądrość i Charyzmę~
 @1283 = ~Dobra robota, dobra robota. Czy wszystko w porządku, pani Zgodna?~
 @1284 = ~Tak, dziękuję wam! Tylko mam straszną ochotę na orzeszki...~
 @1285 = ~To może *gdak* utrzymywać się przez dłuższy czas.~
-@1286 = ~No i w końcu mamy te bransolety! Pozwólcie, że poddam je drobnej korekcie, żeby nie dało się ich już więcej założyć.~
-@1287 = ~<CHARNAME>, dzięki temu proszkowi, Taerom będzie mógł rozgrzać swoje palenisko tak, żeby je ostatecznie zniszczyć.~
+@1286 = ~No i w końcu mamy te bransolety! Pozwólcie, że poddam je drobnej korekcie, by nie dało się ich już więcej założyć.~
+@1287 = ~<CHARNAME>, dzięki temu proszkowi, Taerom będzie mógł rozgrzać swoje palenisko tak, by je ostatecznie zniszczyć.~
 @1288 = ~Dziękuję za twoją pomoc.~
 @1289 = ~Thalantyr przysłał nas, byśmy zniszczyli w twojej kuźni te bransolety.~
 @1290 = ~No co on? Przecież wie, że to tylko zwykła kuźnia.~
@@ -348,18 +355,18 @@ Po założeniu obniża o dwa Inteligencję, Mądrość i Charyzmę~
 @1296 = ~Jeśli nie chcesz ryzykować, po prostu rozrzucimy resztki na węglach i pozwolimy im się wypalić.~
 @1297 = ~Włożyliśmy sporo pracy w to, by móc je zniszczyć. Nie zaryzykujemy wykucia kolejnego przeklętego przedmiotu.~
 @1298 = ~A co mógłbyś zrobić?~
-@1299 = ~Nie, zniszcz je. Nic dobrego nie może z nich powstać, choćbyśmy nie wiem jak je kuli.~
+@1299 = ~Nie, zniszcz je. Nic dobrego nie może z nich powstać, choćbyśmy, nie wiem, jak je kuli.~
 @1300 = ~Większość metalu stracimy w palenisku i przez ten proszek Thalantyra, ale może starczy na jakąś biżuterię. Amulet na przykład.~
 @1301 = ~Jasne, zaryzykujmy.~
 @1302 = ~Rozpalmy więc palenisko.~
 @1303 = ~Proszek Thalantyra działa niczym zaklęcie!~
-@1304 = ~Dobra, utrzymajmy palenisko jak najgorętsze, żeby wypalić z tych bransolet, ile się da.~
+@1304 = ~Dobra, utrzymajmy palenisko jak najgorętsze, by wypalić z tych bransolet, ile się da.~
 @1305 = ~Przez ten czas będziemy na wszelki wypadek używać innych palenisk.~
 @1306 = ~A to dla ciebie. Jakby co, to ja zalecam identyfikację przed założeniem.~
 @1307 = ~Nie możemy kontynuować, dopóki nie odnajdziecie Melicampa. Wysłałem go do Taeroma w kuźni Grzmiącego Młota.~
-//@1308 = ~Tak, ale najpierw chcemy zobaczyć twoje towary.~
-//@1309 = ~Rozumiem.~
-@1310 = ~Cieszę się, że Melicamp wrócił. Teraz potrzebujemy tylko, żeby Taerom dokończył mechaniczną część urządzenia.~
+//@1308 = ~Yes, but first we need to see your wares.~
+//@1309 = ~Understood.~
+@1310 = ~Cieszę się, że Melicamp wrócił. Teraz potrzebujemy tylko, by Taerom dokończył mechaniczną część urządzenia.~
 @1311 = ~Będziemy kontynuować, gdy Melicamp wróci z kuźni Grzmiącego Młota.~
 @1312 = ~Musisz znaleźć te bransolety i przynieść je do mnie.~
 @1313 = ~Zabierz bransolety i ten proszek do Taeroma i będziemy to mogli wreszcie zakończyć.~
@@ -369,7 +376,7 @@ Po założeniu obniża o dwa Inteligencję, Mądrość i Charyzmę~
 @1317 = ~Próbowałem wszystkiego. Wasz przyjaciel mag może być ich ostatnią nadzieją.~
 @1318 = ~Wobec tego spotkamy się w Wysokim Żywopłocie.~
 @1319 = ~Thalantyr ma już pewnie wszystko gotowe. Ruszajmy.~
-@1320 = ~Musimy postarać się znaleźć te naramienniki, żeby nie przeklęły kolejnej nieszczęsnej duszy. <CHARNAME>, będę potrzebował każdej dostępnej pomocy, a ty jesteś w końcu poszukiwaczem przygód. Pomożesz mi?~
+@1320 = ~Musimy postarać się znaleźć te naramienniki, by nie przeklęły kolejnej nieszczęsnej duszy. <CHARNAME>, będę potrzebował każdej dostępnej pomocy, a ty jesteś w końcu poszukiwaczem przygód. Pomożesz mi?~ ~Musimy postarać się znaleźć te naramienniki, by nie przeklęły kolejnej nieszczęsnej duszy. <CHARNAME>, będę potrzebował każdej dostępnej pomocy, a ty jesteś w końcu poszukiwaczką przygód. Pomożesz mi?~
 @1321 = ~Zaklęcie wymaga zaangażowania trzech osób, więc będziemy potrzebować twojej pomocy. Panie Zgodny, czy pan i pana żona jesteście gotowi?~
 @1322 = ~Co teraz mamy zrobić w sprawie bransolet?~
 @1323 = ~Bransolety są wciąż w naszym regionie, ale mogę przybliżyć ich położenie tylko do okolic na północ od Firewine.~
@@ -382,7 +389,138 @@ Po założeniu obniża o dwa Inteligencję, Mądrość i Charyzmę~
 @1330 = ~Coś jeszcze?~
 @1331 = ~Wspaniała perła, ale obawiam się, że niewystarczająco jeszcze dojrzała do naszych potrzeb. Byłbym wdzięczny, gdybyś znalazł mi jakąś inną.~ ~Wspaniała perła, ale obawiam się, że niewystarczająco jeszcze dojrzała do naszych potrzeb. Byłbym wdzięczny, gdybyś znalazła mi jakąś inną.~
 @1332 = ~Czarne perły potrzebują dorastać trochę dłużej, by można je było wykorzystać w ten sposób.~
+@1333 = ~Będziemy jednak musieli poczekać na powrót Melicampa, nim rozpoczniemy wróżenie.~
+@1334 = ~O wilku mowa. Zaczynajmy.~
 
+// journal entries
+@1335 = ~Zniszczenie przeklętych bransolet~
+@1336 = ~Zniszczenie przeklętych bransolet
+
+Thalantyr poprosił nas o pomoc w zniszczeniu bransolet, które sprowadziły klątwę na Melicampa, lecz odmówiliśmy.~
+@1337 = ~Zniszczenie przeklętych bransolet
+
+Thalantyr poprosił nas o pomoc w zniszczeniu bransolet, które sprowadziły klątwę na Melicampa. Powierzył nam przygotowanie narzędzia wróżebnego. Podczas gdy Melicamp uda się do Beregostu, by pracować z Taeromem, musimy zdobyć trzy różne klejnoty, które posłużą do zasilenia narzędzia. Musimy mieć oczy szeroko otwarte i kierować się własnym osądem.~
+@1338 = ~Zniszczenie przeklętych bransolet
+
+Thalantyr poprosił nas o pomoc w zniszczeniu bransolet, które sprowadziły klątwę na Melicampa. Powierzył nam przygotowanie narzędzia wróżebnego. Podczas gdy Melicamp uda się do Beregostu, by pracować z Taeromem, musimy zdobyć trzy klejnoty, które posłużą do zasilenia narzędzia. Thalantyr wspomniał, że czarne perły mogą się przydać, ale poza tym musimy mieć oczy szeroko otwarte i kierować się własnym osądem.~
+@1339 = ~Zniszczenie przeklętych bransolet
+
+Dostarczyliśmy Thalantyrowi trzy klejnoty potrzebne do zasilenia narzędzia wróżebnego. Melicamp nie wrócił jednak jeszcze od Taeroma z Beregostu, więc Thalantyr poprosił nas, byśmy sprawdzili, jak mu idzie.~
+@1340 = ~Zniszczenie przeklętych bransolet
+
+Dostarczyliśmy Thalantyrowi trzy klejnoty potrzebne do zasilenia narzędzia wróżebnego. Melicamp nie wrócił jeszcze od Taeroma z Beregostu, lecz nie możemy tracić czasu na sprawdzanie, co się z nim dzieje. W końcu wróci.~
+@1341 = ~Zniszczenie przeklętych bransolet
+
+Taerom nie miał rudy potrzebnej do wykonania narzędzia wróżebnego, więc wysłał Melicampa do swojej znajomej Gracji w Kopalniach Nashkel. Powinniśmy sprawdzić, jak sobie tam radzi.~
+@1342 = ~Zniszczenie przeklętych bransolet
+
+Gracja dała Melicampowi nieco potrzebnej rudy, ale było jej za mało. Melicamp zszedł więc do kopalni, by znaleźć więcej.~
+@1343 = ~Zniszczenie przeklętych bransolet
+
+Magia Melicampa wymknęła się spod kontroli i wymazała dwóm górnikom pamięć. Odmówiliśmy naprawiania bałaganu, którego narobił, więc odszedł razem z nimi, by spróbować im pomóc. Prędzej czy później zapewne wróci do Thalantyra.~
+@1344 = ~Zniszczenie przeklętych bransolet
+
+Magia Melicampa wymknęła się spod kontroli i uszkodziła dwóm górnikom, Sala i Jamesa, pamięć. Melicamp zasugerował, byśmy porozmawiali z pozostałymi górnikami. Jeśli dowiemy się czegoś więcej o Salu i Jamesie, być może uda nam się odświeżyć ich pamięć i przywrócić utracone wspomnienia.~
+@1345 = ~Zniszczenie przeklętych bransolet
+
+Pomogliśmy Salowi, przypominając mu o jego synach bliźniakach.~
+@1346 = ~Zniszczenie przeklętych bransolet
+
+Pomogliśmy Jamesowi, przypominając mu o jego ukochanej z Beregostu.~
+@1347 = ~Zniszczenie przeklętych bransolet
+
+Górnicy zostali uratowani, a Melicamp dał nam potrzebną rudę. Podczas gdy on wróci do Thalantyra, my zaniesiemy rudę Taeromowi, by wykuł narzędzie wróżebne.~
+@1348 = ~Zniszczenie przeklętych bransolet
+
+Daliśmy Taeromowi rudę, z której ma wykuć narzędzie wróżebne. Powiedział, że będzie gotowe za dwa dni.~
+@1349 = ~Zniszczenie przeklętych bransolet
+
+Taerom wykuł narzędzie wróżebne i nam je przekazał. Powinniśmy wrócić do Wysokiego Żywopłotu, by Thalantyr mógł odnaleźć bransolety.~
+@1350 = ~Zniszczenie przeklętych bransolet
+
+Thalantyr użył narzędzia wróżebnego, próbując odnaleźć bransolety. Tak źle dobraliśmy klejnoty, że udało się jedynie ustalić, iż znajdują się gdzieś na północ od Mostu Firewine.~
+@1351 = ~Zniszczenie przeklętych bransolet
+
+Thalantyr użył narzędzia wróżebnego, próbując odnaleźć bransolety. Klejnoty dobraliśmy kiepsko i udało się jedynie ustalić, iż znajdują się gdzieś na północ od Mostu Firewine. Thalantyr powiedział, byśmy wypatrywali kwiatu.~
+@1352 = ~Zniszczenie przeklętych bransolet
+
+Thalantyr użył narzędzia wróżebnego, próbując odnaleźć bransolety. Klejnoty dobraliśmy wystarczająco dobrze, by ustalić, że bransolety znajdują się w Gullykin.~
+@1353 = ~Zniszczenie przeklętych bransolet
+
+Thalantyr użył narzędzia wróżebnego, próbując odnaleźć bransolety. Dobrze dobraliśmy klejnoty i udało się ustalić, że bransolety nosi pewna niziołka mieszkająca w Gullykin.~
+@1354 = ~Zniszczenie przeklętych bransolet
+
+Thalantyr użył narzędzia wróżebnego, próbując odnaleźć bransolety. Klejnoty dobraliśmy doskonale i udało się ustalić, że bransolety nosi niziołka imieniem Irysa Zgodna, mieszkająca w Gullykin.~
+@1355 = ~Zniszczenie przeklętych bransolet
+
+Wreszcie odnaleźliśmy przeklęte bransolety! W Gullykin spotkaliśmy Larga Zgodnego i dowiedzieliśmy się, że jego żona Irysa została przemieniona w wiewiórkę. Zanim Largo wyruszy do Wysokiego Żywopłotu, chce sprawdzić, czy miejscowy kapłan Alvanhendar zdoła jej pomóc. Powinniśmy spotkać się z nimi w tutejszej świątyni w Gullykin.~
+@1356 = ~Zniszczenie przeklętych bransolet
+
+Wreszcie odnaleźliśmy przeklęte bransolety! W Gullykin spotkaliśmy Larga Zgodnego i dowiedzieliśmy się, że jego żona Irysa została przemieniona w wiewiórkę. Przekonaliśmy Larga, by udał się do Wysokiego Żywopłotu i porozmawiał z Thalantyrem. My również powinniśmy tam wyruszyć.~
+@1357 = ~Zniszczenie przeklętych bransolet
+
+Niestety miejscowy kapłan Alvanhendar nie zdołał uwolnić Irysy Zgodnej od klątwy bransolet. Państwo Zgodni wyruszyli do Wysokiego Żywopłotu, by spotkać się z Thalantyrem. My również powinniśmy się tam udać.~
+@1358 = ~Zniszczenie przeklętych bransolet
+
+Wraz z Thalantyrem i Melicampem zdołaliśmy uwolnić Irysę Zgodną od przeklętych bransolet. Niestety pomyliliśmy się przy naszej części inkantacji, przez co Irysa została ranna, a bransolety zniknęły.
+
+Thalantyr podziękował nam za pomoc i na tym nasza rola w tej sprawie dobiegła końca. On i Melicamp spróbują odnaleźć bransolety bez naszej pomocy.~
+@1359 = ~Zniszczenie przeklętych bransolet
+
+Wraz z Thalantyrem i Melicampem zdołaliśmy uwolnić Irysę Zgodną od przeklętych bransolet. Pomyliło nam się kilka słów inkantacji, lecz Irysa wyszła z tego jedynie z niewielkimi dolegliwościami. Bransolety jednak zniknęły.
+
+Thalantyr podziękował nam za pomoc i na tym nasza rola w tej sprawie dobiegła końca. On i Melicamp spróbują odnaleźć bransolety bez naszej pomocy.~
+@1360 = ~Zniszczenie przeklętych bransolet
+
+Wraz z Thalantyrem i Melicampem zdołaliśmy uwolnić Irysę Zgodną od przeklętych bransolet. Inkantacja przebiegła na tyle dobrze, że Irysa nie odczuła żadnych skutków ubocznych.
+
+Powinniśmy zanieść bransolety Taeromowi w Beregoście wraz ze specjalnym proszkiem otrzymanym od Thalantyra. Dzięki niemu ogień w kuźni osiągnie temperaturę wystarczającą, by raz na zawsze zniszczyć bransolety.~
+@1361 = ~Zniszczenie przeklętych bransolet
+
+Wraz z Thalantyrem i Melicampem zdołaliśmy uwolnić Irysę Zgodną od przeklętych bransolet, bezbłędnie wypowiadając inkantację.
+
+Powinniśmy zanieść bransolety Taeromowi w Beregoście wraz ze specjalnym proszkiem otrzymanym od Thalantyra. Dzięki niemu ogień w kuźni osiągnie temperaturę wystarczającą, by raz na zawsze zniszczyć bransolety.~
+@1362 = ~Zniszczenie przeklętych bransolet
+
+Bransolety zostały wreszcie zniszczone i zamieniły się w żużel w magicznie wzmocnionym żarze paleniska w kuźni Taeroma. Kowal zaproponował, że spróbuje wykuć z pozostałości nowy magiczny przedmiot, ale nie chcieliśmy ryzykować wykorzystania przeklętego materiału.~
+@1363 = ~Zniszczenie przeklętych bransolet
+
+Bransolety zostały wreszcie zniszczone. Magicznie wzmocniony żar kuźni Taeroma stopił je, a z pozostałości kowal zdołał wykuć nowy przedmiot. Dopiero się okaże, czy nowy przedmiot zachował część przeklętej mocy bransolet, czy też ma dobroczynne właściwości.~
+
+
+/*
+*1 quest accepted, promps meli cutscene
+*2 after cutscene
+*3 in thalantyr's post-cutscene dlg
+*4 one gem returned
+*5 two gems in
+*6 all three gems, go see taerom
+7 taerom met, go see grace at mines
+8 grace spoken with
+9 meli spawned in nashkel
+10 miners fixed, meli returning, go speak to taerom again
+11 device in progress
+*12 device ready
+13 melicamp-nashkel stuff skipped
+14 melicamp returns device
+15 thalantyr does divination
+*16 divination cutscene done
+17 go get bracers from halflings
+18 halfling cutscene, dialogue; goes to 19 or 80
+*19 halflings sent to high hedge
+20 incantation complete, go to cutscene
+*21 cutscene complete
+22 bracers removed badly, quest over
+23 bracers removed, take 'em to taerom
+24 spoken to taerom, start cutscene
+25 cutscene end, last taerom dialogue
+26 quest over, completed successfully
+
+80 cottons move to the local temple and try to get Alvanhendar to help - he can't, routed back to 19
+
+98 refused quest
+99 melicamp gone on quest instead
+*/
 /////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
 /////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
 /////                                                  \\\\\
@@ -391,27 +529,353 @@ Po założeniu obniża o dwa Inteligencję, Mądrość i Charyzmę~
 /////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
 /////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
 
-/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
-/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
+@10000 = ~Rozbudowana Twierdza gnolli~
+@10001 = ~Argh, widziałem, że nadchodzisz... A teraz zobaczę, jak padniesz! Argh! Auuu!~
+@10002 = ~Gnoll słabeusz~
+@10003 = ~Szaman Sirkhr~
+@10004 = ~Gnoll suchotnik~
+@10005 = ~Przywódczyni Hvalanya~
+@10006 = ~Strażnik Purkht~
+@10007 = ~Kapitan Stilind~
+@10008 = ~Amnijski żołnierz~
+@10009 = ~Amnijski zwiadowca Mężnopaluch~
+@10010 = ~Kalvranalan~
+@10011 = ~Kostur żrących myśli +1~
+@10012 = ~Pas omenów~
+@10013 = ~Ten niezwykły pas stworzono dla zabójcy imieniem Błotognat. Specjalizował się w zabijaniu kapłanów, zwłaszcza tych, którzy stawali na drodze ludziom nieżywiącym większego szacunku dla wyznawców bogów. Pas wykonano bardzo starannie, najwyraźniej z materiałów doskonałej jakości.
+
+PARAMETRY:
+
+Specjalne:
+ +2 do obrażeń przeciw kapłanom
+ +2% do odporności na magię
+Waga: 2~
+//@10014 = ~~
+@10015 = ~Kolczuga pierwotnego szacunku +1~
+@10016 = ~W tej kolczudze jest coś surowego i pierwotnego, ale z jej ogniw wyraźnie emanuje magiczna energia. Powinna dobrze chronić właściciela w walce, a zaklęta w niej moc może okazać się pomocna podczas wędrówek przez dzicz. Pancerz wydziela jednak osobliwy zapach, przywodzący na myśl psią sierść.
+
+PARAMETRY:
+
+Klasa Pancerza: 4
+Specjalne:
+ +2 do Klasy Pancerza przeciw zwierzętom
+ -1 do Charyzmy
+Waga: 20
+Wymagana siła: 8
+Nie może używać:
+ Druid
+ Mag
+ Złodziej~
+@10017 = ~Zakamarek~
+@10018 = ~Płaszcz stabilnej postaci~
+@10019 = ~Ten płaszcz uszyto z zaklętej tkaniny, która może okazać się niezwykle przydatna podczas walki z takimi przeciwnikami jak bazyliszki, chroniąc właściciela przed ich śmiercionośnym spojrzeniem.
+
+PARAMETRY:
+
+Specjalne:
+ +4 do rzutów obronnych przeciw petryfikacji/polimorfii~
+@10020 = ~Przejście pod łukiem~
+@10021 = ~Amulet mrocznego nieszczęścia~
+@10022 = ~Na ten amulet rzucono mroczną klątwę. Każdego, kto go nosi, prześladuje pech, a podczas podróży czy niebezpiecznej wyprawy szczęście może przesądzić o życiu lub śmierci.
+
+PARAMETRY:
+
+Specjalne:
+ -1 do szczęścia
+ Można zdjąć jedynie po rzuceniu czaru Zdjęcie klątwy~
+@10023 = ~Świątynia Bestii Rzezi~
+@10024 = ~Strzała złamanego ducha +1~
+@10025 = ~Ta strzała wygląda na złamaną, lecz nawet gdy trzymasz w dłoni jedną jej połowę, druga unosi się tuż obok. Choć nie jest szczególnie potężna, może okazać się przydatna, gdy poszukiwaczowi przygód zabraknie zwykłych strzał.
+
+PARAMETRY:
+
+
+Obrażenia: 1
+Typ obrażeń: pocisk (kłute)
+Specjalne:
+ Wystrzelona wraca do właściciela
+ Traktowana jako broń +1
+Waga: 0
+Wyrzutnia: łuk
+Nie może używać:
+ Kapłan
+ Druid
+ Mag~
+@10026 = ~Wnętrze Twierdzy gnolli~
+
+/*
+The staff of Corrosive Thoughts uses @10011 as its name. on EE, this staff uses @10028 as its descript 
+and boosts acid damage +10%. Since this can't be done on the original engine, there it has the ability 
+to cast Melf's Acid Arrow once per day and uses @10027
+*/
+@10027 = ~Tym kosturem posługiwał się niegdyś szaman gnolli z Twierdzy gnolli na Wybrzeżu Mieczy.
+
+Trudno powiedzieć, kto go stworzył. Sprawia wrażenie prymitywnego i choć nie drzemie w nim wielka moc, z pewnością może się czasem przydać.
+
+PARAMETRY:
+
+Obrażenia: 1K6 +1
+TraK0: +1
+Typ obrażeń: obuchowe
+Specjalne:
+ Raz dziennie pozwala rzucić Kwasową strzałę Melfa
+Opóźnienie: 3
+Rodzaj biegłości: kij
+Typ broni: 2-ręczna
+Wymagana siła: 5~
+@10028 = ~~ // see ee.tra
+
+@10029 = ~Płaszcz regenta wojownika~
+@10030 = ~Ten purpurowy płaszcz otacza iście majestatyczna aura. Podobno stworzono go dla pewnego króla, choć... legenda nie wspomina, którego. Miał nie tylko chronić właściciela, lecz także sprawiać, by otaczający go ludzie wierzyli w każde jego słowo i darzyli go niemal nabożną czcią.
+
+Płaszcz został podarowany w dowód zaufania i wdzięczności za zabezpieczenie Twierdzy gnolli.
+
+PARAMETRY:
+
+Specjalne:
+ +1 do Klasy Pancerza
+ +1 do rzutów obronnych
+ +1 do TraK0 przeciw wojownikom, mnichom, paladynom i łowcom
+ +1 do obrażeń przeciw wojownikom, mnichom, paladynom i łowcom
+ Raz dziennie pozwala zwiększyć Charyzmę o 1K4 na okres 10 tur (tylko wojownicy)
+Waga: 3~
+@10031 = ~Księga rytuałów gnolli~
+@10032 = ~Księga opisuje rozmaite rytuały: jedne służą okiełznaniu sił natury, inne mają zjednać przychylność Yeenoghu, Bestii Rzezi. Jeden z nich jest szczególnie makabryczny i opisuje palenie ludzkich czaszek.~
+@10033 = ~Zapasy medyczne~
+@10034 = ~Ta torba jest wypełniona zapasami medycznymi.~
+@10035 = ~Mięso~
+@10036 = ~Płonące mięso Yeenoghu~
+@10037 = ~To płonące mięso jest w rzeczywistości fragmentem ciała Yeenoghu. Ci, którzy zdecydują się je spożyć, mogą otrzymać szczególne błogosławieństwo Księcia Gnolli, lecz przyjdzie im za nie zapłacić.
+
+PARAMETRY:
+
+Specjalne:
+ -1 do Charyzmy na stałe
+ +2 do obrażeń przeciw istotom o dobrym charakterze na stałe
+Waga: 2~
+@10038 = ~Prymitywny klucz~
+@10039 = ~Ten prymitywny klucz znaleziono w Twierdzy gnolli. Musi otwierać coś na jej terenie.~
+@10040 = ~Polecono mi powiedzieć, że „nadzieja przemierza ulice Athkatli”.~
+@10041 = ~Ach, nieustraszeni poszukiwacze przygód u naszych progów. Strażnicy i słudzy Helma w całych Krainach są do waszej dyspozycji. Ten, Który Zawsze Czuwa, gotów jest was wyleczyć i odwrócić nieugięty wzrok Wielkiego Przewodnika... oczywiście za odpowiednim datkiem. Rozumiecie – musicie jedynie okazać dobrą wolę.~
+@10042 = ~Jakie usługi oferujesz?~
+@10043 = ~W tej chwili niczego od ciebie nie potrzebuję. Żegnaj.~
+@10044 = ~Hm? Rozumiem, że nie mówisz tego bez powodu. Chodzi o zapasy, które polecono mi przygotować na wypadek nagłej potrzeby, prawda?~
+@10045 = ~Tak.~
+@10046 = ~A jak myślisz?~
+@10047 = ~Nie do mnie należy zadawanie pytań, tylko przekazanie ci tego. Weź tę skrzynię i zanieś ją tym, którzy jej potrzebują.~
+@10048 = ~Wiedz, że Helm będzie nad tobą czuwał.~
+@10049 = ~Arrgh! My... mamy gości... Grr! Głupie stworzenia! Nie wiecie, że przywódczyni Hvalanya nie lubi, kiedy jej się przeszkadza?!~
+@10050 = ~Nie, chyba nikt po drodze o tym nie wspomniał. Wszyscy byli zbyt zajęci leżeniem trupem.~
+@10051 = ~Przykro mi, Hvalanyo, ale nie pozwolę ci napadać na mieszkańców Wybrzeża Mieczy. Przyszedłem cię powstrzymać.~ ~Przykro mi, Hvalanyo, ale nie pozwolę ci napadać na mieszkańców Wybrzeża Mieczy. Przyszłam cię powstrzymać.~
+@10052 = ~Hahahaha! Co za zabawne maleństwo! Ja i moi chłopcy pokażemy ci, że nie można ujadać na przywódczynię Hvalanyę i liczyć, że wyjdzie się z tego w jednym kawałku! Auuu!~
+@10053 = ~Witaj, przyjacielu.~ ~Witaj, przyjaciółko.~
+@10054 = ~Ty! Arrgh, twoi nigdy nie wiedzą, kiedy zostawić gnolle w spokoju...! My starzy... silne gnolle nas nienawidzą, nawet przywódczyni.~
+@10055 = ~Kim jesteś?~
+@10056 = ~No proszę, proszę. Niezłą kolekcję tu zgromadziłeś. Całkiem imponujące jak na kogoś z twojego gatunku.~
+@10057 = ~Teraz pytasz...?! Po tym, jak zabiłeś stare i ranne gnolle? Arrgh!~ ~Teraz pytasz...?! Po tym, jak zabiłaś stare i ranne gnolle? Arrgh!~
+@10058 = ~To wszystko moje...!~
+@10059 = ~Stare gnolle zasługują na szacunek, a my... zajęliśmy to miejsce. I ten pokój, gdzie kiedyś mieszkał stary kapłan. Teraz martwy. Teraz ja tu mieszkam.~
+@10060 = ~Wiele innych gnolli traktuje mnie i stare, słabsze gnolle jak chore psy! Śmieją się! Obsikują nas! Choć żyjemy pod ich siedzibą, znamy swoją wartość... Znamy swoją siłę!~
+@10061 = ~Czcimy Yeenoghu! I zabijamy. I jemy. Nawet kiedy musimy jeść swoich... ale ty...~
+@10062 = ~Ty możesz smakować o wiele lepiej... Dziś będziemy ucztować.~
+@10063 = ~Uważajcie, poszukiwacze przygód. To niebezpieczne miejsce... Ja... straciłem większość swoich ludzi przez potwory, które zajęły pobliską twierdzę. Wyglądasz na niezłego wojownika, zaprawionego w bojach, lecz tutejsze bestie są naprawdę groźne!~ ~Uważajcie, poszukiwacze przygód. To niebezpieczne miejsce... Ja... straciłem większość swoich ludzi przez potwory, które zajęły pobliską twierdzę. Wyglądasz na niezłą wojowniczkę, zaprawioną w bojach, lecz tutejsze bestie są naprawdę groźne!~
+@10064 = ~Co się stało z ludźmi, o których mówisz? Nie żyją?~
+@10065 = ~Musieli być słabi, skoro zginęli z rąk jakichś prymitywnych stworzeń.~
+@10066 = ~To byli dobrzy ludzie... Przybyliśmy tu, by przejąć to miejsce. Powinno należeć do armii Amn, nie do tych stworzeń. Wysłano nas z Athkatli, byśmy zbadali okolicę i sprawdzili, czy niewielki oddział zdoła po cichu pozbyć się gnolli i urządzić tu bazę wypadową.~
+@10067 = ~Wpadliśmy w pułapkę. Zrzucili na nas głazy, a pozostałych dobili halabardami i ostrzami.~
+@10068 = ~Minsc nie boi się tych stworzeń. Są złe, a zło zawsze w końcu dostaje porządnego kopa w zadek! Najpewniej od Minsca i Boo. *piszczy*~
+@10069 = ~No oczywiście, nieprzygotowani zawsze ponoszą klęskę. (Dlatego zawsze trzeba mieć dobry plan. I kilku błaznów, których można wykorzystać jako mięso armatnie).~
+@10070 = ~B-biedni ludzie. M-mogę sobie tylko wyobrazić, jak ciężko stracić zaufanych towarzyszy...~
+@10071 = ~Tylko ja uszedłem z tego z życiem. Wyglądacie jednak na silnych. Może wam rzeczywiście udałoby się przeżyć.~
+@10072 = ~Może wciąż możemy coś z tym zrobić. Skoro już tu jesteśmy, możemy ci pomóc i pomścić twoich ludzi.~
+@10073 = ~No cóż, biedactwo. Chyba powinieneś wrócić do domu i podziękować bogu, któremu służysz, że oszczędził twoje żałosne życie. A teraz wybacz, muszę iść.~
+@10074 = ~Chcecie mi pomóc? To... to byłoby naprawdę wspaniałe.~
+@10075 = ~Udało mi się ustalić, że są tu dwie grupy. Pierwsza składa się ze słabszych gnolli: starych oraz rannych, które nie są już tak przydatne jak kiedyś. Przewodzi im jakiś szaman.~
+@10076 = ~Jest też druga grupa, złożona z młodszych i silniejszych gnolli. Przewodzi im samica imieniem Hvalanya. Nazywają ją „przywódczynią Hvalanyą”. Podobno jest wyjątkowo okrutna. Przynajmniej taki wniosek wyciągnęliśmy z tego, jak o niej mówią.~
+@10077 = ~Jeśli mamy przejąć to miejsce, obie grupy trzeba powstrzymać. Jest jednak jeszcze ktoś trzeci, kim również należałoby się zająć...~
+@10078 = ~Ktoś trzeci?~
+@10079 = ~Kim jest ten trzeci? No powiedz wreszcie!~
+@10080 = ~Ten trzeci nie jest właściwie przywódcą, tylko czymś w rodzaju... strażnika. Zwykle stoi na jednej z wież, choć nie wiem dokładnie na której.~
+@10081 = ~Hmm, jego też chyba warto się pozbyć. Czyli przywódczyni, szaman i strażnik.~
+@10082 = ~To wszystko? Ha! Zginą, nim zdążysz powiedzieć: „zginął cały mój oddział”.~
+@10083 = ~Właśnie tak.~
+@10084 = ~Mówisz poważnie? Ich śmierć to tragedia. Nie drwij z niej.~
+@10085 = ~Jeśli zabijecie te trzy gnolle, reszta powinna uciec albo się pochować. Bez najważniejszych członków swojego stada, klanu czy jak tam to nazywają, nie będą już stanowić prawdziwego zagrożenia!~
+@10086 = ~Na pewno sobie z tym poradzicie? Wyglądacie na silnych, ale muszę zapytać. Jest ich tam cholernie dużo.~
+@10087 = ~Spokojnie. Wiem, co robię.~
+@10088 = ~Nie przekonamy się, póki nie spróbuję.~
+@10089 = ~Jeśli uznam, że jest ich za dużo, po prostu ucieknę.~
+@10090 = ~Dobrze. Jeśli uważasz, że masz z nimi szansę i uda ci się zabić całą trójkę, wróć do mnie. Chcę wiedzieć, że moi przyjaciele nie zginęli na darmo.~
+@10091 = ~Jesteś okrutną osobą. Może z czasem zrozumiesz, że... że to miejsce trzeba uwolnić spod władzy tych stworzeń. Jeśli zmienisz zdanie, wróć do mnie.~
+@10092 = ~Znowu ty? Przyszedłeś drwić ze mnie i z moich poległych przyjaciół?~ ~Znowu ty? Przyszłaś drwić ze mnie i z moich poległych przyjaciół?~
+@10093 = ~Przypomnij mi, co się stało z twoimi przyjaciółmi?~
+@10094 = ~Ani ty, ani oni mnie nie obchodzicie. Żegnaj.~
+@10095 = ~Ach, wracacie. Udało wam się rozprawić z przywódcami gnolli i strażnikiem?~
+@10096 = ~Tak. Wszyscy nie żyją. Wygląda na to, że większość gnolli uciekła, choć pojedyncze mogą się jeszcze gdzieś kryć. Bez przywódców powinny być łatwym celem.~
+@10097 = ~Jeszcze nad tym pracuję.~
+@10098 = ~Wy... naprawdę wam się udało! Chciałbym, by moi przyjaciele mogli to usłyszeć. Wolę jednak wierzyć, że w jakiś sposób też są częścią tego zwycięstwa. Tylko że nasza praca jeszcze się nie skończyła. Wciąż jest wiele do zrobienia.~
+@10099 = ~Spotkajmy się w głębi twierdzy, u szczytu schodów. Tam będziemy mogli kontynuować naszą misję. O ile cię to interesuje. Zapewniam jednak, że warto poświęcić na to czas, przyjacielu wojowniku.~ ~Spotkajmy się w głębi twierdzy, u szczytu schodów. Tam będziemy mogli kontynuować naszą misję. O ile cię to interesuje. Zapewniam jednak, że warto poświęcić na to czas, przyjaciółko wojowniczko.~
+@10100 = ~Hmm. Wszystko wygląda dobrze... Udało mi się nadać sygnał z wieży, tak jak mówiłem zwiadowcom stacjonującym na południe stąd. Sądzę, że przyślą mi jeszcze kilku ludzi, ale nie chcę, by znowu wszystko poszło źle.~
+@10101 = ~Rozumiem, że mam coś zrobić, by temu zapobiec? Powiedz, jak mogę pomóc.~
+@10102 = ~Przykro mi, ale nie mam czasu, by ci pomagać.~
+@10103 = ~Niedaleko stąd leży górnicze miasteczko. Nazywa się Nashkel. Jest tam świątynia i chciałbym, byś udał się do niej po zapasy medyczne. Jeśli dobrze pamiętam, kapłan został uprzedzony, że możemy potrzebować pomocy. Szkoda, że nie porozmawialiśmy z nim, nim straciłem swoich ludzi. Może gdybyśmy mieli te... Nie. To i tak nie zapobiegłoby tragedii. Wybacz, wciąż nie mogę przestać o nich myśleć.~ ~Niedaleko stąd leży górnicze miasteczko. Nazywa się Nashkel. Jest tam świątynia i chciałbym, byś udała się do niej po zapasy medyczne. Jeśli dobrze pamiętam, kapłan został uprzedzony, że możemy potrzebować pomocy. Szkoda, że nie porozmawialiśmy z nim, nim straciłem swoich ludzi. Może gdybyśmy mieli te... Nie. To i tak nie zapobiegłoby tragedii. Wybacz, wciąż nie mogę przestać o nich myśleć.~
+@10104 = ~Teraz te zapasy mogą nam się przydać. Twierdza została wprawdzie oczyszczona, ale kto wie, czy po tych górach i szlakach nie kręci się więcej podobnych stworzeń. Kiedy więc będziemy czekać na posiłki, może udasz się do Nashkel i poprosisz kapłana o przygotowane zapasy.~
+@10105 = ~I kapłan tak po prostu uwierzy, że to ty mnie przysyłasz?~
+@10106 = ~Brzmi jak proste zadanie. Wiem, gdzie leży Nashkel.~
+@10107 = ~Nie. Nie mam na to czasu. Właściwie muszę już iść. Żegnaj.~
+@10108 = ~Wystarczy, że powiesz: „Nadzieja przemierza ulice Athkatli”. Będzie wiedział, że przysłano cię po zapasy.~
+@10109 = ~Brzmi łatwo.~
+@10110 = ~Brzmi łatwo. Nie możesz zrobić tego sam?~
+@10111 = ~Brzmi nudno i... nie mam na to czasu. Żegnaj.~
+@10112 = ~Bo to proste.~
+@10113 = ~Muszę zaczekać na posiłki. Poza tym ktoś musi tu zostać.~
+@10114 = ~Najtrudniej może być dotrzeć do Nashkel, ale skoro znasz drogę, pójdzie ci łatwiej niż mnie, gdybym miał ruszać tam sam.~
+@10115 = ~Pomóż mi, proszę. Naprawdę potrzebuję twojej pomocy.~
+@10116 = ~Kiedy zdobędziesz zapasy, po prostu tu wróć. A ja zacznę się zastanawiać, jak cię wynagrodzić, gdy sytuacja będzie już całkowicie opanowana.~
+@10117 = ~Widzę, że wróciłeś. Masz zapasy medyczne?~ ~Widzę, że wróciłaś. Masz zapasy medyczne?~
+@10118 = ~Mam je tutaj.~
+@10119 = ~Jeszcze nad tym pracuję. Dam ci znać, kiedy je zdobędę.~
+@10120 = ~Wspaniale! W samą porę! Spójrz! Posiłki już są!~
+@10121 = ~Mężnopaluchu! Tutaj!~
+@10122 = ~Dobrze cię widzieć żywego, Stilindzie! Gdzie pozostali?~
+@10123 = ~Oni...~
+@10124 = ~...~
+@10125 = ~Tak mi przykro, Stilindzie. Naprawdę. Mandar też z nimi był? Wiem, że byliście nierozłączni.~
+@10126 = ~Tak. On... on też nie żyje...~
+@10127 = ~Bogowie... jego rodzina będzie zdruzgotana.~
+@10128 = ~Sam im powiem. Kiedy wrócę. Kiedy nasza misja dobiegnie końca.~
+@10129 = ~Skupmy się... na tym, co mamy teraz do zrobienia. Proszę.~
+@10130 = ~Oczywiście. Jak wygląda sytuacja?~
+@10131 = ~Twierdza jest już w naszych rękach. Pomógł mi ten dzielny wojownik.~ ~Twierdza jest już w naszych rękach. Pomogła mi ta dzielna wojowniczka.~
+@10132 = ~Cóż... nie ma za co.~
+@10133 = ~Robię to dla nagrody. Mam nadzieję, że to jasne.~
+@10134 = ~Musisz mieć sporo siły. Dobra robota.~
+@10135 = ~Rozumiem. Dobrze wiedzieć.~
+@10136 = ~Walka z tymi wszystkimi stworami musiała być ciężka.~
+@10137 = ~Tak... Na wypadek gdyby znowu coś poszło nie tak, nasz przyjaciel przyniósł nam zapasy medyczne. Te z Nashkel.~ ~Tak... Na wypadek gdyby znowu coś poszło nie tak, nasza przyjaciółka przyniosła nam zapasy medyczne. Te z Nashkel.~
+@10138 = ~Dobrze. Miejmy jednak nadzieję, że nie będą potrzebne.~
+@10139 = ~Właśnie.~
+@10140 = ~Ty i twoi ludzie powinniście teraz odpocząć i sami rozejrzeć się po tych salach i murach. Może znajdziecie coś przydatnego. Tymczasem mam jeszcze jedną, ostatnią prośbę do naszego pomocnika. Porozmawiaj ze mną, kiedy będziesz gotów.~ ~Ty i twoi ludzie powinniście teraz odpocząć i sami rozejrzeć się po tych salach i murach. Może znajdziecie coś przydatnego. Tymczasem mam jeszcze jedną, ostatnią prośbę do naszej pomocniczki. Porozmawiaj ze mną, kiedy będziesz gotowa.~
+@10141 = ~Bardzo nam pomogłeś, przyjacielu. Mam jednak jeszcze jedną, ostatnią prośbę.~ ~Bardzo nam pomogłaś, przyjaciółko. Mam jednak jeszcze jedną, ostatnią prośbę.~
+@10142 = ~O co chodzi?~
+@10143 = ~Przykro mi, ale nie mam na to czasu. Muszę już iść.~
+@10144 = ~Widzisz, kiedy ruszyłeś do Nashkel, odkryłem, że w tamtej wieży kryje się jakieś dziwne stworzenie. W murze jest szczelina i... wygląda na to, że wieżę nawiedza jakieś osobliwe widmo.~ ~Widzisz, kiedy ruszyłaś do Nashkel, odkryłem, że w tamtej wieży kryje się jakieś dziwne stworzenie. W murze jest szczelina i... wygląda na to, że wieżę nawiedza jakieś osobliwe widmo.~
+@10145 = ~Nie wiem, czy którykolwiek z tych ludzi ma doświadczenie w walce z duchami, więc liczyłem, że może uda ci się je dla nas zgładzić. Obiecuję, że to naprawdę ostatnia przysługa, o jaką cię poproszę. A kiedy będzie po wszystkim, dostaniesz ode mnie coś w zamian.~
+@10146 = ~Ogromnie nam pomogłeś, więc tak będzie uczciwie.~ ~Ogromnie nam pomogłaś, więc tak będzie uczciwie.~
+@10147 = ~Czyli... mówisz, że to duch...~
+@10148 = ~Nie. Dość już ci pomogłem. Muszę iść. Żegnaj.~ ~Nie. Dość już ci pomogłam. Muszę iść. Żegnaj.~
+@10149 = ~Tak. Pomóż nam, proszę. Obiecuję, że to, co dla ciebie przygotowałem, naprawdę jest tego warte.~
+@10150 = ~Witaj, przyjacielu! Udało ci się zgładzić ducha, o którym mówiłem?~ ~Witaj, przyjaciółko! Udało ci się zgładzić ducha, o którym mówiłem?~
+@10151 = ~Tak. Nie będzie wam już sprawiał kłopotów.~
+@10152 = ~Nie, jeszcze nie. Żegnaj.~
+@10153 = ~Na bogów! Jesteś jednym z najpotężniejszych wojowników, jakich kiedykolwiek spotkałem.~ ~Na bogów! Jesteś jedną z najpotężniejszych wojowniczek, jakie kiedykolwiek spotkałem.~
+@10154 = ~Dzięki tobie ta misja nie zakończyła się porażką. Wykorzystamy to miejsce, by odtąd podróż z Athkatli do Nashkel była bezpieczniejsza.~
+@10155 = ~Zgodnie z obietnicą mam coś dla ciebie. Specjalny płaszcz, który będzie cię chronił. Mam nadzieję, że dobrze ci posłuży. Weź też te kilka monet. Sześćset sztuk złota. Wiem, że to niewiele, ale... więcej nie mogę zaoferować.~
+@10156 = ~Dziękuję za wszystko, co dla nas zrobiłeś. Możesz być pewien, że dla nas wszystkich twoje imię stanie się synonimem nieustraszonego wojownika.~ ~Dziękuję za wszystko, co dla nas zrobiłaś. Możesz być pewna, że dla nas wszystkich twoje imię stanie się synonimem nieustraszonej wojowniczki.~
+@10157 = ~Zawsze miło cię widzieć, przyjacielu.~ ~Zawsze miło cię widzieć, przyjaciółko.~
+@10158 = ~Chyba później wyczyszczę miecz.~
+@10159 = ~Bogowie, mam wielką nadzieję, że tu nie zginiemy.~
+@10160 = ~Przed snem zrobię trochę pompek.~
+@10161 = ~Droga tutaj była niebezpieczna, ale naprawdę wierzę, że możemy zrobić tu coś dobrego.~
+@10162 = ~Wnętrze Twierdzy gnolli – drugi poziom~
+@10163 = ~Twierdza gnolli – nawiedzona komnata~
+@10164 = ~Twierdza gnolli – zachodni magazyn~
+@10165 = ~Twierdza gnolli – wschodni magazyn~
+@10166 = ~Cóż, miejsce nie jest w najlepszym stanie, ale przy odpowiednich środkach da się je doprowadzić do porządku. Mury można załatać. Będzie to kosztować trochę złota, lecz... nic z tego nie jest niemożliwe. Przywiozłem trochę towaru, gdybyśmy potrzebowali broni albo mikstur.~
+@10167 = ~Dobrze cię znowu widzieć.~
+@10168 = ~Jeśli czegoś potrzebujesz, mogę pokazać ci, co mam.~
+@10169 = ~Pokaż mi swoje towary.~
+@10170 = ~Chyba mam już wszystko, czego potrzebuję. Żegnaj.~
+@10171 = ~Żegnaj.~
+@10172 = ~Kwatermistrz~
+@10173 = ~Zabezpieczenie Twierdzy gnolli~
+@10174 = ~Zabezpieczenie Twierdzy gnolli
+
+Przy wejściu do Twierdzy gnolli spotkaliśmy kapitana Stilinda. Chciał naszej pomocy w jakichś bzdurach, ale odmówiliśmy.~
+@10175 = ~Zabezpieczenie Twierdzy gnolli
+
+Przy wejściu do Twierdzy gnolli spotkaliśmy kapitana Stilinda. Jest ostatnim ocalałym z oddziału wysłanego z Athkatli, by zabezpieczyć twierdzę. Poprosił nas o pomoc w pokonaniu przywódczyni Hvalanyi oraz szamana stojącego na czele rywalizującej z nią grupy. Musimy też rozprawić się z gnollem, który obserwuje okolicę z jednej z wież.~
+@10176 = ~Zabezpieczenie Twierdzy gnolli
+
+Pokonaliśmy przywódczynię gnolli, Hvalanyę.~
+@10177 = ~Zabezpieczenie Twierdzy gnolli
+
+Szaman Sirkhr, przywódca rywalizującej grupy gnolli, został pokonany w starej świątyni pod twierdzą.~
+@10178 = ~Zabezpieczenie Twierdzy gnolli
+
+Purkht, strażnik czuwający na wieżach, został zabity.~
+@10179 = ~Zabezpieczenie Twierdzy gnolli
+
+Pokonaliśmy trzy gnolle wskazane przez kapitana Stilinda. Powinniśmy wrócić do niego przy wejściu do twierdzy i zdać mu relację.~
+@10180 = ~Zabezpieczenie Twierdzy gnolli
+
+Kapitan Stilind jest przekonany, że teraz, gdy zabrakło ich przywódców, pozostałe gnolle się rozpierzchną. Poprosił nas, byśmy spotkali się z nim w głębi twierdzy.~
+@10181 = ~Zabezpieczenie Twierdzy gnolli
+
+Stilind poprosił nas o zdobycie zapasów medycznych, podczas gdy on będzie czekał na posiłki z Athkatli. Powinniśmy udać się do Świątyni Helma w Nashkel i powiedzieć kapłanowi: „Nadzieja przemierza ulice Athkatli”.~
+@10182 = ~Zabezpieczenie Twierdzy gnolli
+
+Powinniśmy wrócić do kapitana Stilinda w Twierdzy gnolli z zapasami medycznymi otrzymanymi od Nalina.~
+@10183 = ~Zabezpieczenie Twierdzy gnolli
+
+Mając zapasy medyczne i wsparcie posiłków, kapitan Stilind sprawuje teraz pełną kontrolę nad Twierdzą gnolli. Chce później porozmawiać z nami o jeszcze jednym zadaniu.~
+@10184 = ~Zabezpieczenie Twierdzy gnolli
+
+Kapitan Stilind poprosił nas, byśmy zbadali sprawę ducha, który kryje się w szczelinie w murze na następnym poziomie.~
+@10185 = ~Zabezpieczenie Twierdzy gnolli
+
+Duch, którym kazał nam się zająć kapitan Stilind, już nie istnieje. Powinniśmy wrócić do niego i zdać relację.~
+@10186 = ~Zabezpieczenie Twierdzy gnolli
+
+Dzięki naszym wysiłkom Twierdza gnolli stała się teraz twierdzą Amn. Kapitan Stilind sowicie nas wynagrodził za wykonaną pracę.~
+@10187 = ~Halabarda chimery~
+@10188 = ~Podobnie jak inne bronie tego rodzaju, halabarda ta składa się z przypominającego tasak ostrza osadzonego na drzewcu długości około dwóch metrów. Wzdłuż rękojeści wyryto szereg run, które pozwalają właścicielowi nasycać ciosy dodatkową mocą elektryczności, zimna lub ognia. Od czasu do czasu pojedyncze uderzenie uwalnia energię wszystkich trzech żywiołów naraz.
+
+PARAMETRY:
+
+Obrażenia: 1K10 +1
+TraK0: +1
+Typ obrażeń: kłute
+Specjalne:
+ 1% szansa na zadanie dodatkowych 3 pkt. obrażeń od zimna, 3 pkt. obrażeń od elektryczności i 3 pkt. obrażeń od ognia przy trafieniu
+ +1 dodatkowych obrażeń od zimna, elektryczności lub ognia (wybór właściciela)
+Waga: 14
+Opóźnienie: 8
+Rodzaj biegłości: halabarda
+Typ broni: 2-ręczna
+Wymagana siła: 13
+Nie może używać:
+ Druid
+ Kapłan
+ Mag
+ Złodziej~
+@10189 = ~Elektryczność~
+@10190 = ~Zimno~
+@10191 = ~Ogień~
+@10192 = ~Napięcie między Amn a Wrotami Baldura rośnie, a ta twierdza pozwala kontrolować sporą część wybrzeża. Po zakończeniu działań tutaj mieliśmy ruszyć do Kopalń Nashkel. Tylko że zostaliśmy zauważeni.~
+@10193 = ~To może być groźny przeciwnik i możliwe, że na razie sobie z nim nie poradzisz. Możemy postawić kilka prostych zabezpieczeń, by duch nie wydostał się stamtąd, póki nie będziesz gotów.~ ~To może być groźny przeciwnik i możliwe, że na razie sobie z nim nie poradzisz. Możemy postawić kilka prostych zabezpieczeń, by duch nie wydostał się stamtąd, póki nie będziesz gotowa.~
+
+/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\ 
+/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\ 
 /////                                                  \\\\\
-///// Peaceful Kaishas resolution                      \\\\\
-/////                                                  \\\\\
-/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
+///// Peaceful Kaishas resolution                      \\\\\ 
+/////                                                  \\\\\ 
+/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\ 
 /////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
 
-@21604 = ~Dlaczego walczymy? Nie mogę zostawić was przy życiu, po tym, czego się dowiedzieliście. Mogliśmy żyć w pokoju, ale teraz, nigdy się na to nie zgodzicie; przyjdą inni, żeby nas zabić albo pojmać. Na świecie nie brakuje poszukiwaczy przygód, prawda? Nie, pozostaje nam tylko walka, w której musicie zginąć! Jeśli Selaad powróci, wciąż będziemy mieć nadzieję, ale wy nam już nie pomożecie.~
+@21604 = ~Dlaczego walczymy? Nie mogę zostawić was przy życiu, po tym, czego się dowiedzieliście. Mogliśmy żyć w pokoju, ale teraz, nigdy się na to nie zgodzicie, przyjdą inni, by nas zabić albo pojmać. Na świecie nie brakuje poszukiwaczy przygód, prawda? Nie, pozostaje nam tylko walka, w której musicie zginąć! Jeśli Selaad powróci, wciąż będziemy mieć nadzieję, ale wy nam już nie pomożecie.~
 @21605 = ~Kaishas, walczyliśmy tylko dlatego, że zostaliśmy do tego zmuszeni. To nie była nasza wina, lecz twoja i nie ma takiej potrzeby, by nadal to trwało.~
 @21606 = ~Zostaliśmy zmuszeni do walki, Kaishas, i walczyliśmy dzielnie. Czy naprawdę uważasz, że powstrzymasz nas przed dostaniem się na pokład tego statku?~
 @21607 = ~Wasza wioska i tunele pod nią są teraz wypełnione ciałami waszego rodzaju. Jeśli naprawdę chcesz walczyć, tak się stanie... ale popełniasz błąd.~
 @21608 = ~Zatem giń. Jeśli jesteś potworem, potraktuję cię jak jednego z nich.~
-@21609 = ~Cóż za łaskawość, lecz jeśli odpłyniecie i tak nas zniszczycie. Przybędą tu inni; inni głupcy, jedynie po to, by walczyć ze „złem”, jakim rzekomo jesteśmy. Nie, musimy pozostać tu sami, a wy razem z nami. Umrzyjcie i zaśnijcie, a nie zaznacie samotności. Może spróbujemy znowu, kiedy Selaad powróci. Do tego jednak czasu zostajemy.~
+@21609 = ~Cóż za łaskawość, lecz jeśli odpłyniecie i tak nas zniszczycie. Przybędą tu inni, inni głupcy, jedynie po to, by walczyć ze „złem”, jakim rzekomo jesteśmy. Nie, musimy pozostać tu sami, a wy razem z nami. Umrzyjcie i zaśnijcie, a nie zaznacie samotności. Może spróbujemy znowu, kiedy Selaad powróci. Do tego czasu jednak zostajemy.~
 @21610 = ~Kaishas, nie ma takiej potrzeby. To nie jest mój wybór, lecz jeśli będziemy musieli, to zabijemy cię. Czy naprawdę uważasz, że nas powstrzymasz, skoro nie udało się to Karougowi i Daese?~
 @21611 = ~Ja... obawiam się, że nie możemy. Ale spróbujemy. Nie mamy żadnego wyboru.~
 @21612 = ~Kaishas, to szaleństwo. Zmierzasz ku swej śmierci, a ja nawet nie chcę cię zabić!~
 @21613 = ~Może i nie. Ale jesteście ranni i wyczerpani, a wataha jest tuż za wami. Nawet poszukiwacze przygód nie mogą walczyć aż tak długo. Niestety, tak już musi być. Naprawdę, przykro mi.~
 @21614 = ~Tajemnicza wyspa
 
-Z niechęcią stanęliśmy do walki z Kaishas. Według niej nie było chyba żadnego innego wyjścia. Wspomniała, że być może dana im byłaby „druga szansa”, gdyby wrócił do nich Selaad. Jeśli dobrze pamiętam, to ich wódz, który kiedyś zaginął.~
+Z niechęcią stanęliśmy do walki z Kaishas. Według niej nie było chyba żadnego innego wyjścia. Wspomniała, że być może dana im byłaby druga szansa, gdyby wrócił do nich Selaad. Jeśli dobrze pamiętam, to ich przywódca, który kiedyś zaginął.~
 @21615 = ~Może i są z nas potwory, ale robimy to, co musimy, by przetrwać.~
 @21616 = ~Przypominasz mi tylko to, że tak musi być. Zbyt wiele wydarzyło się między nami. Nie wiem, czy cię powstrzymamy, czy nie, ale na pewno zaraz się przekonamy.~
 @21617 = ~Jaki wybór mamy? Jeśli poznacie prawdę, zawiśnie nad nami zguba!~
@@ -419,15 +883,15 @@ Z niechęcią stanęliśmy do walki z Kaishas. Według niej nie było chyba żad
 @21619 = ~Możesz nam zaufać. Nikomu nie powiemy o twoim ludzie. Będzie tak, jakbyśmy nigdy nie dopłynęli do tego miejsca.~
 @21620 = ~Giń godnie... jest mi naprawdę przykro, że kończy się to w taki sposób.~
 @21621 = ~Jak bardzo chciałabym wam wierzyć! Ale zrozum, przyszłość mego ludu wisi na włosku. Nie mogę podjąć takiego ryzyka.~
-@21622 = ~Ryzykowaliśmy nasze życie każdego dnia dla twojego przeklętego ludu, od kiedy morze wyrzuciło nas na brzeg! Co więcej, mamy uczynić, aby cię przekonać? Jak wiele jeszcze niemowląt mamy uratować z rąk łakowilków?~
-@21623 = ~Ryzykowaliśmy nasze życie każdego dnia dla twojego przeklętego ludu, od kiedy morze wyrzuciło nas na brzeg! Co więcej, mamy uczynić, aby cię przekonać?~
+@21622 = ~Ryzykowaliśmy nasze życie każdego dnia dla twojego przeklętego ludu, od kiedy morze wyrzuciło nas na brzeg! Co więcej mamy uczynić, by cię przekonać? Jak wiele jeszcze niemowląt mamy uratować z rąk łakowilków?~
+@21623 = ~Ryzykowaliśmy nasze życie każdego dnia dla twojego przeklętego ludu, od kiedy morze wyrzuciło nas na brzeg! Co więcej mamy uczynić, aby cię przekonać?~
 @21624 = ~Nic nie możecie uczynić. Naprawdę jest mi przykro.~
 @21625 = ~Ty... nie możesz nic zrobić. Maralee będzie na zawsze wdzięczna za wasze uczynki... tak jak i ja. Choć było to odważne, zrobiliście to, nie zdając sobie sprawy z naszej prawdziwej natury.~
 @21626 = ~A teraz i mnie. Przygotuj się, Kaishas. Tu się to skończy.~
 @21627 = ~To niedorzeczne. Twoja niewdzięczność przyprawia mnie o mdłości. Miałem nadzieję, że nie będę musiał uważać cię za potwora, ale wygląda na to, że się myliłem.~ ~To niedorzeczne. Twoja niewdzięczność przyprawia mnie o mdłości. Miałam nadzieję, że nie będę musiała uważać cię za potwora, ale wygląda na to, że się myliłam.~
-@21628 = ~Kaishas, czy bierzesz mnie za głupca? Wiedziałem, że byliście wilkołakami, jeszcze zanim porozmawiałem z Karougiem... Szczerze mówiąc, to w ciągu pięciu minut od wejścia do wioski, już wydawała mi się ona cholernie podejrzana! Jeśli zamierzasz nas zabić, ruszaj śmiało, ale, na litość Ao, nie obrażaj naszej inteligencji!~ ~Kaishas, czy bierzesz mnie za głupią? Wiedziałam, że byliście wilkołakami, jeszcze zanim porozmawiałem z Karougiem... Szczerze mówiąc, to w ciągu pięciu minut od wejścia do wioski, już wydawała mi się ona cholernie podejrzana! Jeśli zamierzasz nas zabić, ruszaj śmiało, ale, na litość Ao, nie podważaj naszej inteligencji!~
+@21628 = ~Kaishas, czy bierzesz mnie za głupca? Wiedziałem, że byliście wilkołakami, jeszcze nim porozmawiałem z Karougiem... Szczerze mówiąc, to w ciągu pięciu minut od wejścia do wioski, już wydawała mi się ona cholernie podejrzana! Jeśli zamierzasz nas zabić, ruszaj śmiało, ale, na litość Ao, nie obrażaj naszej inteligencji!~ ~Kaishas, czy bierzesz mnie za głupią? Wiedziałam, że byliście wilkołakami, jeszcze nim porozmawiałem z Karougiem... Szczerze mówiąc, to w ciągu pięciu minut od wejścia do wioski, już wydawała mi się ona cholernie podejrzana! Jeśli zamierzasz nas zabić, ruszaj śmiało, ale, na litość Ao, nie podważaj naszej inteligencji!~
 @21629 = ~Nie podważam ani waszej inteligencji, ani waszego męstwa. Ale jako przywódczyni muszę dopełnić swoich obowiązków. Nie mogę ryzykować tego, że mnie okłamujesz.~
-@21630 = ~Kaishas, proszę, poczekaj! <CHARNAME> nie kłamie! On i ja zbliżyliśmy się do siebie... na długo po tym, jak dowiedział się prawdy o nas! Oszczędź go. Może i zna naszą naturę, ale zachowa to w tajemnicy.~ ~Kaishas, proszę, poczekaj! <CHARNAME> nie kłamie! Ona i ja zbliżyłyśmy się do siebie... na długo po tym, jak dowiedziała się prawdy o nas! Oszczędź ją. Może i zna naszą naturę, ale zachowa to w tajemnicy.~
+@21630 = ~Kaishas, proszę, poczekaj! <CHARNAME> nie kłamie! On i ja zbliżyliśmy się do siebie... na długo po tym, jak dowiedział się prawdy o nas! Oszczędź go. Może i zna naszą naturę, ale zachowa to w tajemnicy.~ ~Kaishas, proszę, poczekaj! <CHARNAME> nie kłamie! Ona i ja zbliżyliśmy się do siebie... na długo po tym, jak dowiedziała się prawdy o nas! Oszczędź ją. Może i zna naszą naturę, ale zachowa to w tajemnicy.~
 @21631 = ~Ja...~
 @21632 = ~Kaishas, mój Peladan wciąż żyje dzięki tym odszczepieńcom. Czy mam pozwolić mu dorastać wiedząc, że zarżnęliśmy jego wybawców? Że nie jesteśmy potworami tylko z postaci, ale i z natury?~
 @21633 = ~Ja... okazałam się głupia. <CHARNAME>, wybacz, że dopuściłam do tego, byśmy zrównali się z bestiami. Ale jesteśmy lepsi niż Karoug... dziękuję wam, za przypomnienie mi o tym, o czym zapomniałam.~
@@ -436,25 +900,25 @@ Z niechęcią stanęliśmy do walki z Kaishas. Według niej nie było chyba żad
 @21636 = ~<CHARNAME>, nigdy się już nie spotkamy. I... smuci mnie to. Pamiętaj o mnie, nawet jeśli zapomnisz wszystko inne o naszym ludzie.~
 @21637 = ~Tajemnicza wyspa
 
-Udało nam się przekonać Kaishas Gan, aby puściła nas w pokoju... z niewielką pomocą od Delainy. Urocza dziewczyna, przypuszczam jednak, że pewne rzeczy nie były nam przeznaczone.~
+Udało nam się przekonać Kaishas Gan, aby puściła nas w pokoju... z niewielką pomocą Delainy. Urocza dziewczyna, przypuszczam jednak, że pewne rzeczy nie były nam przeznaczone.~
 @21638 = ~Tajemnicza wyspa
 
-Udało nam się przekonać Kaishas Gan, aby puściła nas w pokoju... z niewielką pomocą od Durlylego. Było coś szczególnego między nami... ale przypuszczam, że pewne rzeczy nie były nam przeznaczone.~
+Udało nam się przekonać Kaishas Gan, aby puściła nas w pokoju... z niewielką pomocą Durlylego. Było coś szczególnego między nami... przypuszczam jednak, że pewne rzeczy nie były nam przeznaczone.~
 @21639 = ~W rzeczy samej. Naprawdę mi przykro.~
 @21640 = ~Zawstydzacie mnie, obcy. Mamy wobec was wielki dług. Jednak to już koniec moich obowiązków jako przywódczyni. Nie mogę ryzykować, że mnie okłamujecie.~
-@21641 = ~Powróciliście! I należycie do wata... Wyczuwam to w was. Ale gdzie jest Kaishas? Gdzie jest moja wybranka?~
+@21641 = ~Powróciliście! I należycie do watahy... Wyczuwam to w was. Ale gdzie jest Kaishas? Gdzie jest moja wybranka?~
 @21642 = ~Dlaczego nas wysłałeś? Co miało się wydarzyć na wyspie?~
 @21643 = ~Pozostała na wyspie. Twoja wybranka niemal nas zabiła, kiedy odrzuciliśmy klątwę, którą nas obdarzyła... ale ostatecznie wykazała się mądrością. Zdejmij z nas ten „dar” i wróć do niej, MENDASIE. Tu niczego dla ciebie nie ma.~
-@21644 = ~Dziennik okrętowy nic nie znaczył! Balduran nic nie znaczył! Odmówił przyjęcia daru od naszych przodków. Mieliście jedynie oddać mapy Kaishas i zabić Karouga, żeby nie mógł podążyć za nami. Kaishas sprowadziłaby stado tutaj, gdzie przygotowałem dla nich miejsce. Nędznicy! Nie potrafiliście dokonać tak prostej rzeczy? Zamiast tego porzuciliście moją rodzinę i skradliście łódź, żeby ratować siebie?~
-@21645 = ~Czas już zakończyć żarty, Mendasie. Czas, żebyś zapłacił za swe kłamstwa i zło. Przygotuj się na śmierć.~
+@21644 = ~Dziennik okrętowy nic nie znaczył! Balduran nic nie znaczył! Odmówił przyjęcia daru od naszych przodków. Mieliście jedynie oddać mapy Kaishas i zabić Karouga, by nie mógł podążyć za nami. Kaishas sprowadziłaby stado tutaj, gdzie przygotowałem dla nich miejsce. Nędznicy! Nie potrafiliście dokonać tak prostej rzeczy? Zamiast tego porzuciliście moją rodzinę i skradliście łódź, by ratować siebie?~
+@21645 = ~Czas już skończyć żarty, Mendasie. Czas, byś zapłacił za swe kłamstwa i zło. Przygotuj się na śmierć.~
 @21646 = ~Tutaj się to kończy. Zdejmij z nas „dar” i wróć do swej wybranki, Mendasie. Tu niczego dla ciebie nie ma.~
 @21647 = ~Psy! Nie jesteście warci, by zginąć z mojej ręki, ale i tak zginiecie! Do mnie, Baresh! Krwawo się rozliczymy!~
 @21648 = ~Tajemnicza wyspa
 
-Tajemnica wyspy została wyjaśniona. Mendas, a właściwie Selaad, posłał nas na nią pod fałszywym pretekstem, byśmy odzyskali dowód, o którym mówiono, że jest pozostałością statku Baldurana. Rzeczywiście okazało się, że jest to wrak statku tego podróżnika, chociaż jego osobiste losy ciągle pozostają tajemnicą. Podczas ostatniej wyprawy załoga statku została w którymś momencie zarażona likantropią. Statek utknął na mieliźnie i został zniszczony, a dwa szczepy likantropów, wilkołaki i łakowilki, zeszły na ląd, by walczyć ze sobą o przetrwanie. Lepiej zorganizowane wilkołaki zbudowały wioskę – tę, w której pobliżu się rozbiliśmy w czasie naszej podróży. Chaotyczne łakowilki osiedliły się we wraku statku Baldurana i odtąd oba szczepy trwały w pełnej napięcia koegzystencji. Wreszcie Selaad podjął ryzyko pożeglowania na kontynent i kazał nazywać siebie Mendas. Jakimś cudem udało mu się dotrzeć do celu. Gdy dowiedział się, że ktoś w końcu odnalazł wyspę, wymyślił przekonującą historyjkę i najpierw namówił nas do kradzieży map morskich, a później do podróży na wyspę i przekazania ich swej wilkołaczej towarzyszce. Ona nas wmanewrowała w zabicie łakowilków, a potem zaraziła likantropią, chcąc, żebyśmy przyłączyli się do szczepu, lub zginęli w walce. Zabiliśmy ją, odebraliśmy mapy i pożeglowaliśmy do domu, by ostatecznie ujawnić prawdę o podwójnym obliczu Mendasa. Zdaje się, że los bardzo lubi sobie z nami igrać.~
+Tajemnica wyspy została wyjaśniona. Mendas, a właściwie Selaad, posłał nas na nią pod fałszywym pretekstem, byśmy odzyskali dowód, o którym mówiono, że jest pozostałością statku Baldurana. Rzeczywiście okazało się, że jest to wrak statku tego podróżnika, chociaż jego osobiste losy ciągle pozostają tajemnicą. Podczas ostatniej wyprawy załoga statku została w którymś momencie zarażona likantropią. Statek utknął na mieliźnie i został zniszczony, a dwa szczepy likantropów, wilkołaki i łakowilki, zeszły na ląd, by walczyć ze sobą o przetrwanie. Lepiej zorganizowane wilkołaki zbudowały wioskę – tę, w której pobliżu się rozbiliśmy w czasie naszej podróży. Chaotyczne łakowilki osiedliły się we wraku statku Baldurana i odtąd oba szczepy trwały w pełnej napięcia koegzystencji. Wreszcie Selaad podjął ryzyko pożeglowania na kontynent i kazał nazywać siebie Mendas. Jakimś cudem udało mu się dotrzeć do celu. Gdy dowiedział się, że ktoś w końcu odnalazł wyspę, wymyślił przekonującą historyjkę i najpierw namówił nas do kradzieży map morskich, a później do podróży na wyspę i przekazania ich swej wilkołaczej towarzyszce. Ona nas wmanewrowała w zabicie łakowilków, a potem zaraziła likantropią, chcąc, byśmy przyłączyli się do szczepu, lub zginęli w walce. Zabiliśmy ją, odebraliśmy mapy i pożeglowaliśmy do domu, by ostatecznie ujawnić prawdę o podwójnym obliczu Mendasa. Zdaje się, że los bardzo lubi sobie z nami igrać.~
 @21649 = ~Nie pojmuję tego Mendasie, czy raczej Selaadzie. Skoro jesteś przywódcą wilkołaków, dlaczego sam nie popłynąłeś na wyspę?~
-@21650 = ~Nie jestem żeglarzem. Zostałem, żeby przygotować miejsce dla mojego ludu. Przez pokolenia byliśmy uwięzieni na tej wyspie. Nadszedł czas powrotu do domu, do kraju przodków. Potrzebowali map, a ja potrzebowałem awanturników, którzy nie zadają zbyt wielu pytań. A jednak zawiedliście. Pytam po raz wtóry: gdzie jest Kaishas?~
-@21651 = ~Zdjąć? Coś ty im naopowiadała moja nierozważna wybranko? To nie klątwa, by ją zdjąć. To dar, którym należy się rozkoszować. Można to „wyleczyć” tylko poprzez zabicie wodza wilkołaków. I to ja jestem tym wodzem i uznaję was za niegodnych mojej watahy. Dzisiaj umrzecie. Do mnie, Beresh! Krwawo się rozliczymy!~
+@21650 = ~Nie jestem żeglarzem. Zostałem, by przygotować miejsce dla mojego ludu. Przez pokolenia byliśmy uwięzieni na tej wyspie. Nadszedł czas powrotu do domu, do kraju przodków. Potrzebowali map, a ja potrzebowałem awanturników, którzy nie zadają zbyt wielu pytań. A jednak zawiedliście. Pytam po raz wtóry: gdzie jest Kaishas?~
+@21651 = ~Zdjąć? Coś ty im naopowiadała moja nierozważna wybranko? To nie klątwa, by ją zdjąć. To dar, którym należy się rozkoszować. Można to „wyleczyć” tylko poprzez zabicie wodza wilkołaków. I to ja jestem tym wodzem i uznaję was za niegodnych mojej watahy. Dzisiaj umrzecie. Do mnie, Baresh! Krwawo się rozliczymy!~
 @21652 = ~Selaad Gan jest wodzem prawdziwego ludu. Czeka na powrót swojej wybranki Kaishas. Dlaczego nie powróciliście wraz z nią?~
 @21653 = ~Nie ty będziesz zadawał nam pytania. Jaką rolę pełnisz?~
 @21654 = ~Chyba zostaliśmy oszukani. Kaishas nie żyje, a jej zbrodnicze plemię zginęło wraz z nią.~
@@ -482,7 +946,7 @@ Udało nam się osiągnąć pokojowe rozwiązanie z Kaishas. Chociaż ona sama u
 /////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
 /////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
 
-@30001 = ~Przywódca Kultu mowanicznego~
+@30001 = ~Przywódca mowanicznego kultu~
 @30002 = ~Mowaniczny kultysta~
 
 /////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
@@ -494,35 +958,33 @@ Udało nam się osiągnąć pokojowe rozwiązanie z Kaishas. Chociaż ona sama u
 /////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
 
 @40001 = ~Kołczan obfitości~
-@40002 = ~Historia tego magicznego kołczanu dawno już poszła w zapomnienie, choć prawdopodobnie miała ona coś wspólnego z trudnym do wyjaśnienia, lecz dobrze udokumentowanym brakiem dobrych wytwórców strzał podczas Czasu Niepokojów.
+@40002 = ~Historia tego magicznego kołczana dawno już poszła w zapomnienie, choć prawdopodobnie miała ona coś wspólnego z trudnym do wyjaśnienia, lecz dobrze udokumentowanym brakiem dobrych wytwórców strzał podczas Czasu Niepokojów.
 
 PARAMETRY:
 
 Nieskończona ilość strzał~
 @40003 = ~Futerał obfitości~
-@40004 = ~Historia tego magicznego futerału dawno już poszła w zapomnienie, choć prawdopodobnie miała ona coś wspólnego z trudnym do wyjaśnienia, lecz dobrze udokumentowanym brakiem dobrych wytwórców bełtów podczas Czasu Niepokojów.
+@40004 = ~Historia tego magicznego futerału na bełty dawno już poszła w zapomnienie, choć prawdopodobnie miała ona coś wspólnego z trudnym do wyjaśnienia, lecz dobrze udokumentowanym brakiem dobrych wytwórców bełtów podczas Czasu Niepokojów.
 
 PARAMETRY:
 
 Nieskończona ilość bełtów~
 @40005 = ~Torba obfitości~
-@40006 = ~Choć ta torba na pociski do procy jest teraz pusta, to wciąż otacza ją potężna magiczna aura.
+@40006 = ~Choć ta torba na pociski do procy, wyprodukowana z miękkiej tkaniny, jest teraz pusta, to wciąż otacza ją potężna magiczna aura.
 
 PARAMETRY:
 
 Nieskończona ilość pocisków do procy~
 @40007 = ~Ciemnofioletowy kamień Ioun~
-@40008 = ~Ciemnofioletowy kamień Ioun
-Ten kamień o kolorze ciemnego fioletu pozwala noszącemu widzieć w ciemności.
+@40008 = ~Ten kamień o kolorze ciemnego fioletu pozwala noszącemu widzieć w ciemności.
 
 PARAMETRY:
 
 Specjalne: 
- Infrawizja na 20 metrów
+ Zapewnia noszącemu infrawizję na odległość 20 metrów
 Waga: 2~
 @40009 = ~Migoczący biały kamień Ioun~
-@40010 = ~Migoczący biały kamień Ioun
-Ten kamień jest zimny w dotyku i promieniuje energią.
+@40010 = ~Ten kamień jest zimny w dotyku i promieniuje energią.
 
 PARAMETRY:
 
@@ -531,7 +993,7 @@ Specjalne:
 Waga: 2~
 @40013 = ~Katana +2, Tsu-O-Shi~
 @40014 = ~Katana +2, Tsu-O-Shi
-Tsu-O-Shi, zwana również "Ostrzem Pożądania", wykuta została ponad pięć wieków temu, przez mistrza Murakakena Shinji, którego umiejętności były tak wielkie, że podobno był w stanie nadać duszę tworzonej broni. Tsu-O-Shi przez lata była w posiadaniu rodziny Kasune, do czasu, gdy ujrzał ją znany wielbiciel mieczy Fushima Takagi. Popadł w obsesję na jej punkcie i dążył wszelkimi sposobami do jej zdobycia. Ostatecznie wynajął wojownika ninja, aby ukradł dla niego katanę. Kiedy ninja dostarczył mu broń, Takagi użył jej, aby nikt nie mógł powiązać go z prawowitymi właścicielami. Takagi ukrył miecz. Często powracał do kryjówki, gdzie kontemplował jego piękno i doskonałość. W dniu śmierci Takagiego jego duch odmówił opuszczenia Torilu i pozostawienia miecza, stając się jednością z nim. Od tego dnia każdy, kto dzierży Tsu-O-Shi, musi wystrzegać się ducha Takagiego Fushimy, który, aby pozostać na Torilu z przedmiotem swego pragnienia, wysysa życie z władającego bronią.
+Tsu-O-Shi, zwana również „Ostrzem Pożądania”, wykuta została ponad pięć wieków temu, przez mistrza Murakakena Shinji, którego umiejętności były tak wielkie, że podobno był w stanie nadać duszę tworzonej broni. Tsu-O-Shi przez lata była w posiadaniu rodu Kasune, do czasu, gdy ujrzał ją znany wielbiciel mieczy Fushima Takagi. Popadł w obsesję na jej punkcie i dążył wszelkimi sposobami do jej zdobycia. Ostatecznie wynajął klan ninja, aby ukradli dla niego katanę. Kiedy ninja dostarczyli mu broń, Takagi użył jej do ich wycięcia, by nikt nie mógł powiązać go z prawowitymi właścicielami. Takagi ukrył miecz. Często powracał do kryjówki, gdzie kontemplował jego piękno i doskonałość. W dniu śmierci Takagiego jego duch odmówił opuszczenia Torilu i pozostawienia miecza, stając się jednością z nim. Od tego dnia każdy, kto dzierży Tsu-O-Shi, musi wystrzegać się ducha Fushimy Takagiego, który, aby pozostać na Torilu z przedmiotem swego pragnienia, wysysa życie z władającego bronią.
 
 PARAMETRY:
 
@@ -558,3 +1020,685 @@ Nie może używać:
 @40020 = ~Modyfikacja Inteligencji~
 @40021 = ~Modyfikacja Siły~
 @40022 = ~Świątynia Gullykin~
+
+/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
+/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
+/////                                                  \\\\\
+///// shaman - Dreamheart                              \\\\\
+/////                                                  \\\\\
+/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
+/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
+
+// since this component is ee-only, I've put all strings in ee.tra
+
+/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
+/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
+/////                                                  \\\\\
+///// Monk - Restoring Saiai no Hito                   \\\\\
+/////                                                  \\\\\
+/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
+/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
+
+@70001 = ~Inoshishi~
+@70002 = ~Woskodań Chciwa~
+@70003 = ~Szabrownik Timothy~
+@70004 = ~Jęczący troll~
+@70005 = ~Amulet ostrza~
+@70006 = ~Taki amulet zwykle ukrywa się w rękojeści katany, tuż pod skórzanym oplotem. Ten konkretny egzemplarz wygląda na bardzo stary.~
+@70007 = ~Rękojeść katany~
+@70008 = ~Wygląda na rękojeść złamanej katany. Być może jest częścią Saiai no Hito, słynnego kozakurańskiego miecza wykonanego przez Ne Kurosunę z myślą o innym mnichu, Shiroume Yakuchim.
+
+Być może wciąż da się go naprawić... jeśli uda się odnaleźć ostrze.~
+@70009 = ~Ostrze katany~
+@70010 = ~Wygląda na ostrze złamanej katany. Być może jest częścią Saiai no Hito, słynnego kozakurańskiego miecza wykonanego przez Ne Kurosunę z myślą o innym mnichu, Shiroume Yakuchim.
+
+Być może wciąż da się go naprawić... jeśli uda się odnaleźć rękojeść.~
+@70011 = ~Kin no Kemono~
+@70012 = ~Te bransolety powstały w Kozakurze. Są ciepłe w dotyku i choć bardzo lekkie, sprawiają wrażenie niezwykle wytrzymałych. Zaklęła je potężna kapłanka imieniem Ume, nosząca imię jednego z najsłodszych owoców Kozakury. Pomagają zachować jasność i równowagę umysłu nawet wtedy, gdy gniew próbuje przejąć kontrolę nad mnichem. W walce prowadzą też jego ciosy, zwiększając ich celność.
+
+PARAMETRY:
+
+Specjalne:
+ +2 do TraK0 w walce wręcz
+ Niewrażliwość na szał
+Waga: 1
+Może używać:
+ Mnich~
+@70013 = ~Saiai no Hito~
+@70014 = ~Miecz ten znany jest jako Saiai no Hito. Stworzył go Ne Kurosuna, dawny członek Klasztoru Saku. Należał do pierwszych mnichów, którzy do niego wstąpili, i przez wiele lat pobierał tam nauki. Słynął z bystrego umysłu i pełnych gracji technik. Był też niezwykle silny, prawdopodobnie należał do najsilniejszych mnichów Klasztoru Saku w czasach, gdy jeszcze w nim przebywał.
+W dziesiątym roku pobytu w klasztorze zaczął darzyć uczuciem Shiroume Yakuchiego, innego z tamtejszych mnichów. Choć Ne można było nazwać mistrzem dyscypliny, ciała i strategii, na coś takiego nie był przygotowany. Jego poprzedni ukochany zginął z rąk bandytów. Ne nie spodziewał się, że jeszcze kiedykolwiek obdarzy kogoś podobnym uczuciem, a już na pewno nie kogoś z tego samego klasztoru. Budziło to w nim niepokój i rozdzierało między dawną a nową miłością. Nie wiedział, czy powinien kiedykolwiek wyznać Shiroume, co do niego czuje. Co, jeśli ten nie zdoła odwzajemnić jego uczuć? Zmieniłoby to ich przyjaźń? I czy nie byłaby to zdrada wobec jego dawnego ukochanego?
+Po kilku miesiącach Ne uznał, że jeśli chce zrozumieć swoje uczucia i zdecydować, co z nimi począć, musi opuścić klasztor. Potrzebował samotności, by rozmyślać, modlić się o odpowiedzi i szukać oświecenia. Ponieważ lubił medytować podczas pracy, zaczął wykuwać miecze. Z czasem doprowadziło go to do stworzenia tej właśnie broni: Saiai no Hito. Miecz miał być podarunkiem dla Shiroume, gdyż Ne doszedł do wniosku, że spokój można osiągnąć jedynie dzięki szczerości. Miał nadzieję, że... być może mistrz Yakuchi go zrozumie, da im szansę albo przynajmniej pomoże ocalić ich przyjaźń. Ne uznał, że byłoby to zdradą jego dawnej miłości. Wciąż szanował swoją przeszłość. Wciąż o niej pamiętał.
+Saiai no Hito miało być symbolem miłości, więzi i oświecenia. Ne Kurosuna został jednak zabity w drodze powrotnej do klasztoru. Ostrze przepadło i trudno powiedzieć, jak ono... a właściwie jego części trafiły na Wybrzeże Mieczy. To właśnie tam miecz został ponownie wykuty i odzyskał dawną świetność.
+Magia zaklęta w tym mieczu miała wspomagać jego właściciela i zapewniać mu znaczną przewagę w walce. Jeśli wierzyć opowieściom, miała również chronić serce mnicha, by już nigdy nie zostało zdruzgotane ani złamane.
+
+PARAMETRY:
+
+Obrażenia: 1K10 +1, +1 od ognia
+TraK0: +1
+Typ obrażeń: sieczne
+Specjalne:
+ Raz dziennie, po użyciu przez mnicha, zapewnia +1 atak na rundę oraz +10% odporności na obrażenia obuchowe na 3 tury
+ Traktowana jako broń +3
+Waga: 5
+Opóźnienie: 3
+Rodzaj biegłości: katana
+Typ broni: 1-ręczna
+Wymagana siła: 6
+Nie może używać:
+ Druid
+ Kapłan
+ Mag~
+@70015 = ~Grzywa Inoshishiego~
+@70016 = ~Pierścień ten znany jest jako Grzywa Inoshishiego. Osoby znające język Kozakury wiedzą, że „inoshishi” oznacza „dzika”.
+
+PARAMETRY:
+
+Specjalne:
+ +1 do Klasy Pancerza przeciw broniom obuchowym~
+@70017 = ~Poszukiwaczu przygód! Dobrze widzieć tu kogoś podobnego do mnie, kogoś, kto kroczy ścieżką dyscypliny. Jestem Inoshishi. Inoshishi z Dojyu, członek Klasztoru Saku.~ ~Poszukiwaczko przygód! Dobrze widzieć tu kogoś podobnego do mnie, kogoś, kto kroczy ścieżką dyscypliny. Jestem Inoshishi. Inoshishi z Dojyu, członek Klasztoru Saku.~
+@70018 = ~Podobnego do siebie?~
+@70019 = ~Skąd wiesz, że cokolwiek nas łączy, Inoshishi?~
+@70020 = ~Miło cię poznać, Inoshishi.~
+@70021 = ~Kogoś, kto zna siłę płynącą z równowagi i dyscypliny. Od dawna ćwiczę walkę bez broni, ucząc się przy tym panować nad własnym ciałem i siłą. Nie wiem, ile naprawdę nas łączy, ale widzę po tobie, że droga, o której mówię, nie jest ci obca.~
+@70022 = ~Mnie również. Tym bardziej cieszy mnie, że najwyraźniej rozumiesz, co mam na myśli. Doskonalenie walki bez broni, panowanie nad ciałem oraz zachowanie bystrego i spokojnego umysłu są ważną częścią mojego życia.~
+@70023 = ~Przybyłem z odległych krain Kara-Tur, a dokładniej z Kozakury. Sprowadziła mnie tutaj pewna misja, lecz muszę przyznać, że czuję się trochę zagubiony. Wybrzeże Mieczy... bardzo różni się od moich rodzinnych stron, przez co wszystko zajmuje mi więcej czasu, niż się spodziewałem.~
+@70024 = ~Co sprowadziło cię aż tutaj, Inoshishi? Na czym polega twoja misja?~
+@70025 = ~Słuchaj, ani ty, ani twoja misja mnie nie obchodzicie. Mam własne sprawy. Bądź tak miły i zejdź mi z drogi.~
+@70026 = ~Przybyłem w poszukiwaniu potężnego ostrza, katany zwanej Saiai no Hito. Wykuł ją Ne Kurosuna, jeden z pierwszych członków naszego klasztoru. Jeśli nasze zapiski są dokładne, zrzekł się swojego miejsca i opuścił bractwo. Niektórzy twierdzą, że odszedł po tym, jak zakochał się w innym bracie, Shiroume Yakuchim. Uczucie to budziło w Ne wiele niepokoju, ponieważ wcześniej stracił już ukochanego, zabitego przez bandytów...~
+@70027 = ~Z tego, co zdołaliśmy ustalić, chciał w samotności przemyśleć swoją przeszłość, teraźniejszość i przyszłość. Powrót uczuć, których już się nie spodziewał, zupełnie go zaskoczył. Zdawało mu się, że w ten sposób zdradza pamięć dawnego ukochanego. Odnaleźliśmy jego dziennik i dowiedzieliśmy się, jak bardzo rozdzierały go dawna i nowa miłość oraz wybór drogi, którą powinien podążyć.~
+@70028 = ~Musiał przeżywać prawdziwe rozterki, skoro skłoniły go do opuszczenia klasztoru.~
+@70029 = ~Ha! Dobrze wiedzieć, że mężczyźni też potrafią pogubić się we własnych myślach i uczuciach, a nie tylko doprowadzać do tego nas! Hmf!~
+@70030 = ~Ach, serce i strach potrafią zaprowadzić człowieka w najdziwniejsze miejsca, prawda? Heh.~
+@70031 = ~R-rozumiem go i jego potrzebę zrozumienia tego, co dzieje się we własnym wnętrzu. Zwłaszcza gdy w grę w-wchodzą takie uczucia i trzeba zdecydować, co z nimi z-zrobić. I czy w ogóle je wyznać.~
+@70032 = ~Kiedy w grę wchodzi namiętność, bardzo łatwo stracić głowę. Dlatego najlepiej zawsze pamiętać, czego właściwie się pragnie. I oczywiście jak bardzo się tego pragnie.~
+@70033 = ~Praca była dla niego formą medytacji. Zbudował kuźnię i zaczął wykuwać miecze. Niektórzy twierdzą, że w każdym z nich próbował zawrzeć własne pytania, wątpliwości i nadzieje. Właśnie w ten sposób powstało Saiai no Hito, ostrze, o którym ci wspominałem.~
+@70034 = ~Pewnie zastanawiasz się, dlaczego w ogóle ci o tym opowiadam.~
+@70035 = ~Zakładam, że masz powód, by opowiadać mi tę historię.~
+@70036 = ~Owszem. Zastanawiam się, do czego właściwie zmierzasz z tą... dość nudną historią.~
+@70037 = ~Słuchaj. Nie obchodzi mnie ani ten miecz, ani twoja opowieść, ani powód, dla którego tu jesteś. Idź zawracać głowę komuś innemu. Muszę już iść.~
+@70038 = ~Widzisz, przez bardzo długi czas historia brata Ne pozostawała zapomniana. Kiedy ją poznaliśmy, długo zastanawialiśmy się, co z nią zrobić. W końcu uznaliśmy, że powinniśmy odnaleźć miecz i umieścić go wśród relikwii naszego klasztoru, obok innych symboli oddania. Zasługuje na to. Tam jest jego miejsce. Brat Ne poświęcił się próbie zrozumienia własnych nadziei i miłości.~
+@70039 = ~Sęk w tym, że Ne od dawna nie żyje, a jego kuźnia przepadła. Co więcej, odkryliśmy, że ktoś w końcu ukradł miecz, który miał być podarunkiem dla jego ukochanego. Próbowaliśmy prześledzić jego losy i ustalić, gdzie może się znajdować. Dowiedzieliśmy się, że opuścił Kozakurę, potem Kara-Tur, aż wreszcie trafił tutaj, na Wybrzeże Mieczy.~
+@70040 = ~To musiała być długa podróż. Potrafię sobie wyobrazić, z iloma trudami mogła się wiązać.~
+@70041 = ~Tylko... Kozakura jest strasznie daleko! Prawda? Nie mam pojęcia, jak KTOŚ mógł dotrzeć aż tak daleko. Chyba że umiał otworzyć jakiś portal? Tak byłoby O WIELE wygodniej. Właściwie musiał umieć, bo inaczej to w ogóle nie ma sensu!~
+@70042 = ~Ileż gadania! I nawet nie o Tiaxie! Streść się, powiedz, czego chcesz, i pozwól nam odmówić pomocy, o którą zaraz poprosisz!~
+@70043 = ~*wzdycha* Naprawdę zamierza poprosić nas o pomoc w odnalezieniu tego miecza? To brzmi jak zadanie niewykonalne.~
+@70044 = ~Na tym właśnie polega moja misja. Mam odnaleźć miecz i zabrać go z powrotem do Klasztoru Saku.~
+@70045 = ~To nie będzie łatwe zadanie.~
+@70046 = ~Ha! Powodzenia! Brzmi jak coś zupełnie niewykonalnego!~
+@70047 = ~Rób, co musisz. To nie moja sprawa. Właściwie i tak straciłem już za dużo czasu na ciebie i twoje opowieści. Muszę iść. Żegnaj.~ ~Rób, co musisz. To nie moja sprawa. Właściwie i tak straciłam już za dużo czasu na ciebie i twoje opowieści. Muszę iść. Żegnaj.~
+@70048 = ~To prawda. Wierzę jednak, że zdołam odzyskać ten miecz.~
+@70049 = ~Może się to wydawać niewykonalne, ale jeśli zachowam czujność i rozwagę, wierzę, że mi się uda.~
+@70050 = ~Chociaż... skoro się nad tym zastanowić, wcale nie muszę robić tego sam. Zechcesz mi pomóc? Oczywiście odwdzięczę się za twoją pomoc.~
+@70051 = ~Ach, „odwdzięczę się”. Właśnie na to słowo czekałem.~
+@70052 = ~Zastanów się. Być może oboje możemy na tym skorzystać.~
+@70053 = ~To ważna misja. Sam powiedziałeś, że sporo nas łączy, źle bym się zatem czuł, zostawiając cię bez pomocy. Powiedz, co mam zrobić. Czego ode mnie potrzebujesz?~ ~To ważna misja. Sam powiedziałeś, że sporo nas łączy, źle bym się zatem czuła, zostawiając cię bez pomocy. Powiedz, co mam zrobić. Czego ode mnie potrzebujesz?~
+@70054 = ~Nie obchodzą mnie ani ty, ani twoje złoto, ani wasze tradycje, ani jakiś głupi miecz. Przykro mi, ale musisz poradzić sobie sam. Poza tym naprawdę muszę już iść. Żegnaj.~
+@70055 = ~Och, dziękuję! Naprawdę bardzo ci dziękuję!~
+@70056 = ~Widzisz, nie bez powodu przybyłem do gospody „Pod Pomocną Dłonią”. Niedawno napadła mnie pewna kobieta, zwykła bandytka, i zabrała część moich rzeczy. Muszę uzupełnić zapasy. Słyszałem też, że znajduje się tu świątynia poświęcona mądrości. Pomyślałem, że może ktoś na miejscu będzie potrafił mi pomóc.~
+@70057 = ~Skoro mamy działać razem, najlepiej będzie porozmawiać z tą osobą wspólnie. Spotkajmy się więc w świątyni i sprawdźmy, czy uda nam się dowiedzieć czegoś o tym, gdzie szukać katany.~
+@70058 = ~Będę czekał w świątyni. Dołącz tam do mnie, proszę.~
+@70059 = ~Rozumiem. Należysz do tych, którzy myślą tylko o sobie. Niech będzie. Nie będę cię więcej niepokoił.~
+@70060 = ~Ach, jesteś! Doskonale. Zobaczmy, czy uda nam się czegoś dowiedzieć o miejscu, w którym może znajdować się miecz.~
+@70061 = ~Cóż, być może wspólnym wysiłkiem uda nam się znaleźć jakiś trop. Dla naszego nowego przyjaciela jest to najwyraźniej sprawa wielkiej wagi.~
+@70062 = ~Bądźmy dobrej myśli! To, co zaginęło, zawsze można odnaleźć! Albo... przeważnie można!~
+@70063 = ~Mądrość! Ach, najlepiej wydobywać ją prosto z czaszki! Tylko nie widzę tu żadnych czaszek, w których można by pogrzebać. Szkoda, byłoby przyjemniej niż tak. Ha!~
+@70064 = ~Ten miecz musi być dla niego naprawdę ważny, co? Ja dałam sobie spokój już po trzech dniach, kiedy dwa lata temu zgubiłeś moją książkę! No nic, zobaczmy, czy dowiemy się czegoś przydatnego.~ ~Ten miecz musi być dla niego naprawdę ważny, co? Ja dałam sobie spokój już po trzech dniach, kiedy dwa lata temu zgubiłaś moją książkę! No nic, zobaczmy, czy dowiemy się czegoś przydatnego.~
+@70065 = ~Wybacz, kapłanko. Potrzebuję twojej rady.~
+@70066 = ~Rady, hmm? Opowiedz mi więcej, młody człowieku, a kto wie, może podzielę się z tobą jedną czy dwiema szczerymi radami.~
+@70067 = ~Przybyłem tutaj w poszukiwaniu starego miecza, Saiai no Hito. Niestety bez powodzenia. Wybrzeże Mieczy jest ogromne i chyba będę potrzebował pomocy. Mam wprawdzie przy sobie jeszcze jedną parę oczu, ale najpierw musimy wiedzieć, gdzie w ogóle zacząć szukać. Liczyłem, że ktoś ze Świątyni Mądrości pomoże nam odnaleźć jakiś trop.~
+@70068 = ~Patrząc na ciebie, chłopcze, mam wrażenie, że masz już za sobą kawał drogi, prawda?~
+@70069 = ~Pozwól więc Gellanie trochę ci pomóc. Będę potrzebowała dwustu sztuk złota oraz czegoś, co pozwoli mi nawiązać więź z poszukiwanym mieczem. Masz przy sobie coś takiego?~
+@70070 = ~Ja...~
+@70071 = ~Masz?~
+@70072 = ~Tylko nie mów, że nie masz niczego, co mogłoby pomóc...~
+@70073 = ~Wspominałem, że mnie obrabowano. Miałem amulet, który według moich braci i sióstr był niegdyś częścią miecza, ukrytą w jego rękojeści. Niestety amulet również mi zabrano.~
+@70074 = ~Przykro mi, chłopcze, ale bez tej części nie zdołam rzucić dla ciebie zaklęcia.~
+@70075 = ~R-rozumiem. Może jednak nie jest jeszcze za późno. Być może wciąż da się odnaleźć tę bandytkę. Mam jeszcze trochę złota i mogę zapłacić za zaklęcie. Trzeba tylko znaleźć kobietę, która mnie napadła.~
+@70076 = ~Tyle że właśnie to nazwałbym trudną częścią, Inoshishi.~ ~Tyle że właśnie to nazwałabym trudną częścią, Inoshishi.~
+@70077 = ~Cóż... możemy spróbować ją znaleźć, ale nie wiem, czy nam się uda...~
+@70078 = ~To jakiś absurd. Wiesz co? Radź sobie sam. Sam szukaj tej kobiety. Daję sobie spokój.~
+@70079 = ~Masz w takich sprawach znacznie większe doświadczenie. Możesz spróbować odzyskać ten amulet? Proszę.~
+@70080 = ~Spróbuję.~
+@70081 = ~Argh... No dobrze...~
+@70082 = ~Nie. Nie mam na to czasu.~
+@70083 = ~Wiesz co? Chyba popełniłem błąd. Radź sobie sam. Żegnaj.~ ~Wiesz co? Chyba popełniłam błąd. Radź sobie sam. Żegnaj.~
+@70084 = ~Dziękuję ci, przyjacielu.~ ~Dziękuję ci, przyjaciółko.~
+@70085 = ~Napadnięto mnie w drodze tutaj z miasta leżącego na południe. Chyba nazywa się... Beregost...?~
+@70086 = ~Może to jej zwykły teren łowiecki. Być może wciąż gdzieś tam jest?~
+@70087 = ~Proszę, rozejrzyj się tam i daj mi znać, czego się dowiesz.~
+@70088 = ~Naprawdę sądziłem, że mi pomożesz, ale najwyraźniej się myliłem.~
+@70089 = ~No, no, no! A kogóż my tu mamy! Ludzie zwykle chodzą ścieżką poniżej, a ja bardzo lubię ich obserwować. Wiesz, czasem mają takie ciężkie torby, że aż wypada im ulżyć i zdjąć z nich trochę tego „brzemienia”. Hahaha!~
+@70090 = ~To ty napadłaś na Inoshishiego.~
+@70091 = ~Co za zbieg okoliczności! Wprost uwielbiam odbierać złodziejom to, co sami ukradli. A ty wyglądasz mi właśnie na taką złodziejkę.~
+@70092 = ~Ten cudzoziemiec? Był łatwym łupem.~
+@70093 = ~Zwykle atakuję z góry, ale bez tej przewagi też potrafię się obronić.~
+@70094 = ~No dalej. Pokaż, na co cię stać!~
+@70095 = ~Udało ci się odzyskać amulet?~
+@70096 = ~Tak. Mam go tutaj.~
+@70097 = ~Jeszcze się tym zajmuję.~
+@70098 = ~Udało ci się go znaleźć?! Wspaniale! Naprawdę bardzo ci dziękuję!~
+@70099 = ~Teraz mamy już wszystko, czego potrzebowaliśmy, więc pani Gellana powinna móc nam pomóc. Zgadza się?~
+@70100 = ~Myślę, że tak. Ach, dawno nikt nie zwracał się do mnie per „pani”, haha! Podejdź teraz i pokaż mi ten amulet.~
+@70101 = ~Oczywiście. Proszę.~
+@70102 = ~I jak, pani Gellano? Udało się czegoś dowiedzieć?~
+@70103 = ~Ja... chyba coś mam, ale to dość niezwykłe! Wygląda na to, że twój miecz został złamany na dwie części.~
+@70104 = ~Co?! Jak?!~
+@70105 = ~Cóż, na takie pytanie nie potrafię ci odpowiedzieć.~
+@70106 = ~Wiesz przynajmniej, gdzie są te części? Gdzie mamy ich szukać?~
+@70107 = ~Tak, coś widziałam. Krótkie przebłyski... obrazy jakichś miejsc, a może raczej związane z nimi odczucia.~
+@70108 = ~Jednym z nich była jakaś wieża. Było tam światło. Być może latarnia morska. Słyszałam wodę, ale także głosy. Trudno powiedzieć, czy należały do duchów, czy... po prostu do ludzi.~
+@70109 = ~A druga część?~
+@70110 = ~Druga była zupełnie gdzie indziej. Tkwiła w czymś... mięsistym. Chyba połknął ją jakiś potwór. Nie wiem, jak to możliwe, ale mimo że ostrze znajduje się w jego wnętrzu, stworzenie nadal żyje. Musi potrafić błyskawicznie leczyć rany albo być odporne nawet na obrażenia zadawane od środka.~
+@70111 = ~Stworzenie znajdowało się w jakimś skalistym miejscu. Widziałam skały, piasek... Wszędzie było bardzo sucho. To niestety wszystko, co wiem.~
+@70112 = ~Nie wiem, czy to wystarczy, chłopcze, ale niczego więcej nie zobaczyłam.~
+@70113 = ~To i tak więcej, niż wiedzieliśmy wcześniej. Dziękuję.~
+@70114 = ~Nie ma za co.~
+@70115 = ~Chodź, przyjacielu. Porozmawiajmy na zewnątrz.~ ~Chodź, przyjaciółko. Porozmawiajmy na zewnątrz.~
+@70116 = ~Cóż, mogło być lepiej. Mogło też być znacznie gorzej.~
+@70117 = ~Znasz Wybrzeże Mieczy lepiej ode mnie, więc mogę cię tylko prosić, byś miał oczy otwarte. Nie wiem, ile jest tu latarni morskich, ale zapewne więcej niż jedna. Do tego stworzenie, o którym wspomniała... gdzieś w suchym, skalistym miejscu. Niewiele nam to mówi, ale może kojarzysz taką okolicę?~ ~Znasz Wybrzeże Mieczy lepiej ode mnie, więc mogę cię tylko prosić, byś miała oczy otwarte. Nie wiem, ile jest tu latarni morskich, ale zapewne więcej niż jedna. Do tego stworzenie, o którym wspomniała... gdzieś w suchym, skalistym miejscu. Niewiele nam to mówi, ale może kojarzysz taką okolicę?~
+@70118 = ~Przestudiuję mapę i popytam ludzi. Ty zaś, jeśli trafisz w miejsce pasujące do któregoś z tych opisów, proszę, rozejrzyj się dokładnie. Tylko o to proszę.~
+@70119 = ~Oczywiście. Nie zostawię cię teraz samego. Dam ci znać, jeśli znajdę części miecza.~
+@70120 = ~Na tym kończy się moja pomoc. Przykro mi, ale dalej musisz radzić sobie sam. Żegnaj.~
+@70121 = ~Dziękuję! Naprawdę wiele to dla mnie znaczy!~
+@70122 = ~Sądziłem, że mi pomożesz, ale... nieważne. Nie będę cię więcej niepokoił!~
+@70123 = ~Udało ci się znaleźć to, czego szukamy?~
+@70124 = ~Mam rękojeść miecza!~
+@70125 = ~Mam ostrze miecza!~
+@70126 = ~Nie, jeszcze nie.~
+@70127 = ~Jak się cieszę! Pokaż, niech się temu przyjrzę...~
+@70128 = ~Naprawdę?! To nie żart? Pokaż, niech się temu przyjrzę...~
+@70129 = ~Tak! To część Saiai no Hito!~
+@70130 = ~Wciąż brakuje nam drugiej części, ale jesteśmy na dobrym tropie.~
+@70131 = ~Daj mi znać, jeśli znajdziesz drugą część miecza.~
+@70132 = ~Tak! To część Saiai no Hito! Ostrze!~
+@70133 = ~Ogromnie się cieszę, że udało ci się je znaleźć. To jednak jeszcze nie koniec naszych poszukiwań.~
+@70134 = ~Daj mi znać, jeśli znajdziesz drugą część miecza – rękojeść.~
+@70135 = ~Cóż za wspaniały dzień! Wygląda na to, że mamy obie części miecza!~
+@70136 = ~Teraz trzeba go naprawić! Saiai no Hito musi znów stać się całością. I dokładnie wiem, do kogo się zwrócić.~
+@70137 = ~Kiedy byłem w Beregoście, rozmawiałem z tamtejszym kowalem. Jest bardzo dobry w swoim fachu i sądzę, że zdoła naprawić ten miecz.~
+@70138 = ~Zdobądź osełkę z gwiezdnego kruszcu i spotkajmy się w Beregoście. Pewnie najpierw zechcesz odpocząć, ale gdy tylko będziesz gotów, przyjdź do kuźni. Tylko proszę, nie każ mi czekać zbyt długo.~ ~Zdobądź osełkę z gwiezdnego kruszcu i spotkajmy się w Beregoście. Pewnie najpierw zechcesz odpocząć, ale gdy tylko będziesz gotowa, przyjdź do kuźni. Tylko proszę, nie każ mi czekać zbyt długo.~
+@70139 = ~...ach, to może być coś warte...~
+@70140 = ~Czekaj! Kim jesteś? Chcesz zabrać moje skarby!~
+@70141 = ~Szukam tylko części miecza. Podobno może znajdować się gdzieś w pobliżu latarni morskiej, postanowiłem zatem sprawdzić to miejsce.~ ~Szukam tylko części miecza. Podobno może znajdować się gdzieś w pobliżu latarni morskiej, postanowiłam zatem sprawdzić to miejsce.~
+@70142 = ~Tak, właśnie po to tu jestem.~
+@70143 = ~Moje! To wszystko moje!~
+@70144 = ~Hmm, wygląda na to, że kowala nie ma. Wróćmy, kiedy będzie w kuźni.~
+@70145 = ~Dobrze cię widzieć, przyjacielu! Mamy już obie części miecza, jesteśmy na miejscu i... pozwól, że ja będę mówił. Mam nadzieję, że nie masz nic przeciwko.~ ~Dobrze cię widzieć, przyjaciółko! Mamy już obie części miecza, jesteśmy na miejscu i... pozwól, że ja będę mówił. Mam nadzieję, że nie masz nic przeciwko.~
+@70146 = ~Wybacz, mistrzu kowalu. Chciałbym cię o coś zapytać.~
+@70147 = ~Pewnie. Czego potrzebujesz?~
+@70148 = ~Mam tutaj katanę. Jak widać, została złamana, i liczyłem, że może zdołasz ją naprawić.~
+@70149 = ~Zobaczmy, co tu masz...~
+@70150 = ~Hmm, rzeczywiście jest złamana i... nie jest to nowy miecz, ale porządna robota. Ktoś musiał włożyć mnóstwo pracy w jego wykucie.~
+@70151 = ~Myślisz, że da się go naprawić?~
+@70152 = ~Hmm, być może. Katany różnią się jednak od broni, którą zwykle wykuwam. Przy takiej robocie trzeba uważać na każdy szczegół.~
+@70153 = ~Wyglądasz na kogoś, kto sobie z tym poradzi.~
+@70154 = ~Ha! Może i tak! Tylko trochę mi to zajmie. I tanio nie będzie: tysiąc dwieście sztuk złota. Zwykle policzyłbym więcej, ale widzę, że ten miecz sporo dla ciebie znaczy. Daj mi cztery dni.~
+@70155 = ~Mam tysiąc...~
+@70156 = ~Przykro mi, ale cena to tysiąc dwieście. Z żelazem też są kłopoty, a wszystko drożeje. Ludzie chcą mieć porządne, ostre klingi, a na to potrzeba czasu.~
+@70157 = ~Proszę. Dam ci brakujące dwieście sztuk złota.~
+@70158 = ~Przykro mi, Inoshishi, ale nie wydam na to swojego złota.~
+@70159 = ~Chętnie bym ci pomógł, Inoshishi, ale nie mam tyle złota.~ ~Chętnie bym ci pomogła, Inoshishi, ale nie mam tyle złota.~
+@70160 = ~Dziękuję, przyjacielu. Nie mogłem trafić na lepszego pomocnika.~ ~Dziękuję, przyjaciółko. Nie mogłem trafić na lepszą pomocniczkę.~
+@70161 = ~Dobrze. Wróć do mnie za cztery dni. Do tego czasu powinienem skończyć.~
+@70162 = ~Oczywiście, dziękuję. <CHARNAME>, będę tu czekał na twój powrót. Chciałbym, byśmy razem zobaczyli Saiai no Hito po jego odrestaurowaniu. Jeszcze cztery dni i moja misja dobiegnie końca.~
+@70163 = ~Ja... oddam ci mój sygnet.~
+@70164 = ~Dzięki. Wybacz, ale ja też mam swoje wydatki.~
+@70165 = ~Rozumiem.~
+@70166 = ~Dobrze. Wróć za cztery dni. Do tego czasu powinienem skończyć.~
+@70167 = ~Dziękuję. <CHARNAME>, będę tu czekał na twój powrót. Chciałbym, byśmy razem zobaczyli Saiai no Hito po jego odrestaurowaniu. Jeszcze cztery dni i moja misja dobiegnie końca.~
+@70168 = ~Hmm, wygląda na to, że naszego znajomego teraz nie ma. Wróćmy, kiedy będzie pracował.~
+@70169 = ~Jesteś! Mistrzu kowalu, udało ci się naprawić Saiai no Hito?~
+@70170 = ~Nie było łatwo, ale tak. Oto ona.~
+@70171 = ~Spójrz tylko! Wygląda doskonale! Świetnie się spisałeś!~
+@70172 = ~Ha! Inaczej nie umiem. Jak już coś robię, to porządnie.~
+@70173 = ~Niesamowite! Dziękuję!~
+@70174 = ~Chodź, przyjacielu! Wyjdźmy na zewnątrz. Chcę się jej przyjrzeć w naturalnym świetle.~ ~Chodź, przyjaciółko! Wyjdźmy na zewnątrz. Chcę się jej przyjrzeć w naturalnym świetle.~
+@70175 = ~Spójrz tylko... jest piękna. Bez twojej pomocy nigdy nie udałoby się jej odtworzyć.~
+@70176 = ~Saiai no Hito jest częścią historii naszego klasztoru, podobnie jak Ne Kurosuna. Choć jego losy były pod pewnymi względami tragiczne, mogą też stać się dla innych źródłem inspiracji. Ne naprawdę odnalazł miłość i choć... zginął, nim zdążył stanąć przed Shiroume i przekonać się, czy ten odwzajemnia jego uczucia, warto pamiętać o jego oddaniu i drodze, którą przeszedł, próbując zrozumieć samego siebie.~
+@70177 = ~Dziękuję. Teraz i ty jesteś częścią tej historii. Chyba nadeszła też pora, bym cię wynagrodził.~
+@70178 = ~Mam dla ciebie magiczne bransolety, ale... pomogłeś mi również zapłacić za naprawę Saiai no Hito, dlatego postanowiłem oddać ci także swój sygnet. Nie ma wielkiej mocy, lecz być może jeszcze ci się przyda.~ ~Mam dla ciebie magiczne bransolety, ale... pomogłaś mi również zapłacić za naprawę Saiai no Hito, dlatego postanowiłem oddać ci także swój sygnet. Nie ma wielkiej mocy, lecz być może jeszcze ci się przyda.~
+@70179 = ~Mam dla ciebie magiczne bransolety. Kryje się w nich spora moc i być może przydadzą ci się podczas dalszych przygód.~
+@70180 = ~Bez ciebie ta misja nie zakończyłaby się powodzeniem, dlatego powiem to jeszcze raz: dziękuję.~
+@70181 = ~Naprawdę się cieszę, że mogłem pomóc. Zabierz Saiai no Hito do swojego klasztoru i niech pamięć o Ne Kurosunie nigdy nie zaginie.~ ~Naprawdę się cieszę, że mogłam pomóc. Zabierz Saiai no Hito do swojego klasztoru i niech pamięć o Ne Kurosunie nigdy nie zaginie.~
+@70182 = ~Rozumiem, że ten miecz jest częścią historii twojego klasztoru, ale będzie mi potrzebny, jeśli mam sprostać własnej misji. Gorion, człowiek, który się mną opiekował, nie żyje. Nie zamierzam jednak podzielić jego losu, a wiem, że są tacy, którzy będą próbowali mnie zniszczyć.~
+@70183 = ~Przykro mi, ale pomagałem ci z innego powodu. Zabieram ten miecz. Nawet jeśli będę musiał cię zabić.~ ~Przykro mi, ale pomagałam ci z innego powodu. Zabieram ten miecz. Nawet jeśli będę musiała cię zabić.~
+@70184 = ~Taki właśnie mam zamiar.~
+@70185 = ~Dziękuję ci za wszystko. Nigdy nie zapomnę, co dla mnie zrobiłeś i jak bardzo mi pomogłeś, bracie.~ ~Dziękuję ci za wszystko. Nigdy nie zapomnę, co dla mnie zrobiłaś i jak bardzo mi pomogłaś, siostro.~
+@70186 = ~Ja... co? Przykro mi, ale nie mogę ci po prostu oddać tego miecza.~
+@70187 = ~Ne był człowiekiem wielkich uczuć. I wielkiej nadziei. A właśnie nadziei teraz potrzebuję. Obiecuję, że będę traktować ten miecz z szacunkiem i posługiwać się nim tak, jak zrobiłby to Shiroume Yakuchi. Od tego zależy moje życie, więc... proszę. Niech ten miecz będzie symbolem nie tylko miłości, ale również nadziei.~
+@70188 = ~Rozumiem. Chyba masz rację – nie mogę po prostu go zabrać. Zawieź go do swojego klasztoru. Niech pamięć o Ne Kurosunie nigdy nie zaginie.~
+@70189 = ~Przykro mi, ale potrzebuję tej katany. Zabieram ją. Nawet jeśli będę musiał cię zabić.~ ~Przykro mi, ale potrzebuję tej katany. Zabieram ją. Nawet jeśli będę musiała cię zabić.~
+@70190 = ~Ja... Bogowie, ty mówisz poważnie, prawda? Naprawdę potrzebujesz tego miecza, by przeżyć? Nie wiem dlaczego, ale kiedy na ciebie patrzę, czuję... czuję, że mówisz prawdę.~
+@70191 = ~Weź go. Okłamię swoich braci i siostry, ale chcę, byś dobrze go wykorzystał. Nie pozwól, by jego historia umarła. Niech pamięć o Ne Kurosunie trwa wraz z tobą – w twoich opowieściach i w tym mieczu.~ ~Weź go. Okłamię swoich braci i siostry, ale chcę, byś dobrze go wykorzystała. Nie pozwól, by jego historia umarła. Niech pamięć o Ne Kurosunie trwa wraz z tobą – w twoich opowieściach i w tym mieczu.~
+@70192 = ~Proszę, obiecaj mi to.~
+@70193 = ~Obiecuję.~
+@70194 = ~Chyba po prostu cię zabiję i zabiorę miecz z twojego trupa.~
+@70195 = ~...~
+@70196 = ~Proszę. Weź go. Tylko nigdy nie łam tej obietnicy. I nigdy więcej nie pozwól złamać tego miecza.~
+@70197 = ~Ty... żartujesz, prawda? Ha! Prawie mnie nabrałeś.~ ~Ty... żartujesz, prawda? Ha! Prawie mnie nabrałaś.~
+@70198 = ~Oczywiście, że żartuję. Zawieź miecz do swojego klasztoru. Niech pamięć o Ne Kurosunie nigdy nie zaginie.~
+@70199 = ~Nie żartuję. Potrzebuję tego ostrza. Zabiję cię i zabiorę je z twojego trupa.~
+@70200 = ~Przykro mi, ale nie mogę na to pozwolić!~
+@70201 = ~Odtworzenie Saiai no Hito~
+@70202 = ~Odtworzenie Saiai no Hito
+
+W gospodzie Pod Pomocną Dłonią zaczepił nas jakiś obszarpany cudzoziemiec. Szybko kazaliśmy mu dać nam spokój.~
+@70203 = ~Odtworzenie Saiai no Hito
+
+Zgodziliśmy się pomóc Inoshishiemu, przybyszowi przemierzającemu Wybrzeże Mieczy. Poszukuje Saiai no Hito, miecza o szczególnym znaczeniu dla jego zakonu.~
+@70204 = ~Odtworzenie Saiai no Hito
+
+Gdzieś między gospodą Pod Pomocną Dłonią a Beregostem Inoshishi został obrabowany z amuletu. Poprosił nas, byśmy odnaleźli bandytkę i odzyskali jego własność, a następnie spotkali się z nim w Świątyni Mądrości.~
+@70205 = ~Odtworzenie Saiai no Hito
+
+Odnaleźliśmy bandytkę, która napadła Inoshishiego, i odzyskaliśmy jego amulet. Powinniśmy zanieść go do Świątyni Mądrości.~
+@70206 = ~Odtworzenie Saiai no Hito
+
+Poszukiwania Inoshishiego utknęły w martwym punkcie, a mamy ważniejsze rzeczy do roboty. Powiedzieliśmy mu o tym wprost. Teraz możemy poświęcić czas na coś bardziej pożytecznego.~
+@70207 = ~Odtworzenie Saiai no Hito
+
+Wróżba Gellany ujawniła, że Saiai no Hito zostało złamane na dwie części. Jedna znajduje się w pobliżu latarni morskiej, druga zaś w brzuchu jakiejś bestii przebywającej w skalistej okolicy.~
+@70208 = ~Odtworzenie Saiai no Hito
+
+Odzyskaliśmy rękojeść miecza od szabrownika w Brodzie Ulgotha. Wciąż musimy odnaleźć drugą część, która tkwi w brzuchu bestii przebywającej w skalistej okolicy.~
+@70209 = ~Odtworzenie Saiai no Hito
+
+Odzyskaliśmy ostrze miecza z brzucha trolla. Wciąż musimy odnaleźć drugą część, która znajduje się w pobliżu latarni morskiej.~
+@70210 = ~Odtworzenie Saiai no Hito
+
+Odzyskaliśmy obie części miecza. Powinniśmy wrócić do Inoshishiego, który czeka na nas przed Świątynią Mądrości.~
+@70211 = ~Odtworzenie Saiai no Hito
+
+Odzyskaliśmy obie części miecza i przekazaliśmy je Inoshishiemu. Wyruszył już do Beregostu i będzie czekał na nas w Kuźni Grzmiącego Młota. My tymczasem musimy udać się na jarmark w Nashkel i zdobyć osełkę z gwiezdnego kruszcu.~
+@70212 = ~Odtworzenie Saiai no Hito
+
+Spotkaliśmy się z Inoshishim, ale kuźnia była zamknięta. Wrócimy, kiedy będzie otwarta.~
+@70213 = ~Odtworzenie Saiai no Hito
+
+Taerom podjął się ponownego wykucia Saiai no Hito, choć Inoshishi musiał oddać swój sygnet, by pokryć koszty. Powinniśmy wrócić za cztery dni, kiedy miecz będzie gotowy.~
+@70214 = ~Odtworzenie Saiai no Hito
+
+Taerom podjął się ponownego wykucia Saiai no Hito, choć musieliśmy dołożyć się do zapłaty. Powinniśmy wrócić za cztery dni, kiedy miecz będzie gotowy.~
+@70215 = ~Odtworzenie Saiai no Hito
+
+Udaliśmy się na spotkanie z Inoshishim, by zobaczyć odtworzone Saiai no Hito, ale kuźnia była zamknięta. Wrócimy, kiedy będzie otwarta.~
+@70216 = ~Odtworzenie Saiai no Hito
+
+Pomogliśmy Inoshishiemu przywrócić Saiai no Hito dawną świetność. Wynagrodził nas za pomoc, po czym wyruszył w drogę do domu.~
+@70217 = ~Odtworzenie Saiai no Hito
+
+Pomogliśmy Inoshishiemu przywrócić Saiai no Hito dawną świetność. Przekonaliśmy go, że potrzebujemy tego miecza, by przywrócić pokój na Wybrzeżu Mieczy, i obiecaliśmy, że pewnego dnia zwrócimy ostrze.~
+@70218 = ~Odtworzenie Saiai no Hito
+
+Pomogliśmy Inoshishiemu przywrócić Saiai no Hito dawną świetność. Próbował odwdzięczyć się nam jakimiś marnymi błyskotkami, ale zażądaliśmy samego miecza.~
+@70219 = ~Zawsze też służył pomocą swoim braciom. Potem zakochał się w jednym z nich. Nie potrafię sobie wyobrazić, jak to jest być rozdartym między dawną miłością a nowym uczuciem i nie wiedzieć, czy zostanie ono odwzajemnione. Czytałem jednak zapiski i wiem, że Ne był człowiekiem uczciwym i silnym. Zasługuje na pamięć – tak samo jak miłość, którą nosił w sercu.~
+@70220 = ~Osełka z gwiezdnego kruszcu~
+@70221 = ~Osełka z gwiezdnego kruszcu to rzadko spotykana substancja alchemiczna, wyróżniająca się niezwykłą lazurową barwą.
+
+PARAMETRY:
+
+Waga: 5~
+@70222 = ~Szukam czegoś szczególnego: osełki z gwiezdnego kruszcu. Słyszałem, że ktoś tutaj może ją mieć.~ ~Szukam czegoś szczególnego: osełki z gwiezdnego kruszcu. Słyszałam, że ktoś tutaj może ją mieć.~
+@70223 = ~Przykro mi, ale nie u mnie. Musisz poszukać gdzie indziej.~
+@70224 = ~Widziałem kiedyś taką w Athkatli, ale sam niczego podobnego nie mam. Przykro mi.~
+@70225 = ~To rzadka rzecz! Może ktoś tutaj ma taką osełkę, ale na pewno nie ja. Przykro mi.~
+@70226 = ~Słyszałem, że ktoś tutaj szuka skorup ankhegów! Mam je przy sobie.~ ~Słyszałam, że ktoś tutaj szuka skorup ankhegów! Mam je przy sobie.~
+@70227 = ~Ano, mam taką osełkę, jeśli jej potrzebujesz. Tylko będę chciał czegoś w zamian.~ 
+@70228 = ~Widzisz, słyszałem o zbrojach robionych ze skorup ankhegów. Pomyślałem, że kiedy jarmark się skończy i wrócę do domu, sam spróbuję taką zrobić. No, z pomocą mojego zaufanego kowala, Cromwella.~ 
+@70229 = ~Tylko potrzebuję materiału. Pięciu skorup ankhegów. Przynieś mi je, a dostaniesz w zamian osełkę. To uczciwa oferta, uwierz mi. Gwiezdny kruszec jest naprawdę rzadki!~
+@70230 = ~Naprawdę je masz? No proszę, umiesz człowieka zaskoczyć. I to pozytywnie!~ 
+@70231 = ~Proszę, oto twoja osełka. Ja zabieram skorupy. A teraz... muszę jeszcze wykombinować, jak, na Dziewięć Piekieł, zawiozę je z powrotem na południe.~
+@70232 = ~Dzięki! Pamiętaj tylko, że potrzebuję pięciu.~
+@70233 = ~Jestem pewien, że będzie potrzebował osełki z gwiezdnego kruszcu. Kiedy ty odzyskiwałeś części miecza, ja trochę popytałem i wygląda na to, że jedną można znaleźć na jarmarku w Nashkel.~ ~Jestem pewien, że będzie potrzebował osełki z gwiezdnego kruszcu. Kiedy ty odzyskiwałaś części miecza, ja trochę popytałem i wygląda na to, że jedną można znaleźć na jarmarku w Nashkel.~
+@70234 = ~Zdobyłem też rzadką osełkę z gwiezdnego kruszcu, której możesz użyć.~
+@70235 = ~Odtworzenie Saiai no Hito
+
+Kupiec handlujący pancerzami na jarmarku w Nashkel ma osełkę z gwiezdnego kruszcu, ale chce spróbować swoich sił w wyrabianiu zbroi ze skorup ankhegów. Zgodził się wymienić osełkę na pięć skorup.~
+@70236 = ~Teraz właściwie pozostaje nam już tylko czekać. Nim odejdziesz, chciałbym ci coś zaproponować.~
+@70237 = ~Dawno nie ćwiczyłem z braćmi i siostrami. Pomyślałem więc, że nim wrócisz do swoich spraw, może zechcesz stanąć ze mną do sparingu, bracie?~ ~Dawno nie ćwiczyłem z braćmi i siostrami. Pomyślałem więc, że nim wrócisz do swoich spraw, może zechcesz stanąć ze mną do sparingu, siostro?~
+@70238 = ~Przydałby mi się porządny trening. Dobrze, Inoshishi. Mogę z tobą poćwiczyć.~
+@70239 = ~Przykro mi, ale nie mam teraz na to czasu. Spotkamy się ponownie, kiedy miecz będzie gotowy. Do zobaczenia.~
+@70240 = ~Cieszę się! Chodźmy znaleźć odpowiednie miejsce.~
+@70241 = ~Oczywiście, rozumiem. Widzę, że jesteś bardzo zajęty. Spotkamy się tutaj, kiedy miecz znów będzie w jednym kawałku.~ ~Oczywiście, rozumiem. Widzę, że jesteś bardzo zajęta. Spotkamy się tutaj, kiedy miecz znów będzie w jednym kawałku.~
+@70242 = ~To miejsce powinno się nadać. A więc, bracie, jeśli jesteś gotowy, zaczynajmy!~ ~To miejsce powinno się nadać. A więc, siostro, jeśli jesteś gotowa, zaczynajmy!~
+@70243 = ~No cóż... To... to był naprawdę niezły trening! Musiałeś stoczyć mnóstwo walk... Twoja technika jest naprawdę... imponująca! Wybacz, muszę złapać oddech!~ ~No cóż... To... to był naprawdę niezły trening! Musiałaś stoczyć mnóstwo walk... Twoja technika jest naprawdę... imponująca! Wybacz, muszę złapać oddech!~
+@70244 = ~Dobrze, że mam ze sobą bukłak. Jeśli chce ci się pić, poczęstuj się.~
+@70245 = ~Gdzie właściwie przyszło ci dorastać? Na polu bitwy, heh?~
+@70246 = ~Właściwie to bardziej... w bibliotece.~
+@70247 = ~Nie, niezupełnie. Po prostu zawsze czułem, że muszę być gotowy na wszystko. Chciałem też dobrze znać zarówno swoje mocne, jak i słabe strony i nad nimi panować.~ ~Nie, niezupełnie. Po prostu zawsze czułam, że muszę być gotowa na wszystko. Chciałam też dobrze znać zarówno swoje mocne, jak i słabe strony i nad nimi panować.~
+@70248 = ~To nie twoja sprawa. Mieliśmy ćwiczyć, a nie opowiadać sobie o życiu.~
+@70249 = ~W bibliotece? Trudno w to uwierzyć! Z drugiej strony nie masz powodu, by kłamać. Ach, a Inoshishi był przekonany, że jak na swój wiek i czas poświęcony ćwiczeniu równowagi i siły radzi sobie całkiem nieźle!~
+@70250 = ~Widać, że wiesz, co robisz. Ach, a Inoshishi był przekonany, że jak na swój wiek i czas poświęcony ćwiczeniu równowagi i siły radzi sobie całkiem nieźle!~
+@70251 = ~Masz rację. Wybacz, nie chciałem być wścibski.~
+@70252 = ~Ten trening przypomniał mi czasy w Klasztorze Saku. Wspólne ćwiczenia, medytacje... Tęsknię za tym wszystkim równie mocno jak za tamtejszym powietrzem, zapachem kadzideł i wieczorami po dobrze spędzonym dniu, kiedy medytowałem, patrząc, jak słońce znika za horyzontem, a na niebie wschodzi księżyc.~
+@70253 = ~Wielu ludziom życie w klasztorze może wydawać się nudne, ale daje ono wiele radości, wewnętrzny spokój i poczucie celu.~
+@70254 = ~Co masz na myśli?~
+@70255 = ~Wszystko to brzmi bardzo pięknie, ale muszę już iść. Dzięki za trening. Zobaczymy się za kilka dni przy kuźni, kiedy miecz będzie gotowy.~
+@70256 = ~Słyszałem kiedyś, jak ludzie mówili, że marnujemy czas na bezsensowne rozmyślania i dyscyplinę, zamiast po prostu cieszyć się życiem. Dla mnie jednak pobyt w klasztorze nigdy nie był ograniczeniem. To właśnie tam przygotowano mnie do tej misji, nauczyłem się lepiej rozumieć samego siebie i radzić sobie z niebezpieczeństwem.~
+@70257 = ~Właśnie na tym polega moja wolność. A przynajmniej wierzę, że ta ścieżka mnie do niej prowadzi.~
+@70258 = ~Każdy chyba musi sam odkryć, co oznacza dla niego wolność. Wygląda na to, że ty już znalazłeś odpowiedź, przyjacielu.~
+@70259 = ~Twierdzisz, że klasztor przygotował cię do tej misji, a większość pracy wykonuję za ciebie. To, co opisujesz, nie brzmi mi jak wolność. Raczej jak klatka – może wygodna, spokojna i nawet ze złota, ale wciąż klatka.~
+@70260 = ~Nie znam twojego klasztoru i nie mam ochoty wdawać się w takie dyskusje. Muszę już ruszać. Zobaczymy się za kilka dni przy kuźni, kiedy miecz będzie gotowy.~
+@70261 = ~Ci ludzie po prostu wybrali inną ścieżkę. Usłyszeli inne wezwanie.~
+@70262 = ~Chyba tak.~
+@70263 = ~Nie wiem, czy się z wami zgadzam, ale na pewno przemyślę wasze słowa. Choćby po to, by zrozumieć, DLACZEGO tak na to patrzycie. Dziękuję.~
+@70264 = ~Mmm. Chyba masz rację. Nie powinienem się na nich gniewać. Może dzięki twoim słowom uda mi się wreszcie zostawić to za sobą.~
+@70265 = ~...~
+@70266 = ~Wiesz, chyba obaj kroczymy dość niezwykłą drogą. Potrzeba na niej dyscypliny, ale też... gotowości, by mierzyć się z pytaniami, które potrafią zachwiać tym, co myślimy i czujemy. Ja już wiem, dokąd prowadzi mnie moja misja. Czasem zastanawiam się, czy ty też już znasz swój cel, czy może to wszystko, co spotyka cię teraz, jest dopiero początkiem czegoś większego. Tylko że...~ ~Wiesz, chyba oboje kroczymy dość niezwykłą drogą. Potrzeba na niej dyscypliny, ale też... gotowości, by mierzyć się z pytaniami, które potrafią zachwiać tym, co myślimy i czujemy. Ja już wiem, dokąd prowadzi mnie moja misja. Czasem zastanawiam się, czy ty też już znasz swój cel, czy może to wszystko, co spotyka cię teraz, jest dopiero początkiem czegoś większego. Tylko że...~
+@70267 = ~...wybacz. Czasem zadaję za dużo pytań i za dużo mówię, kiedy ktoś chciałby po prostu chwilę odpocząć, heh. Tak przynajmniej mawiała Sakurachi, moja przyjaciółka. Hmm... naprawdę za nią tęsknię.~
+@70268 = ~Pora wstawać i... agh. Ha! To była niezła lekcja. Kilka razy kompletnie mnie zaskoczyłeś i nie zdążyłem nawet uskoczyć! Dobrze, że jestem równie twardy, jak sugeruje moje imię, hahaha!~ ~Pora wstawać i... agh. Ha! To była niezła lekcja. Kilka razy kompletnie mnie zaskoczyłaś i nie zdążyłem nawet uskoczyć! Dobrze, że jestem równie twardy, jak sugeruje moje imię, hahaha!~
+@70269 = ~Nie jestem pewien, o co ci chodzi.~ ~Nie jestem pewna, o co ci chodzi.~
+@70270 = ~Chwila, „Inoshishi” znaczy...~
+@70271 = ~Heh, „inoshishi” znaczy po prostu „dzik”. Zawsze miałem słabość do tych zwierząt. Są silne, wytrzymałe i... całkiem włochate, ha! Co poradzę, chyba mam to we krwi.~
+@70272 = ~Dziękuję ci za trening, przyjacielu. Zabrałem już wystarczająco dużo twojego czasu. Cieszę się też, że mogliśmy porozmawiać. Naprawdę dałeś mi dziś sporo do myślenia.~ ~Dziękuję ci za trening, przyjaciółko. Zabrałem już wystarczająco dużo twojego czasu. Cieszę się też, że mogliśmy porozmawiać. Naprawdę dałaś mi dziś sporo do myślenia.~
+@70273 = ~Teraz pora na medytację. Niedługo znów się zobaczymy, bracie. Spotkamy się przy kuźni, kiedy Saiai no Hito będzie już gotowe na powrót do domu.~ ~Teraz pora na medytację. Niedługo znów się zobaczymy, siostro. Spotkamy się przy kuźni, kiedy Saiai no Hito będzie już gotowe na powrót do domu.~
+@70274 = ~R-rozumiem. W takim razie nie będę cię dłużej zatrzymywał. Zobaczymy się przy kuźni, kiedy Saiai no Hito będzie już gotowe na powrót do domu.~
+
+/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
+/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
+/////                                                  \\\\\
+///// The Calling - Thief's Quest                      \\\\\
+/////                                                  \\\\\
+/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
+/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
+
+@80001 = ~Bdharlan Prostak~
+@80002 = ~Pelerlertiana~
+@80003 = ~Kolonia zarodników~
+@80004 = ~Tajemnicza kobieta~
+@80005 = ~Mallandrea~
+@80006 = ~Xamm~
+@80007 = ~Polana Pelerlertiany~
+@80008 = ~Zimny drań +1~
+@80009 = ~Ta magiczna maczuga jest zimna w dotyku. Wyraźnie zaklęto ją tak, by zadawała dodatkowe obrażenia i powodowała odmrożenia. W drewnie wyryto niewielkie serce, a obok napis: „Lulu + Grong”. Być może broń wykonano z gałęzi, która miała być symbolem miłości, lecz... uczucie nie przetrwało.
+
+PARAMETRY:
+
+Obrażenia: 1K6 +1
+TraK0: +1
+Typ obrażeń: obuchowe
+Specjalne:
+ 75% szansa na zadanie dodatkowego 1 pkt. obrażeń od zimna przy trafieniu
+Waga: 2
+Opóźnienie: 3
+Rodzaj biegłości: maczuga
+Typ broni: 1-ręczna
+Wymagana siła: 5
+~
+//@80010 = ~Amulet~
+@80011 = ~Ten jeden głupi dar~
+@80012 = ~Ten amulet przypomina nieco inny, znany jako „Utracony dar”. Oba pozwalają właścicielowi miotać potężnymi ognistymi pociskami, jednak ten jest również... przeklęty. Utrudnia skupienie myśli i sprawia, że nawet całkiem jasna rozmowa może nagle stać się trudna do śledzenia.
+
+PARAMETRY:
+
+Obrażenia: 6K6 (połowa przy udanym rzucie obronnym przeciw magii)
+Zasięg: 16 m
+Obszar: w promieniu 5 m
+Specjalne:
+ -2 do Inteligencji
+ Można zdjąć jedynie po rzuceniu czaru Zdjęcie klątwy
+Waga: 1~
+//@80013 = ~Dagger~
+@80014 = ~Chichocząca stara śliwka +2~
+@80015 = ~Chichocząca stara śliwka została stworzona przez zieloną wiedźmę z Wybrzeża Mieczy. To potężna broń, niezwykle ostra i niebezpieczna, lecz każdy, kto zechce się nią posługiwać, będzie musiał przywyknąć do jej kapryśnego charakteru. Ostrze potrafi chronić właściciela, ale wystarczy chwycić je nie tak, jak trzeba, albo potraktować zbyt obcesowo, a odbierze część tej ochrony. Jeśli zaś nie będzie już czego odbierać, może nawet osłabić tego, kto je dzierży.
+
+PARAMETRY:
+
+Obrażenia: 1K4 +2
+TraK0: +2
+Typ obrażeń: kłute
+Specjalne:
+ +6% do odporności na magię
+ Można zdjąć jedynie po rzuceniu czaru Zdjęcie klątwy
+ 10% szansa przy trafieniu na obniżenie odporności na magię właściciela o 2% na 3 rundy. Ta złośliwa klątwa niezwykle bawi broń, więc za każdym razem, gdy zadziała, sztylet wybuchnie śmiechem... co może być dość irytujące i, mówiąc wprost, zwyczajnie bezczelne
+Waga: 1
+Opóźnienie: 1
+Rodzaj biegłości: sztylet
+Typ broni: 1-ręczna
+Wymagana siła: 3~
+//@80016 = ~Ring~
+@80017 = ~Pierścień śmierdzących stóp~
+@80018 = ~Ten przeklęty pierścień znany jest jako Pierścień śmierdzących stóp. Stworzył go sembijski bard, który chciał zrobić kawał swojemu przyjacielowi. Podarował mu pierścień, ale... z jakiegoś powodu tamten nadal go nosił i twierdził, że bardzo mu się podoba. Doprawdy osobliwy jegomość.
+
+PARAMETRY:
+
+Specjalne:
+ -1 do Charyzmy
+ -5% do krycia się w cieniu
+ Można zdjąć jedynie po rzuceniu czaru Zdjęcie klątwy
+Waga: 0~
+//@80019 = ~Letter~
+@80020 = ~Bdharlanie,
+
+rozumiem, że chcesz dołączyć do naszej grupy. Kto wie, może się w niej odnajdziesz. Narlen pewnie jednak zechce najpierw sprawdzić, czy się nadajesz. Zależy mu na tym, by nowi nie tchórzyli i by można było na nich liczyć, kiedy zrobi się gorąco.
+
+Tylko pamiętaj! Jeśli do ciebie podejdzie, NIGDY nie komentuj sposobu, w jaki mówi. My już się przyzwyczailiśmy, ale on jest na tym punkcie naprawdę przewrażliwiony. Jeśli dobrze wam się będzie razem pracowało, może trafi ci się pierwsza okazja, by zarobić parę monet.
+
+Pozdrawiam,
+Przyjaciel~
+@80021 = ~Wytrychy~
+@80022 = ~Wytrychy kumpla Maski~
+@80023 = ~Ten zestaw magicznych wytrychów z pewnością przyda się każdemu, kto chce jak najszybciej uporać się z zamkiem i zniknąć z... miejsca, w którym akurat dokonuje skoku.
+
+PARAMETRY:
+
+Specjalne:
+ +10% do otwierania zamków
+ Raz dziennie pozwala rzucić Otwarcie
+Waga: 0~
+@80024 = ~Macie za swoje, głupie mrówki! Haha!~
+@80025 = ~Niech to! Poleciało mi na but! A, nieważne... hehehe.~
+@80026 = ~Hahaha! Patrzcie tylko, kto wrócił!~
+@80027 = ~No proszę, wygląda na to, że takich szczęściarzy jak ja, którzy próbują dostać się do Wrót Baldura, jest więcej! Słyszałem, że można tam zacząć nowe życie! I zarobić monetę czy dwie. A chyba wiesz, co mam na myśli, mówiąc „zarobić”.~
+@80028 = ~Może i wiem. Tylko dlaczego chcesz zacząć nowe życie?~
+@80029 = ~Nie mam pojęcia, o czym mówisz. I nie mam czasu na pogaduszki, więc... żegnaj.~
+@80030 = ~Powiedzmy tylko, że wiem, jak to jest chodzić dzień czy dwa z pustym żołądkiem.~
+@80031 = ~Słyszałem za to, że w mieście działa jakaś grupa! Gildia! I pomyślałem, że może właśnie tego mi trzeba. Ludzi, którzy będą pilnować moich pleców, kiedy zajmę się tym, co umiem najlepiej! Jest tylko jeden mały problem. Jedna sprawa, którą chciałbym załatwić, zanim przejdę przez ten most i zacznę nowe życie!~
+@80032 = ~Co właściwie stoi między tobą a tym nowym życiem?~
+@80033 = ~Nieważne. Nie mam czasu na takie pogaduszki i... muszę już iść.~
+@80034 = ~Czekaj! Chodzi o złoto. Mnóstwo złota, które może być twoje. Tylko... pomóż mi załatwić jedną sprawę!~
+@80035 = ~Jakiej właściwie pomocy ode mnie oczekujesz? O jakiej „sprawie” mówisz?~
+@80036 = ~Nie interesuje mnie to. A teraz zejdź mi z drogi, bo inaczej znajdą twoje zwłoki pod tym mostem.~
+@80037 = ~Widzisz, ja... spotkałem pewną kobietę i próbowałem zabrać jej parę rzeczy. Trochę jedzenia...~
+@80038 = ~...i różdżkę. Wyglądała na drogą...~
+@80039 = ~...miała też amulet...~
+@80040 = ~...leżał tuż obok tych złotych monet, które trzymała przy poduszce...~
+@80041 = ~...a skoro już tam byłem, przydałoby mi się jeszcze parę drobiazgów. Choćby sama poduszka...~
+@80042 = ~...nowy bukłak...~
+@80043 = ~...mikstura leczenia...~
+@80044 = ~...jakaś maść, bo strasznie mnie swędzi... tam na dole...~
+@80045 = ~...nowy grzebień. Jak już dotrę do Wrót Baldura, chcę się jakoś prezentować...~
+@80046 = ~...nożyczki, bo naprawdę muszę obciąć paznokcie...~
+@80047 = ~...liczyłem też, że znajdę jakieś perfumy...~
+@80048 = ~...i naprawdę potrzebowałem świeżej pary skarpet! Moje lepią się tak, jakbym wlazł w miód albo żywicę.~
+@80049 = ~To... całkiem długa lista!~
+@80050 = ~Skarpet? Poważnie? I tak w ogóle... fuj.~
+@80051 = ~Jeśli bieliznę też komuś ukradłeś, to nic dziwnego, że teraz masz tę wysypkę.~
+@80052 = ~Nie mam czasu na takie bzdury. Przykro mi, ale muszę już iść.~
+@80053 = ~Ej, bez oceniania! Od dłuższego czasu żyję w dziczy i... i nie miałem innego wyjścia! Naprawdę!~
+@80054 = ~Wiem, że chciałem zabrać dużo, ale sam wiesz, jak to jest. Kiedy człowiek głoduje, bierze wszystko, co wpadnie mu w ręce, bo nigdy nie wiadomo, kiedy znowu przyjdą ciężkie czasy. Trzeba być gotowym na najgorsze.~ ~Wiem, że chciałem zabrać dużo, ale sama wiesz, jak to jest. Kiedy człowiek głoduje, bierze wszystko, co wpadnie mu w ręce, bo nigdy nie wiadomo, kiedy znowu przyjdą ciężkie czasy. Trzeba być gotowym na najgorsze.~
+@80055 = ~No i musiałem uciekać. Zostawiłem torbę przy namiocie tej kobiety, a naprawdę jej potrzebuję. Liczyłem więc, że może spotkam tutaj kogoś, kto zechce mi pomóc. Albo kogoś podobnego do mnie, tylko... z lżejszym krokiem.~
+@80056 = ~Ech, dobra. Jeśli chcesz, pomogę ci. Pokaż tylko drogę.~
+@80057 = ~Nie mam czasu na takie bzdury. Muszę już iść.~
+@80058 = ~Pomożesz mi? Och, świetnie!~
+@80059 = ~Daj mi tylko zabrać rzeczy i chwilkę na... no, odlanie się. Wróć do mnie za moment. I odwróć się, dobra? Do tego akurat towarzystwa nie potrzebuję.~
+@80060 = ~Niech to! Więc będę musiał znaleźć kogoś innego.~
+@80061 = ~Dasz mi się spokojnie odlać? Jeśli chcesz popatrzeć, to przykro mi, ale takie rzeczy mnie nie kręcą.~
+@80062 = ~Aaach, pęcherz pusty. Możemy ruszać.~
+@80063 = ~Prowadź.~
+@80064 = ~Potrzebuję chwili. Zaczekaj na mnie tutaj.~
+@80065 = ~Mhm! Za mną.~
+@80066 = ~Ooo, haha! Spójrzcie tylko na te lice! Od paru dni nic ładniejszego nie widzę!~
+@80067 = ~Och, nawet się zrymowało! Tym lepiej! Mmm!~
+@80068 = ~Umowa była, więc... przedstawiam ci twój prezent, wiedźmo. Mam nadzieję, że go przyjmiesz.~
+@80069 = ~Nieźle wygląda, mhm. Chyba jednak powinnam jeszcze sprawdzić zęby. Zepsute zębiska i cuchnący oddech nie są szczególnie apetyczne! Hahaha!~
+@80070 = ~E tam. Powinny być w porządku.~
+@80071 = ~No dobra, zdobyłem ci kogoś w zamian za własną wolność. Teraz mnie uwolnij. Obiecuję, że już nigdy nie spróbuję cię okraść.~
+@80072 = ~Hmm. Może powinnam... jeśli pomożesz mi schwytać tego tutaj.~
+@80073 = ~Ej! Miałem tylko kogoś przyprowadzić, a nie pomagać ci z nim walczyć!~
+@80074 = ~Posłuż mi jeszcze chwilę, maleńki, a dam ci to, czego tak bardzo teraz pragniesz!~
+@80075 = ~Zajrzyjmy do twojej piersi i czaszki i zobaczmy...! Mhm!~
+@80076 = ~Ja...~
+@80077 = ~Chcesz, by przestało swędzieć! Hahaha! Dobrze! Mogę temu zaradzić! Swędzenie twojej... gałązki zniknie w mgnieniu oka! Mojego oka, oczywiście! Hahahaha!~
+@80078 = ~Umowa stoi.~
+@80079 = ~Poważnie? Właśnie mnie sprzedałeś i zgodziłeś się pomóc jej mnie schwytać tylko po to, by przestało cię swędzieć w gaciach? Niżej chyba już upaść nie można.~ ~Poważnie? Właśnie mnie sprzedałaś i zgodziłaś się pomóc jej mnie schwytać tylko po to, by przestało cię swędzieć w gaciach? Niżej chyba już upaść nie można.~
+@80080 = ~Jeśli sądzisz, że zdołasz mnie powstrzymać albo choćby się do mnie zbliżyć, jesteś jeszcze głupszy, niż myślałem.~ ~Jeśli sądzisz, że zdołasz mnie powstrzymać albo choćby się do mnie zbliżyć, jesteś jeszcze głupszy, niż myślałam.~
+@80081 = ~Proszę, nie rób tego! Nie musisz służyć tej wiedźmie!~
+@80082 = ~Wybacz, ale umowa to umowa, a to draństwo swędzi coraz bardziej.~
+@80083 = ~No chodź, wiedźmo! Dorwijmy ich!~
+@80084 = ~Nieźle sobie poradziłeś z Narlenem. Jestem pewna, że Alatos chętnie wykorzystałby twoje talenty przy jeszcze paru robotach, ale są też inni, którzy z przyjemnością by z tobą popracowali. A mówiąc „inni”, mam oczywiście na myśli... siebie.~ ~Nieźle sobie poradziłaś z Narlenem. Jestem pewna, że Alatos chętnie wykorzystałby twoje talenty przy jeszcze paru robotach, ale są też inni, którzy z przyjemnością by z tobą popracowali. A mówiąc „inni”, mam oczywiście na myśli... siebie.~
+@80085 = ~Robota dla Narlena była zadaniem dla płotki. Ja mogę zaproponować ci coś poważniejszego. Jeszcze tylko jedno zlecenie, nic więcej, więc nie zabiorę ci wiele czasu. Łatwo jednak nie będzie.~
+@80086 = ~Jeśli dobrze płacisz, jestem zainteresowany.~ ~Jeśli dobrze płacisz, jestem zainteresowana.~
+@80087 = ~Nie, dzięki. Ostatnim razem, kiedy dałem się wciągnąć w podobną historię, skończyło się na zielonej wiedźmie próbującej mnie zabić.~ ~Nie, dzięki. Ostatnim razem, kiedy dałam się wciągnąć w podobną historię, skończyło się na zielonej wiedźmie próbującej mnie zabić.~
+@80088 = ~Oczywiście, że tak.~
+@80089 = ~Chcę, by pewien człowiek zniknął. Jak to załatwisz, jest mi obojętne. Zabij go, przegoń z miasta... byle go tu więcej nie było.~
+@80090 = ~Kim jest ten człowiek, którego chcesz się pozbyć?~
+@80091 = ~Ja... chyba jednak zmieniłem zdanie. Nie, takie zlecenia mnie nie interesują.~ ~Ja... chyba jednak zmieniłam zdanie. Nie, takie zlecenia mnie nie interesują.~
+@80092 = ~Nazywa się Xamm. Służy w Płomiennej Pięści. Sypia z moją przyjaciółką, a ona dała się omotać jego żałosnemu urokowi. Zresztą przespał się chyba z połową tego cholernego miasta i złamał serce niejednej dziewczynie. Nie pojmuję tylko, dlaczego kolejni ludzie – bez względu na płeć, majątek czy wykształcenie – wciąż dają się na niego nabierać.~
+@80093 = ~Inni mogą robić, co chcą. Mnie obchodzi moja przyjaciółka. Musi się od niego uwolnić i wreszcie dojść do siebie.~
+@80094 = ~Dlaczego sama się nim nie zajmiesz?~
+@80095 = ~Brzmi jak pies, który zna niejedną sztuczkę, haha! Jeśli jednak dobrze zapłacisz, mogę się nim zająć.~
+@80096 = ~Brzmi jak kawał drania. Chętnie pomogę ci wykurzyć go z Wrót Baldura.~
+@80097 = ~Nie, dzięki. Nie jestem zainteresowany.~ ~Nie, dzięki. Nie jestem zainteresowana.~
+@80098 = ~Bo złożyłam głupią obietnicę, że sama się z nim nie skonfrontuję. Dlatego potrzebuję ciebie.~
+@80099 = ~Rozumiem. Heh, brzmi jak pies, który zna niejedną sztuczkę! Jeśli dobrze zapłacisz, zajmę się nim.~
+@80100 = ~Rozumiem. Brzmi jak kawał drania. Chętnie pomogę ci wykurzyć go z Wrót Baldura.~
+@80101 = ~Mhm. Nie, dzięki. Będziesz musiała znaleźć sobie kogoś innego.~
+@80102 = ~Cieszę się, że to słyszę!~
+@80103 = ~Jest tylko jeden problem: Xamm nie ma własnego domu. Zwykle nocuje u którejś ze swoich dziewczyn albo w gospodach. Co gorsza, masz tylko trzy dni. Potem wyjeżdżam z miasta, a zanim to zrobię, chcę wiedzieć, że Petunia ma się dobrze i ten dureń już więcej nie będzie jej niepokoił. Jest jednak ktoś, kto może wiedzieć, gdzie go znaleźć.~
+@80104 = ~Ktoś z rodziny? Przyjaciel? Jakiś znajomy?~
+@80105 = ~Wiesz co? Chyba jednak zmieniłem zdanie. Musisz poradzić sobie z tym sama.~ ~Wiesz co? Chyba jednak zmieniłam zdanie. Musisz poradzić sobie z tym sama.~
+@80106 = ~Jego przyjaciółka, Mallandrea.~
+@80107 = ~Z tego, co wiem, powinna być w Głębokich Piwnicach, tuż pod Spłonioną Syreną.~
+@80108 = ~Z Narlenem poszło ci nieźle. Pomogłeś mu coś ukraść, hm? Teraz zobaczymy, jak poradzisz sobie z celem, który nie siedzi w jednym miejscu.~ ~Z Narlenem poszło ci nieźle. Pomogłaś mu coś ukraść, hm? Teraz zobaczymy, jak poradzisz sobie z celem, który nie siedzi w jednym miejscu.~
+@80109 = ~Pamiętaj, masz trzy dni. Potem wyjeżdżam i jeśli nie zdążysz, nie będę mogła ci zapłacić. Kiedy będzie po wszystkim, znajdziesz mnie w pobliżu bramy miejskiej. Mam nadzieję, że niedługo się tam zobaczymy.~
+@80110 = ~Głupcze! Argh! Dobrze, znajdę kogoś innego! Zejdź mi z drogi!~ ~Głupia! Argh! Dobrze, znajdę kogoś innego! Zejdź mi z drogi!~
+@80111 = ~No, no, no! Ależ ładna buzia. Aż prosi się o pocałunek.~
+@80112 = ~Szukam Mallandrei. To ty?~
+@80113 = ~To może podejdziesz bliżej i mnie pocałujesz, hm?~
+@80114 = ~Nie jestem zainteresowany.~ ~Nie jestem zainteresowana.~
+@80115 = ~Och, skarbie! Wybacz, ale nie mam teraz nastroju. Jestem jednak pewna, że jeśli masz monetę czy dwie, bez trudu przekonasz jakąś dziewczynę, chłopaka albo kogokolwiek, na kogo masz ochotę.~
+@80116 = ~Och! Jestem sławna! Ha! Nawet nie wiedziałam.~
+@80117 = ~Szukam twojego przyjaciela. Nazywa się Xamm.~
+@80118 = ~Mam taką fantazję... Zawsze chciałem przeżyć mały romansik z kimś z Płomiennej Pięści. Słyszałem, że znasz kogoś takiego.~ ~Mam taką fantazję... Zawsze chciałam przeżyć mały romansik z kimś z Płomiennej Pięści. Słyszałam, że znasz kogoś takiego.~
+@80119 = ~A po co właściwie chcesz z nim rozmawiać?~
+@80120 = ~Proszę, trzysta sztuk złota za niezadawanie pytań. Gdzie go znajdę?~
+@80121 = ~Mam taką fantazję... Zawsze chciałem przeżyć mały romansik z kimś z Płomiennej Pięści. Słyszałem, że Xamm do niej należy. Kto wie, może miałby ochotę trochę poszaleć?~ ~Mam taką fantazję... Zawsze chciałam przeżyć mały romansik z kimś z Płomiennej Pięści. Słyszałam, że Xamm do niej należy. Kto wie, może miałby ochotę trochę poszaleć?~
+@80122 = ~Powiedz mi, gdzie jest, albo potnę cię na kawałki i zostawię po jednym w każdej gospodzie Wrót Baldura.~
+@80123 = ~To nie twoja sprawa.~
+@80124 = ~To było... zaskakująco konkretne. Mmm. Podoba mi się. Xamm właściwie zawsze ma ochotę, więc dobrze, powiem ci, gdzie go znaleźć. Mam tylko nadzieję, że później opowie mi, jak wam poszło.~
+@80125 = ~Dobrze! Powiem ci! Tylko... trzymaj się ode mnie z daleka!~
+@80126 = ~Mmm. Podoba mi się, jak rozwiązujesz problemy. Dobrze, powiem ci, gdzie go znaleźć.~
+@80127 = ~Wziął sobie dzień wolnego. Jest tuż za miastem, nad rzeką, i korzysta z chwili dla siebie. Chociaż... w jego przypadku nawet chwile „dla siebie” od czasu do czasu spędza się z kimś innym.~
+@80128 = ~A teraz wybacz, muszę już iść.~
+@80129 = ~Czuję kłopoty! Niczego ci nie powiem!~
+@80130 = ~Co za nuda. Wybacz, jestem zajęta.~
+@80131 = ~Ach, kolejny ktoś szukający mocnych wrażeń? Odrobiny... zabawy? Wybacz, chłopcze, ale jestem już kompletnie wyczerpany. I to... dosłownie.~ ~Ach, kolejny ktoś szukający mocnych wrażeń? Odrobiny... zabawy? Wybacz, dziewczyno, ale jestem już kompletnie wyczerpany. I to... dosłownie.~
+@80132 = ~Ach, więc to ciebie szukam. Sławetnego żołnierza Płomiennej Pięści.~
+@80133 = ~Szkoda, bo liczyłem na odrobinę zabawy! Chociaż właściwie... chyba i tak mogę się trochę rozerwać. Tylko tobie raczej się nie spodoba.~ ~Szkoda, bo liczyłam na odrobinę zabawy! Chociaż właściwie... chyba i tak mogę się trochę rozerwać. Tylko tobie raczej się nie spodoba.~
+@80134 = ~Sławetnego? Hmm.~
+@80135 = ~Muszę przyznać, że nie podoba mi się twój ton...~
+@80136 = ~Dobra, koniec żartów. Czego chcesz?~
+@80137 = ~Ktoś chce, byś zniknął. A ja akurat muszę trochę odreagować. Najlepiej wychodzi mi to podczas walki.~
+@80138 = ~Ktoś chce, byś zniknął. Masz więc dwa wyjścia: albo cię zabiję, albo weźmiesz te sto sztuk złota, wyjedziesz i nigdy tu nie wrócisz.~
+@80139 = ~Ktoś chce, byś zniknął. A... miejsce wybrałeś sobie wyjątkowo dogodne. *spróbuj go ogłuszyć i zepchnąć do rzeki*~
+@80140 = ~Ktoś chce, byś zniknął. Zabierz swoje rzeczy i wyjedź. Proszę.~
+@80141 = ~Za kogo ty mnie masz? Umiem posługiwać się mieczem i nie boję się takich jak ty!~
+@80142 = ~Ja... naprawdę mam kłopoty, co? Normalnie bym ci nie uwierzył, ale raczej nie proponowałbyś mi złota, gdyby to był blef.~ ~Ja... naprawdę mam kłopoty, co? Normalnie bym ci nie uwierzył, ale raczej nie proponowałabyś mi złota, gdyby to był blef.~
+@80143 = ~Dobra. Po prostu wyjadę. Słyszałem, że w Waterdeep nie brakuje pięknych dziewczyn.~
+@80144 = ~Co...?! Ja... *plusk*~
+@80145 = ~Rozumiem, że sprawa załatwiona.~
+@80146 = ~Tak. Już go nie ma.~
+@80147 = ~Pracuję nad tym.~
+@80148 = ~Dobrze! Nie będę zadawać zbędnych pytań. Wystarczy mi, że już więcej nie będzie sprawiał problemów ani mnie, ani mojej przyjaciółce.~
+@80149 = ~Dobra robota. I zgodnie z obietnicą mam coś dla ciebie. Pięćset sztuk złota i mały drobiazg, który komuś takiemu jak ty może się naprawdę przydać.~
+@80150 = ~Muszę przyznać, że ktokolwiek jest twoim celem, ma poważne kłopoty. I nie pytaj, skąd wiem, że kogoś szukasz. Połowa tego miasta kogoś albo czegoś szuka, a druga połowa przed kimś albo czymś ucieka. Takie jest życie.~
+
+// journal entries
+@80151 = ~Pomoc dla Bdharlana~
+@80152 = ~Pomoc dla Bdharlana
+
+W pobliżu Żmijowej przeprawy zaczepił nas Bdharlan i zaproponował pewną robotę, ale nie byliśmy zainteresowani.~
+@80153 = ~Pomoc dla Bdharlana
+
+W pobliżu Żmijowej przeprawy zaczepił nas Bdharlan i zaproponował pewną robotę. Poprosił, byśmy poszli za nim... kiedy tylko załatwi osobistą potrzebę.~
+@80154 = ~Pomoc dla Bdharlana
+
+Bdharlan zdradził nas i razem ze swoją wiedźmą spróbował zastawić na nas pułapkę. Oboje jednak źle ocenili, z kim mają do czynienia. Teraz on i jego pani nie żyją, a nam zostało po nich kilka błyskotek.~
+@80155 = ~Pomoc dla Bdharlana
+
+Bdharlan nas zdradził, ale udało nam się ujść z życiem.~
+@80156 = ~Zlecenie Tajemniczej kobiety~
+@80157 = ~Zlecenie Tajemniczej kobiety
+
+Przed Gildią Złodziei we Wrotach Baldura zaczepiła nas pewna kobieta. Słyszała o naszej robocie z Narlenem i miała dla nas zlecenie, ale coś nam w nim nie pasowało, więc odmówiliśmy.~
+@80158 = ~Zlecenie Tajemniczej kobiety
+
+Przed Gildią Złodziei we Wrotach Baldura zaczepiła nas pewna kobieta. Słyszała o naszej robocie z Narlenem i zleciła nam pozbycie się Xamma, członka Płomiennej Pięści, który nie daje spokoju jej przyjaciółce. By go odnaleźć, powinniśmy porozmawiać z jego znajomą, Mallandreą, w Głębokich Piwnicach.
+
+Mamy trzy dni na wykonanie zlecenia.~
+@80159 = ~Zlecenie Tajemniczej kobiety
+
+Porozmawialiśmy z Mallandreą w Głębokich Piwnicach. Powiedziała, że Xamma znajdziemy nad rzeką, tuż za miastem.~
+@80160 = ~Zlecenie Tajemniczej kobiety
+
+Porozmawialiśmy z Mallandreą w Głębokich Piwnicach, ale nie udało nam się dowiedzieć, gdzie przebywa Xamm. Pozostaje nam liczyć na szczęście i mieć nadzieję, że przypadkiem na niego trafimy.~
+@80161 = ~Zlecenie Tajemniczej kobiety
+
+Odnaleźliśmy Xamma nad rzeką, tuż za bramą miasta, i rozprawiliśmy się z nim. Powinniśmy wrócić do Wrót Baldura i poszukać Tajemniczej kobiety po wewnętrznej stronie bramy miejskiej.~
+@80162 = ~Zlecenie Tajemniczej kobiety
+
+Tajemnicza kobieta ucieszyła się, że Xamm nie będzie już niepokoił jej przyjaciółki, i wynagrodziła nas za pomoc.~
+@80163 = ~Zlecenie Tajemniczej kobiety
+
+Nie udało nam się odnaleźć Xamma i rozprawić się z nim w wyznaczonym terminie trzech dni.~
+
+/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
+/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
+/////                                                  \\\\\
+///// Replace Bandit Scalps with Badges                \\\\\
+/////                                                  \\\\\
+/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
+/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
+
+// this block is straight text replacements for existing durlyle/delainy lines. Any alterations here are for where the
+// dialogue assumes the gender of player1. Numbers at the end are the original bg/bgee string references
+
+@90001 = ~Nie bądźmy tak formalni. Nazywam się Delainy i cieszę się, że cię poznałam.~ // 22008
+@90002 = ~Nie bądźmy tak formalni. Nazywam się Durlyle i cieszę się, że cię poznałem.~ // 22382
+@90003 = ~Proszę, przynieś nam płaszcz. Będę ci za to bardzo wdzięczna. Wyglądasz na dobrego mężczyznę.~ ~Proszę, przynieś nam płaszcz. Będę ci za to bardzo wdzięczna. Wyglądasz na dobrą kobietę.~ // 22453
+@90004 = ~Chcecie posłuchać tego, co mówię? W wiosce niewielu jest takich, których interesuje historia, a ja uwielbiam opowiadać. Obawiam się jednak, że nic nie jest do końca ustalone. Kiedy tu przybyliśmy, nikt nie przejmował się spisywaniem historii. Została ona... upiększona, choć pewien jestem, że z dobrymi intencjami. Możesz zostać przez chwilę za mną... jeśli zechcesz, szlachetny panie.~ ~Chcecie posłuchać tego, co mówię? W wiosce niewielu jest takich, których interesuje historia, a ja uwielbiam opowiadać. Obawiam się jednak, że nic nie jest do końca ustalone. Kiedy tu przybyliśmy, nikt nie przejmował się spisywaniem historii. Została ona... upiększona, choć pewien jestem, że z dobrymi intencjami. Możesz zostać przez chwilę za mną... jeśli zechcesz, szlachetna pani.~ // 22487
+@90005 = ~Chyba jednak inni mieli rację co do obcych. Nie uciekniesz z tej wyspy, mój panie!~ // 21697
+
+// new name/descript for bandit scalps
+@100001 = ~Brązowa odznaka~
+@100002 = ~Ta niewielka brązowa odznaka zawieszona jest na delikatnym, cienkim łańcuszku. Znaleziono ją przy zwłokach bandyty i być może właściwy kupiec zechce za nią dobrze zapłacić.~
+// for the rest of these, it's the original lines but the scalp references are changed to bronze badges
+// bgee strref 19466
+@100003 = ~Od waszego powrotu z Nashkel te bandyckie napady stały się jeszcze bardziej uciążliwe. Przedtem wydawało mi się, że to zwykłe opryszki, które usiłują skorzystać z zamętu, teraz jednak uważam inaczej. Oni pracują dla kogoś ważniejszego. Tak czy inaczej, zabieram moje oddziały z powrotem do Wrót! Zapłacę pięćdziesiąt sztuk złota za każdą brązową odznakę bandyty, jaką mi przyniesiecie, i niech się to rozejdzie. Chcę, by cała okolica była bezpieczna. I, na Dziewięć Piekieł, chcę wiedzieć, co tu się dzieje.~
+// gee strref 19469
+@100004 = ~Mam dwie zasady, które być może naruszą nieco twą cenną godność osobistą, <CHARNAME>: nie pouczaj mnie i nie mów mi o litości. Zacznijmy od początku i pozwól, że użyję języka, który nawet wy zrozumiecie. Zapłacę pięćdziesiąt sztuk złota za każdą dostarczoną mi brązową odznakę, jaka zwykle noszą bandyci. Rozgłoście tę wiadomość, ponieważ chcę, by zapanował tu spokój, zanim spadną śniegi i zanim wydarzy się coś istotnie niemiłego. Zrozumieliście? To dobrze. A teraz precz mi z oczu.~
+// bgee strref 19470
+@100005 = ~Mój oddział i ja zostaliśmy odcięci od Wrót Baldura. Nie dostaliśmy nowych rozkazów od blisko tygodnia i, szczerze mówiąc, wcale mi się to nie podoba. Od waszego powrotu z Nashkel bandyckie napaści jeszcze się nasiliły. Sądziliśmy, że to zwykłe opryszki, które chcą zarobić kilka sztuk złota, korzystając z zamętu, ale już tak nie uważam. Oni dla kogoś pracują. Zapłacę pięćdziesiąt sztuk złota za każdą brązową oznakę, jaką zwykle noszą bandyci. Rozgłoście tę wiadomość. Chcę, by cała okolica została oczyszczona jeszcze przed nadejściem zimy.~
+// bgee strref 19472
+@100006 = ~Widzę, żeście mieli sporo zajęcia. Tak trzymać. Im więcej mam brązowych odznak, tym bogatsi jesteście. Wezmę te, które macie.~
+// bgee strref 19703 - also removed the part about it being a bloody business
+@100007 = ~<CHARNAME>! Mam nadzieję, że dobrze wam się powodzi. Pamiętajcie, jeśli chcecie nagrodę za bandytów, musicie przynieść mi brązowe odznaki. Muszę mieć dowody.~
+// bgee strref 27501
+@100008 = ~Odznaki bandytów
+
+Oficer Jessa Vai z Płomiennej Pięści stacjonuje ze swoim kontyngentem w Beregoście. Jednak chyba spieszno jej do Wrót Baldura, gdyż zaoferowała nam pięćdziesiąt sztuk złota za każdą odznakę bandyty, jaką jej przyniesiemy, jakiego znajdziemy. Oczekuje na nas w gospodzie „Wesoły Żongler”.~
+// bgt from chloe's dialogue
+@100009 = ~Odznaki bandytów
+
+Dziewczyna imieniem Chloe powiedziała nam, że w Wesołym Żonglerze w Beregoście czeka na nas oficer Vai i chce z nami porozmawiać.~
+// bgt final quest entry - also delete last line about tanner/taxidermist
+@100010 = ~Odznaki bandytów
+
+Dobrze zarabialiśmy na sprzedaży brązowych odznak bandytów oficer Jessie Vai z Płomiennej Pięści, jednak ta otrzymała rozkaz z kwatery głównej we Wrotach Baldura, by wrócić i złożyć raport w sprawie likwidacji zagrożenia ze strony bandytów.~
+
+// sotsc compat - these were originally @25, 26, 31, 32 in l#plast.tra
+@100011 = ~Hmm, tylko jeśli zajmiecie się pewnymi... chwastami. Dam wam jeden kwiat za każde pięć brązowych odznak tych nieokrzesanych bandytów.~
+@100012 = ~Mamy ze sobą te odznaki.~
+@100013 = ~Dobrze. Pięć odznak za jeden śliczny kwiat. Dobrze o niego dbajcie.~
+@100014 = ~...hmm, może powinnam sprzedać te odznaki i kupić jakiś nawóz.~

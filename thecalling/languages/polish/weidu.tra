@@ -6,24 +6,44 @@
 /////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
 /////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
 
-    @0 = ~Zaden z komponentow tego moda nie jest dostepny dla twojej gry.~
-    @1 = ~Funkcje tego komponentu sa juz zawarte w twojej grze.~
-    @2 = ~Ten komponent wymaga Opowiesci z Wybrzeza Mieczy.~
-    @3 = ~Ten komponent nie jest jeszcze dostepny.~
-    @4 = ~Modmerge lub DLC Merger jest konieczny, by instalowac mody na tej grze. Sprawdz plik readme, by znalezc dodatkowe informacje i linki do pobierania tych narzedzi.~
-    @5 = ~Ten komponent nie jest jeszcze dostepny w Twoim jezyku.~
+@0 = ~Żaden z komponentów tego moda nie jest dostępny dla twojej gry.~
+@1 = ~Funkcje tego komponentu są już zawarte w twojej grze.~
+@2 = ~Ten komponent wymaga Opowieści z Wybrzeża Mieczy.~
+@3 = ~Ten komponent nie jest jeszcze dostępny.~
+@4 = ~Modmerge lub DLC Merger jest konieczny, by instalować mody na tej grze. Sprawdź plik readme, by znaleźć dodatkowe informacje i linki do pobierania tych narzędzi.~
+@5 = ~Ten komponent nie jest jeszcze dostępny w Twoim języku.~
+@6 = ~Nie zainstalowano żadnego Powołania~
+@7 = ~Ten komponent wymaga Enhanced Edition~
+@8 = ~Zadania Powołania~
+@9 = ~Dodatkowa zawartość~
+	
+@100 = ~The Calling: Mag – Przeklęte bransolety~
+@101 = ~Chcesz zainstalować oszustwa?
 
-  @100 = ~Misja~
-  @101 = ~Chcesz zainstalowac oszustwa?
+ a) Bez oszustw; tylko jedna misja w każdej grze
+ b) Pozwól na wiele misji, ale z ograniczeniami klasowymi
+ c) Pozwól na wiele misji bez ograniczeń klasowych~
 
-  a) Bez oszustw; tylko jedna misja w kazdej grze
-  b) Pozwol na wiele misji, ale z ograniczeniami klasowymi
-  c) Pozwol na wiele misji bez ograniczen klasowych~
+@10000 = ~The Calling: Wojownik – Rozbudowana Twierdza gnolli~
 
-@10000 = ~Rozszerzona Twierdza Gnolli~
+@20000 = ~The Calling: Pokojowe rozwiązanie na Wyspie Wilkołaków~
 
-@20000 = ~Pokojowe rozwiazanie przygody na Wyspie Baldurana~
+@30000 = ~The Calling: Kult mowaniczny~
 
-@30000 = ~Kult mowaniczny~
+@40000 = ~The Calling: Pakiet egzotycznych przedmiotów~
+@40023 = ~Dodaj egzotyczne przedmioty~
+@40024 = ~Dodaj egzotyczne przedmioty i usuń egzotyczne przedmioty dodane przez BG I EE~
 
-@40000 = ~Zestaw egzotycznych przedmiotow~
+@50000 = ~The Calling: Wszystkie zadania moda dla wszystkich klas~
+
+@60000 = ~The Calling: Szaman – Sen~
+@60001 = ~Używaj zwykłego tekstu~
+@60002 = ~Używaj kolorowego tekstu w dialogach~
+
+@70000 = ~The Calling: Mnich – Odtworzenie Saiai no Hito~
+
+@80000 = ~The Calling: Złodziej – Układ~
+
+@90000 = ~The Calling: Wątek Durlyle/Delainy dla postaci tej samej płci~
+
+@100000 = ~The Calling: Zastąpienie skalpów bandytów odznakami~
