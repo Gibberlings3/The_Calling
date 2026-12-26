@@ -17,40 +17,40 @@ This file can be left blank, but cannot be deleted.
 /////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
 /////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
 
-@102 = ~Perły złożone są z warstw aragonitu odkładającego się wokół ziarenka piasku czy innych drażniących zanieczyszczeń, które utkną w muszlach ostryg lub innych małży. Powstały w ten sposób klejnot posiada bogaty, głęboki poblask. Większość występujących w krainach pereł jest koloru białego, ale zdarzają się też rzadsze odmiany, tęczowe czy czarne. Ta właśnie jest barwy czarnej, cenionej szczególnie przez mistrzów poznania, za swoje unikalne magiczne właściwości.
+@102 = ~Perła składa się z warstw aragonitu, powoli nakładanych na ziarnko piasku lub inny podobny obiekt, który dostanie się do środka muszli ostrygi lub innych mięczaków. Powstały w ten sposób klejnot ma głęboki połysk. Większość pereł jest biała, jednak występują również dużo rzadsze odmiany czarne i tęczowe. Ta właśnie jest barwy czarnej, cenionej szczególnie przez mistrzów poznania, za swoje unikalne magiczne właściwości.
 
 PARAMETRY:
 
 Waga: 0~
-  @110 = ~Thalantyr poprosił o dostarczenie tego proszku do Taeroma Fuiruima. Po dosypaniu go do swojej kuźni, Taerom będzie w stanie w jej ogniu zniszczyć bransolety.
+@110 = ~Thalantyr poprosił o dostarczenie tego proszku do Taeroma Fuiruima. Po dosypaniu go do paleniska w swojej kuźni, Taerom będzie w stanie w jego ogniu zniszczyć bransolety.
 
 PARAMETRY:
 
 Waga: 1~
 
-  @111 = ~Cyrkon jest brązowawym kryształem, występującym w skałach wulkanicznych. Znajduje często zastosowanie w narzędziach wróżebnych. Zazwyczaj nabiera jasnobłękitny odcień podczas podgrzewania i szlifowania (zazwyczaj w fasety).
+@111 = ~Cyrkon jest brązowawym kryształem, występującym w skałach wulkanicznych. Zazwyczaj nabiera jasnobłękitny odcień podczas podgrzewania i szlifowania (zazwyczaj w fasety).
 
 PARAMETRY:
 
 Waga: 0~
-  @113 = ~To ruda zebrana dla Taeroma w Kopalniach Nashkel przez Melicampa i Grację.
+@113 = ~To ruda zebrana dla Taeroma w Kopalniach Nashkel przez Melicampa i Grację.
 
 PARAMETRY:
 
 Waga: 15~
-  @115 = ~To te, wreszcie odnalezione bransolety odpowiadają za przekleństwo Melicampa. Pomimo ich niezwykłego i interesującego charakteru Thalantyr uznał, że ryzyko płynące z ich zatrzymania, przewyższa wiedzę, którą można zdobyć podczas ich dalszych badań.
+@115 = ~To te – wreszcie odnalezione – bransolety odpowiadają za przekleństwo Melicampa. Pomimo ich niezwykłej i interesującej natury Thalantyr uznał, że ryzyko płynące z ich zatrzymania, przewyższa wiedzę, którą można zdobyć podczas ich dalszych badań.
 
-Ponieważ nierozsądnie byłoby próbować ich używać, Thalantyr zaczarował je, by były zbyt małe, by je nosić.
+Ponieważ nierozsądnie byłoby próbować ich używać, Thalantyr zaczarował je, by były zbyt małe do noszenia.
 
 PARAMETRY:
 
 Waga: 1~
-  @118 = ~Taerom Fuiruim zbudował to urządzenie na zamówienie Thalantyra. Czarodziej zamierza dzięki niemu odnaleźć bransolety, które ściągnęły przekleństwo na Melicampa. W centralnej części urządzenia widoczne są trzy miejsca na kamienie szlachetne.
+@118 = ~Taerom Fuiruim zbudował to urządzenie na zamówienie Thalantyra. Czarodziej zamierza dzięki niemu odnaleźć bransolety, które ściągnęły przekleństwo na Melicampa. W środkowej części urządzenia widoczne są trzy oprawy na kamienie szlachetne.
 
 PARAMETRY:
 
 Waga: 0~
-  @120 = ~Kwas, gdy tylko jest dostępny, stanowi skuteczną broń przeciw magom, często przerywając rzucane przez nich czary. Sinosta, pomniejszy mag z Waterdeep, zaprojektował ten amulet, aby uchronić się przed działaniem kwasu. Niestety amulet nie zdążył mu pomóc, gdyż Sinosta został zamordowany w ciemnej alejce po tym, jak naraził się lokalnej gildii złodziei.
+@120 = ~Kwas – gdy tylko jest dostępny – stanowi skuteczną broń przeciw magom, często przerywając rzucane przez nich czary. Sinosta, pomniejszy mag z Waterdeep, zaprojektował ten amulet, aby uchronić się przed działaniem kwasu. Niestety amulet nie zdążył mu pomóc, gdyż Sinosta został zamordowany w ciemnej alejce po tym, jak naraził się lokalnej gildii złodziei.
 
 PARAMETRY:
 
@@ -58,7 +58,7 @@ Specjalne:
 – Odporność na kwas: +25%
 
 Waga: 1~
-  @122 = ~Ten pozornie niewinny naszyjnik po założeniu zaciska się wokół szyi. Oddychanie w nim jest wciąż możliwe, ale skomplikowane inkantacje konieczne do rzucania czarów już nie. Amuletów dławienia używano nie tylko w ramach żartów między studentami magii, ale także jako narzędzia ułatwiającego zabójstwa potężnych czarodziejów.
+@122 = ~Ten pozornie niewinny naszyjnik po założeniu zaciska się wokół szyi. Oddychanie w nim jest wciąż możliwe, ale skomplikowane inkantacje konieczne do rzucania czarów już nie. Amuletów dławienia używano nie tylko w ramach żartów między studentami magii, ale także jako narzędzia ułatwiającego zabójstwa potężnych czarodziejów.
 
 PARAMETRY:
 
@@ -67,7 +67,7 @@ Specjalne:
 – Można zdjąć tylko po rzuceniu czaru Zdjęcie klątwy
 
 Waga: 1~
-  @124 = ~Takie amulety są bardzo popularne wśród pozbawionych skrupułów kupców. Te przedmioty wydają się ozdobnymi, drogimi naszyjnikami i często są wręczane jako prezenty potencjalnym klientom lub rywalom w interesach. Zostały zaprojektowane jedynie po to, by przytępić rozum ofiary, ale w niezbyt zauważalny sposób. Umożliwia to kupcowi uzyskanie i wykorzystanie przewagi podczas skomplikowanych negocjacji.
+@124 = ~Takie amulety są bardzo popularne wśród pozbawionych skrupułów kupców. Te przedmioty wydają się ozdobnymi, drogimi naszyjnikami i często są wręczane jako prezenty potencjalnym klientom lub rywalom w interesach. Zostały zaprojektowane jedynie po to, by przytępić rozum ofiary, ale w niezbyt zauważalny sposób. Umożliwia to kupcowi uzyskanie i wykorzystanie przewagi podczas skomplikowanych negocjacji.
 
 PARAMETRY:
 
@@ -79,6 +79,146 @@ Specjalne:
 
 Waga: 1~
 
+/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\ 
+/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\ 
+/////                                                  \\\\\
+///// expanded gnoll stronghold                        \\\\\ 
+/////                                                  \\\\\ 
+/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\ 
+/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
+
+@10013 = ~Ten niezwykły pas stworzono dla zabójcy imieniem Błotognat. Specjalizował się w zabijaniu kapłanów, zwłaszcza tych, którzy stawali na drodze ludziom nieżywiącym większego szacunku dla wyznawców bogów. Pas wykonano bardzo starannie, najwyraźniej z materiałów doskonałej jakości.
+
+PARAMETRY:
+
+Specjalne:
+– Obrażenia: +2 przeciw kapłanom
+– Odporność na magię: +2%
+
+Waga: 2~
+@10016 = ~W tej kolczudze jest coś surowego i pierwotnego, ale z jej ogniw wyraźnie emanuje magiczna energia. Powinna dobrze chronić właściciela w walce, a zaklęta w niej moc może okazać się pomocna podczas wędrówek przez dzicz. Pancerz wydziela jednak osobliwy zapach, przywodzący na myśl psią sierść.
+
+PARAMETRY:
+
+Specjalne:
+– Klasa Pancerza: +2 przeciw zwierzętom
+– Charyzma: -1
+
+Klasa Pancerza: 4
+
+Wymagania:
+– Siła: 8
+
+Waga: 20~
+@10019 = ~Ten płaszcz uszyto z zaklętej tkaniny, która może okazać się niezwykle przydatna podczas walki z takimi przeciwnikami jak bazyliszki, chroniąc właściciela przed ich śmiercionośnym spojrzeniem.
+
+PARAMETRY:
+
+Specjalne:
+– Rzuty obronne: +4 przeciw petryfikacji/polimorfii
+
+Waga: 3~
+@10022 = ~Na ten amulet rzucono mroczną klątwę. Każdego, kto go nosi, prześladuje pech, a podczas podróży czy niebezpiecznej wyprawy szczęście może przesądzić o życiu lub śmierci.
+
+PARAMETRY:
+
+Specjalne:
+– Szczęście: -1
+– Można zdjąć wyłącznie za pomocą czaru Zdjęcie klątwy
+
+Waga: 1~
+@10025 = ~Ta strzała wygląda na złamaną, lecz nawet gdy trzymasz w dłoni jedną jej połowę, druga unosi się tuż obok. Choć nie jest szczególnie potężna, może okazać się przydatna, gdy poszukiwaczowi przygód zabraknie zwykłych strzał.
+
+PARAMETRY:
+
+Specjalne:
+– Po wystrzeleniu wraca do właściciela
+– Traktowana jako broń +1
+
+Obrażenia: 1
+Typ obrażeń: pocisk
+Wyrzutnia: łuk
+
+Waga: 0~
+@10028 = ~Tym kosturem posługiwał się niegdyś szaman gnolli z Twierdzy gnolli na Wybrzeżu Mieczy.
+
+Trudno powiedzieć, kto go stworzył. Sprawia wrażenie prymitywnego i choć nie drzemie w nim wielka moc, z pewnością może się czasem przydać. Podobno jego moc sprawia, że każdy kwas staje się jeszcze groźniejszy.
+
+PARAMETRY:
+
+Specjalne:
+– Obrażenia od kwasu zadawane przez posiadacza są zwiększone o 20%
+
+Obrażenia: 1k6 +1
+TraK0: +1
+Typ obrażeń: obuchowe
+Opóźnienie: 3
+Rodzaj biegłości: kij
+Typ broni: 2-ręczna
+
+Wymagania:
+– Siła: 5
+
+Waga: 4~
+@10030 = ~Ten purpurowy płaszcz otacza iście majestatyczna aura. Podobno stworzono go dla pewnego króla, choć... legenda nie wspomina, którego. Miał nie tylko chronić właściciela, lecz także sprawiać, by otaczający go ludzie wierzyli w każde jego słowo i darzyli go niemal nabożną czcią.
+
+Płaszcz został podarowany w dowód zaufania i wdzięczności za zabezpieczenie Twierdzy gnolli.
+
+PARAMETRY:
+
+Specjalne:
+– Klasa Pancerza: +1
+– Rzuty obronne: +1
+– TraK0: +1 przeciw wojownikom, mnichom, paladynom i łowcom
+– Obrażenia: +1 przeciw wojownikom, mnichom, paladynom i łowcom
+– Charyzma: +1 (tylko wojownicy)
+
+Waga: 3~
+@10032 = ~Księga opisuje rozmaite rytuały: jedne służą okiełznaniu sił natury, inne mają zjednać przychylność Yeenoghu, Bestii Rzezi. Jeden z nich jest szczególnie makabryczny i opisuje palenie ludzkich czaszek.
+
+PARAMETRY:
+
+Waga: 2~
+@10034 = ~Ta torba jest wypełniona zapasami medycznymi.
+
+PARAMETRY:
+
+Waga: 15~
+@10037 = ~To płonące mięso jest w rzeczywistości fragmentem ciała Yeenoghu. Ci, którzy zdecydują się je spożyć, mogą otrzymać szczególne błogosławieństwo Księcia Gnolli, lecz przyjdzie im za nie zapłacić.
+
+PARAMETRY:
+
+Specjalne:
+– Charyzma: -1
+– Obrażenia: +2 przeciw istotom o dobrym charakterze
+– Efekt jest trwały
+
+Waga: 2~
+@10039 = ~Ten prymitywny klucz znaleziono w Twierdzy gnolli. Musi otwierać coś na jej terenie.
+
+PARAMETRY:
+
+Waga: 1~
+@10188 = ~Podobnie jak inne bronie tego rodzaju, halabarda ta składa się z przypominającego tasak ostrza osadzonego na drzewcu długości około dwóch metrów. Wzdłuż rękojeści wyryto szereg run, które pozwalają właścicielowi nasycać ciosy dodatkową mocą elektryczności, zimna lub ognia. Od czasu do czasu pojedyncze uderzenie uwalnia energię wszystkich trzech żywiołów naraz.
+
+PARAMETRY:
+
+Specjalne:
+– 1% szans przy trafieniu na zadanie dodatkowych 3 obrażeń od zimna, 3 obrażeń od elektryczności i 3 obrażeń od ognia
+– Dodatkowe obrażenia: +1 od zimna, elektryczności lub ognia (wybór właściciela)
+
+Obrażenia: 1k10 +1
+TraK0: +1
+Typ obrażeń: kłute
+Opóźnienie: 8
+Rodzaj biegłości: halabarda
+Typ broni: 2-ręczna
+
+Wymagania:
+– Siła: 13
+
+Waga: 14~
+
 /////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
 /////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
 /////                                                  \\\\\
@@ -87,7 +227,7 @@ Waga: 1~
 /////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
 /////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
 
-@40002 = ~Historia tego magicznego kołczanu dawno już poszła w zapomnienie, choć prawdopodobnie miała ona coś wspólnego z trudnym do wyjaśnienia, lecz dobrze udokumentowanym brakiem dobrych wytwórców strzał podczas Czasu Niepokojów.
+@40002 = ~Historia tego magicznego kołczana dawno już poszła w zapomnienie, choć prawdopodobnie miała ona coś wspólnego z trudnym do wyjaśnienia, lecz dobrze udokumentowanym brakiem dobrych wytwórców strzał podczas Czasu Niepokojów.
 
 PARAMETRY:
 
@@ -95,7 +235,7 @@ Specjalne:
 – Nieskończona ilość strzał
 
 Waga: 0~
-@40004 = ~Historia tego magicznego futerału dawno już poszła w zapomnienie, choć prawdopodobnie miała ona coś wspólnego z trudnym do wyjaśnienia, lecz dobrze udokumentowanym brakiem dobrych wytwórców bełtów podczas Czasu Niepokojów.
+@40004 = ~Historia tego magicznego futerału na bełty dawno już poszła w zapomnienie, choć prawdopodobnie miała ona coś wspólnego z trudnym do wyjaśnienia, lecz dobrze udokumentowanym brakiem dobrych wytwórców bełtów podczas Czasu Niepokojów.
 
 PARAMETRY:
 
@@ -103,7 +243,7 @@ Specjalne:
 – Nieskończona ilość bełtów
 
 Waga: 0~
-@40006 = ~Choć ta torba na pociski do procy jest teraz pusta, to wciąż otacza ją potężna magiczna aura.
+@40006 = ~Choć ta torba na pociski do procy, wyprodukowana z miękkiej tkaniny, jest teraz pusta, to wciąż otacza ją potężna magiczna aura.
 
 PARAMETRY:
 
@@ -116,10 +256,9 @@ Waga: 0~
 PARAMETRY:
 
 Specjalne:
-– Infrawizja na 20 metrów
+– Zapewnia noszącemu infrawizję na odległość 20 metrów
 
-Waga: 2
-~
+Waga: 2~
 @40010 = ~Ten kamień jest zimny w dotyku i promieniuje energią.
 
 PARAMETRY:
@@ -127,10 +266,9 @@ PARAMETRY:
 Specjalne:
 – Odporność na zimno: +10%
 
-Waga: 2
-~
+Waga: 2~
 @40013 = ~Tsu-O-Shi +2~
-@40014 = ~Tsu-O-Shi, zwana również „Ostrzem Pożądania”, wykuta została ponad pięć wieków temu, przez mistrza Murakakena Shinji, którego umiejętności były tak wielkie, że podobno był w stanie nadać duszę tworzonej broni. Tsu-O-Shi przez lata była w posiadaniu rodziny Kasune, do czasu, gdy ujrzał ją znany wielbiciel mieczy Fushima Takagi. Popadł w obsesję na jej punkcie i dążył wszelkimi sposobami do jej zdobycia. Ostatecznie wynajął wojownika ninja, aby ukradł dla niego katanę. Kiedy ninja dostarczył mu broń, Takagi użył jej, aby nikt nie mógł powiązać go z prawowitymi właścicielami. Takagi ukrył miecz. Często powracał do kryjówki, gdzie kontemplował jego piękno i doskonałość. W dniu śmierci Takagiego jego duch odmówił opuszczenia Torilu i pozostawienia miecza, stając się jednością z nim. Od tego dnia każdy, kto dzierży Tsu-O-Shi, musi wystrzegać się ducha Takagiego Fushimy, który, aby pozostać na Torilu z przedmiotem swego pragnienia, wysysa życie z władającego bronią.
+@40014 = ~Tsu-O-Shi, zwana również „Ostrzem Pożądania”, wykuta została ponad pięć wieków temu, przez mistrza Murakakena Shinji, którego umiejętności były tak wielkie, że podobno był w stanie nadać duszę tworzonej broni. Tsu-O-Shi przez lata była w posiadaniu rodu Kasune, do czasu, gdy ujrzał ją znany wielbiciel mieczy Fushima Takagi. Popadł w obsesję na jej punkcie i dążył wszelkimi sposobami do jej zdobycia. Ostatecznie wynajął klan ninja, aby ukradli dla niego katanę. Kiedy ninja dostarczyli mu broń, Takagi użył jej do ich wycięcia, by nikt nie mógł powiązać go z prawowitymi właścicielami. Takagi ukrył miecz. Często powracał do kryjówki, gdzie kontemplował jego piękno i doskonałość. W dniu śmierci Takagiego jego duch odmówił opuszczenia Torilu i pozostawienia miecza, stając się jednością z nim. Od tego dnia każdy, kto dzierży Tsu-O-Shi, musi wystrzegać się ducha Fushimy Takagiego, który, aby pozostać na Torilu z przedmiotem swego pragnienia, wysysa życie z władającego bronią.
 
 PARAMETRY:
 
@@ -148,5 +286,467 @@ Typ broni: 1-ręczna
 Wymagania: 
 – Siła: 6
 
-Waga:  4
-~
+Waga:  4~
+
+/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
+/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
+/////                                                  \\\\\
+///// shaman - Dreamheart                              \\\\\
+/////                                                  \\\\\
+/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
+/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
+
+@60003 = ~Wampiryczny wilk – przywódca stada~
+@60004 = ~Wilk zombie~
+@60005 = ~Ucieleśnienie skażenia~
+@60006 = ~Lęk przed zastojem~
+@60007 = ~Pierścień much~
+@60008 = ~Głowa wampirycznego wilka~
+@60009 = ~To głowa wampirycznego wilka, przywódcy stada nieumarłych wilków. Stado splugawiło jaskinię, która – jak się przekonałeś – jest miejscem wielkiej duchowej mocy.
+
+Może posłużyć jako dowód, że rozprawiłeś się ze stadem.
+
+PARAMETRY:
+
+Waga: 3~ ~To głowa wampirycznego wilka, przywódcy stada nieumarłych wilków. Stado splugawiło jaskinię, która – jak się przekonałaś – jest miejscem wielkiej duchowej mocy.
+
+Może posłużyć jako dowód, że rozprawiłaś się ze stadem.
+
+PARAMETRY:
+
+Waga: 3~
+@60010 = ~Figurka serca~
+@60011 = ~Ta figurka jest niewiele większa od kamyka i przypomina małe, osobliwe serce. W dotyku jest zaskakująco ciepła. Gdy trzymasz ją w dłoni, niemal czujesz, jak bije. Trudno powiedzieć, czy to tylko wyobraźnia, własny puls, czy może coś zupełnie innego, ale z pewnością jest to intrygujące uczucie.
+
+PARAMETRY:
+
+Waga: 1~
+@60012 = ~Ziele duszoserca~
+@60013 = ~Roślina ma lekko niebieskawe liście, które emanują delikatnym blaskiem. Samo ziele wydziela słodki zapach przywodzący na myśl winogrona.
+
+PARAMETRY:
+
+Waga: 1~
+//@60014 = ~~
+@60015 = ~Wrzeciono losu +2~
+@60016 = ~Ten krótki łuk należał niegdyś do Zaznyi, potężnej szamanki z Wybrzeża Mieczy. Jeśli wierzyć opowieściom, była znakomitą łuczniczką, której towarzyszyła armia duchów. Strzegła miejsc mocy przed tymi, którzy nie dbali ani o ich przeszłość, ani przyszłość. Powiadają, że niektóre duchy razem z nią napinały cięciwę i pomagały prowadzić strzały ku celowi z niezwykłą precyzją.
+
+PARAMETRY:
+
+Specjalne:
+– Pozwala rzucić dwa dodatkowe zaklęcia poziomu 1 (tylko szaman)
+– Odporność na elektryczność: +10%
+
+Obrażenia: +2
+TraK0: +2
+Opóźnienie: 4
+Rodzaj biegłości: krótki łuk
+Typ broni: 2-ręczna
+
+Wymagania:
+– Siła: 3
+
+Waga: 2~
+@60017 = ~Stanowisko archeologiczne, wnętrze grobowca (szaman)~ // descript of area for console area listing
+@60018 = ~(wkraczasz do dziwnej krainy jak ze snu i nie jesteś tu sam)~ ~(wkraczasz do dziwnej krainy jak ze snu i nie jesteś tu sama)~
+@60019 = ~(dawne ognisko przemieniło się w wir kłębiącego się żaru i popiołu, który zdaje się wręcz zapraszać do środka)~
+@60020 = ~(odważysz się w niego wkroczyć, szamanie?)~ ~(odważysz się w niego wkroczyć, szamanko?)~
+@60021 = ~Widzę, że usłyszałeś moje wezwanie. Witaj, szamanie.~ ~Widzę, że usłyszałaś moje wezwanie. Witaj, szamanko.~
+@60022 = ~Ojej. To... dziwne miejsce. Chwila... my śnimy? To serce naprawdę unosi się w powietrzu?~
+@60023 = ~Ech. Mam wrażenie, że wpakowałeś nas w coś kompletnie bezsensownego. Wiedz, że nie podoba mi się to, co widzę, <CHARNAME>.~ ~Ech. Mam wrażenie, że wpakowałaś nas w coś kompletnie bezsensownego. Wiedz, że nie podoba mi się to, co widzę, <CHARNAME>.~
+@60024 = ~To sen, <CHARNAME>? Śnimyż? Przyznać muszę, przywódco, iż przypomina mi to nader osobliwy sen.~ ~To sen, <CHARNAME>? Śnimyż? Przyznać muszę, przywódczyni, iż przypomina mi to nader osobliwy sen.~
+@60025 = ~Hmm? Wirujące wiry...? Wstrząsające wizje? Cóż to takiego? Co to za wątpliwie właściwa wędrówka?~
+@60026 = ~Cieszę się, że mnie usłyszałeś. Żar mojego własnego snu dotarł do ciebie i sprowadził cię tutaj z powrotem. Nie obawiaj się, nie zamierzam zrobić ci krzywdy.~ ~Cieszę się, że mnie usłyszałaś. Żar mojego własnego snu dotarł do ciebie i sprowadził cię tutaj z powrotem. Nie obawiaj się, nie zamierzam zrobić ci krzywdy.~
+@60027 = ~Gdzie jestem? Kim jesteś?~
+@60028 = ~Pięknie, pięknie, tylko twoje pobudki niewiele mnie obchodzą. Chcę odpowiedzi. Co to za przeklęte miejsce, hm?~
+@60029 = ~Ach. To znowu ty. Wróciłeś, bo zmieniłeś zdanie? Chcesz mi pomóc?~ ~Ach. To znowu ty. Wróciłaś, bo zmieniłaś zdanie? Chcesz mi pomóc?~
+@60030 = ~Nie jestem pewien, czym właściwie jesteś, ani czego ode mnie chcesz. Twoje wyjaśnienia nie były zbyt jasne.~ ~Nie jestem pewna, czym właściwie jesteś, ani czego ode mnie chcesz. Twoje wyjaśnienia nie były zbyt jasne.~
+@60031 = ~Nie. Chyba już sobie pójdę.~
+@60032 = ~Przypuszczałem, że ci się tutaj spodoba. Widziałeś już to miejsce. A właściwie jego bladą, przyziemną postać. Tę, z której korzystał Kozah i którą badali archeolodzy, ci prymitywni kopacze.~ ~Przypuszczałem, że ci się tutaj spodoba. Widziałaś już to miejsce. A właściwie jego bladą, przyziemną postać. Tę, z której korzystał Kozah i którą badali archeolodzy, ci prymitywni kopacze.~
+@60033 = ~To, co wiedzieli o tym miejscu, było prawdą. Nie wiedzieli jednak, że jaskinia żyła już na długo przed ich odkryciem, nim jeszcze Kozah i jego ludzie postawili tu stopę. A ja, Serce Snów, biję w niej od bardzo, bardzo dawna.~
+@60034 = ~Potrzebuję chyba trochę więcej wyjaśnień. Czym jesteś?~
+@60035 = ~Nic z tego, co mówisz, nie ma sensu, stworze. Zaczyna mnie to irytować, a nie mam cierpliwości do zagadek.~
+@60036 = ~Spróbuję jeszcze raz. Jestem Sercem Snów, istotą zrodzoną z nadziei i mocy tego pradawnego miejsca, karmioną przez mężczyzn, kobiety, zwierzęta i inne stworzenia, które wchodziły do tej jaskini. Żywiłem się ich nadziejami. Gdy ich umysły, serca i dusze rozjaśniały się pod wpływem nowych myśli, gdy malowali na ścianach, jedli i tańczyli, stawałem się coraz żywszy. Coraz bardziej wyrazisty.~
+@60037 = ~To miejsce wielkiej mocy. Dawno temu, w znacznie bardziej pierwotnych czasach, nazywano je Grotą Złotego Snu. Miejscem duchów i ziemi. Przychodzili tu ludzie tacy jak ty. Medytowali. Szukali odpowiedzi. Natchnienia. Nadziei. Radości. Ostatnio jednak grota została skażona.~
+@60038 = ~Mówisz o wykopaliskach? Nie wydaje mi się, by ci ludzie chcieli skrzywdzić to miejsce.~
+@60039 = ~Nie jestem pewien, czy dobrze rozumiem, o czym mówisz, ale wygląda na to, że stało się coś naprawdę poważnego.~ ~Nie jestem pewna, czy dobrze rozumiem, o czym mówisz, ale wygląda na to, że stało się coś naprawdę poważnego.~
+@60040 = ~Do rzeczy, stworze.~
+@60041 = ~Ci ludzie? Nie. Do samego serca tego miejsca przedostało się coś znacznie mroczniejszego.~
+@60042 = ~Kiedy kopacze odeszli, pozostawiając wejście niezabezpieczone, do jaskini wtargnęły skażone istoty. Nie zdołały dotrzeć do prawdziwego serca tego miejsca, do prawdziwego Złotego Snu, ale splugawiły komnaty odkryte przez archeologów.~
+@60043 = ~Były to zwierzęta, a właściwie ich truchła, naznaczone mrocznym piętnem nieumarłości. Stado nieumarłych wilków skalało ognisko, ściany i ziemię plugawą śliną, odorem i odrażającą aurą.~
+@60044 = ~Nieumarłe wilki? Biedne stworzenia. Musiały paść ofiarą innego nieumarłego potwora. Takie bestie nie powinny wałęsać się po dziczy. Powinniśmy położyć kres ich cierpieniu, <CHARNAME>.~
+@60045 = ~Żal mi tych, którzy natkną się na takie stado.~
+@60046 = ~Nie można tego zignorować. Właśnie dlatego cię potrzebuję.~
+@60047 = ~Po co? Przecież już ich tu nie ma, prawda?~
+@60048 = ~Słuchaj, nie mam na to czasu. Po prostu odejdę. Mam na głowie znacznie ważniejsze sprawy.~
+@60049 = ~Nie ma ich tutaj, lecz to nie znaczy, że odeszły.~
+@60050 = ~Wyczuwam je gdzieś w pobliżu. Obawiam się, że mogą wrócić. Nie wolno do tego dopuścić.~
+@60051 = ~Te ściany są domem złotych snów i wspomnień. Jak już mówiłem, ludzie przychodzili tu po odpowiedzi. Szukali spokoju, opłakiwali zmarłych. Inni odprawiali tu obrzędy płodności. Kładli się na ołtarzach, poznawali własne ciała i oddawali się rozkoszy. Nigdy mi to nie przeszkadzało. Rozkosz, jeśli tylko dać jej sposobność, może być równie potężna jak strach czy nadzieja.~
+@60052 = ~Te stworzenia nie tylko przyniosły ze sobą mrok, lecz także osłabiły wspomnienia gromadzone przez całe stulecia. Niezliczone chwile, które wzbogacały życie innych... i moje własne.~
+@60053 = ~...a przecież mogą wrócić. Znają już to miejsce. Musiały wyczuć jego moc. Moją moc. Moc wszystkich wspomnień wyrytych w tych ścianach. Nie możemy pozwolić, by zjawiły się tu ponownie i wyrządziły jeszcze więcej szkód.~
+@60054 = ~Dlatego chcę, byś je odnalazł i zabił. Tym przecież się zajmujesz, prawda? Widzę, że takie walki nie są ci obce. Do tego jesteś szamanem, tak jak wielu spośród tych, którzy przychodzili tu przed tobą.~ ~Dlatego chcę, byś je odnalazła i zabiła. Tym przecież się zajmujesz, prawda? Widzę, że takie walki nie są ci obce. Do tego jesteś szamanką, tak jak wielu spośród tych, którzy przychodzili tu przed tobą.~
+@60055 = ~Pomogę ci. Nie chcę, by te stworzenia jeszcze bardziej skaziły to miejsce.~
+@60056 = ~Wątpię, byś naprawdę wiedział, co widziałem i przez co przeszedłem. No dobrze. Chyba mogę ci pomóc.~ ~Wątpię, byś naprawdę wiedział, co widziałam i przez co przeszłam. No dobrze. Chyba mogę ci pomóc.~
+@60057 = ~Nie mam na to czasu. Znajdź sobie innego głupca. Nie będę twoim psem ani sługą.~
+@60058 = ~Wspaniale! Wciąż są gdzieś w pobliżu. Odnajdź je. Stado nie było duże, było ich tylko pięć... i wszystkie zasługują na spoczynek.~
+@60059 = ~Wróć do mnie, proszę, kiedy wszystkie będą martwe.~
+@60060 = ~To... rozczarowujące. Jeśli jednak zmienisz zdanie, wróć do mnie.~
+@60061 = ~Znalazłeś te stworzenia? Nie żyją?~ ~Znalazłaś te stworzenia? Nie żyją?~
+@60062 = ~To stado nie sprawi ci już więcej kłopotów ani nie będzie dalej kalać tego miejsca. Na dowód przynoszę głowę jego przywódcy.~
+@60063 = ~Jeszcze nie. Żegnaj.~
+@60064 = ~No więc? Zmieniłeś zdanie? Chcesz nadal mi pomagać?~ ~No więc? Zmieniłaś zdanie? Chcesz nadal mi pomagać?~
+@60065 = ~Po prostu powiedz, czego potrzebujesz. Może jednak będę mógł ci pomóc.~ ~Po prostu powiedz, czego potrzebujesz. Może jednak będę mogła ci pomóc.~
+@60066 = ~Nie, raczej nie.~
+@60067 = ~Ach! Cóż, można chyba uznać to za symbol zwycięstwa. Dziękuję. Dobrze się spisałeś, szamanie.~ ~Ach! Cóż, można chyba uznać to za symbol zwycięstwa. Dziękuję. Dobrze się spisałaś, szamanko.~
+@60068 = ~Zastanawiałem się, jak potężny i zaradny jesteś. Nie należysz do tych, którzy tylko rozmyślają nad wszechświatem. Ty potrafisz naprawdę zmieniać rzeczywistość. Spełniać marzenia. Nawet jeśli niektóre bywają dość... krwawe.~ ~Zastanawiałem się, jak potężna i zaradna jesteś. Nie należysz do tych, którzy tylko rozmyślają nad wszechświatem. Ty potrafisz naprawdę zmieniać rzeczywistość. Spełniać marzenia. Nawet jeśli niektóre bywają dość... krwawe.~
+@60069 = ~Kiedy wkroczyłeś do mojego małego, złotego świata, poczułem, że jest w tobie coś wyjątkowego. I widzę, że się nie pomyliłem. Nie potrafię powiedzieć, co dokładnie, ale... coś w tobie naprawdę mnie intryguje.~ ~Kiedy wkroczyłaś do mojego małego, złotego świata, poczułem, że jest w tobie coś wyjątkowego. I widzę, że się nie pomyliłem. Nie potrafię powiedzieć, co dokładnie, ale... coś w tobie naprawdę mnie intryguje.~
+@60070 = ~Dziękuję... chyba.~
+@60071 = ~Oczywiście, że jestem wyjątkowy. Urodziłem się z darem duchowej siły. Chociaż... nie tylko duchowej.~ ~Oczywiście, że jestem wyjątkowa. Urodziłam się z darem duchowej siły. Chociaż... nie tylko duchowej.~
+@60072 = ~Nie ma za co.~
+@60073 = ~Z pewnością nie jesteś skromny. Nie przeszkadza mi to jednak.~ ~Z pewnością nie jesteś skromna. Nie przeszkadza mi to jednak.~
+@60074 = ~Naprawdę mnie intrygujesz. Twój duch, ciało, krew i pot... we wszystkim tym widać doświadczenie i silną wolę. To daje mi do myślenia... Tak. Wciąż mógłbym skorzystać z twojej pomocy.~
+@60075 = ~Mam propozycję. Pomagaj mi dalej. Jest jeszcze coś, co możesz dla mnie zrobić. Jeśli się zgodzisz, dam ci coś w zamian: broń pozostawioną przez innego szamana. Może ci się przydać w nadchodzących walkach.~
+@60076 = ~A jeśli wolałbym uniknąć takich walk?~ ~A jeśli wolałabym uniknąć takich walk?~
+@60077 = ~Mogę ci pomóc. To miejsce mnie zaciekawiło i warto je chronić.~
+@60078 = ~Mogę ci pomóc. Wygląda na to, że są ludzie, którzy chcą mojej śmierci. Przyda mi się wszystko, co może zwiększyć moje szanse.~
+@60079 = ~Nie interesuje mnie to. Wybacz, ale zmarnowałem już dość czasu na te wilki. Muszę iść.~ ~Nie interesuje mnie to. Wybacz, ale zmarnowałam już dość czasu na te wilki. Muszę iść.~
+@60080 = ~Ha, ha! Przykro mi to mówić, ale obawiam się, że niektórych walk nie da się uniknąć, a twoich wrogów raczej nie obchodzi, czego sobie życzysz. Poza tym samo dzierżenie broni nie oznacza, że musisz nią zabijać, prawda?~
+@60081 = ~No dobrze. Mogę przynajmniej wysłuchać, czego ode mnie potrzebujesz.~
+@60082 = ~Chyba nie mam już czasu, by marnować go na ciebie. Wybacz, ale muszę iść.~
+@60083 = ~Cieszę się, że to słyszę.~
+@60084 = ~Jak już mówiłem, plugawa obecność stworzeń, które zabiłeś, odcisnęła piętno na tym miejscu. Skażenie można jednak usunąć, jeśli odprawimy odpowiedni rytuał.~ ~Jak już mówiłem, plugawa obecność stworzeń, które zabiłaś, odcisnęła piętno na tym miejscu. Skażenie można jednak usunąć, jeśli odprawimy odpowiedni rytuał.~
+@60085 = ~Weź tę figurkę i umieść ją na ołtarzu, tam, gdzie wyznawcy Kozaha stawiali jego posążek. To właśnie tam wspomnienie Kozaha zawładnęło tymi biednymi kopaczami. Figurka połączy mnie z materialnym wcieleniem groty, zewnętrzną powłoką prawdziwego Złotego Snu. Kiedy już to zrobisz, wróć do mnie. To jeszcze nie wszystko, czego będę od ciebie potrzebował.~
+@60086 = ~Zrobię, jak prosisz.~
+@60087 = ~Nie mam na to czasu.~
+@60088 = ~W takim razie będę czekał na twój powrót.~
+@60089 = ~Szkoda. Jeśli jednak zmienisz zdanie, wiesz, gdzie mnie znaleźć.~
+@60090 = ~Zanieś figurkę serca tam, gdzie wyznawcy Kozaha stawiali jego posążek. Będę tu na ciebie czekał.~
+@60091 = ~Czuję, że umieściłeś figurkę na ołtarzu. Dziękuję. Dobrze się spisałeś. Dzięki tobie skażenie zostało uwięzione i nie będzie się rozprzestrzeniać. Wciąż tam jest, lecz pozostaje zamknięte. Wyobraź sobie duchowe naczynie, które nie pozwala mu rosnąć ani przenikać do innych części skalistego ciała groty.~ ~Czuję, że umieściłaś figurkę na ołtarzu. Dziękuję. Dobrze się spisałaś. Dzięki tobie skażenie zostało uwięzione i nie będzie się rozprzestrzeniać. Wciąż tam jest, lecz pozostaje zamknięte. Wyobraź sobie duchowe naczynie, które nie pozwala mu rosnąć ani przenikać do innych części skalistego ciała groty.~
+@60092 = ~Teraz potrzebujemy specjalnego ziela, które pozwoli wydobyć skażenie z groty: Ziela duszoserca. Problem w tym, że to bardzo rzadka roślina.~
+@60093 = ~Pewnie pomyślisz, że rośnie w lesie, ale nie. Ziele duszoserca spotyka się zwykle na zboczach, w skalistych okolicach. Wiem, że to niełatwe zadanie, ale jeśli chcesz mi pomóc, musisz odnaleźć tę roślinę.~
+@60094 = ~Masz rację, to niezbyt... konkretne. Gdzie, na Dziewięć Piekieł, mam szukać tego ziela?~
+@60095 = ~Nie obiecuję, że je znajdę, ale będę się rozglądać.~
+@60096 = ~Och, jakież to konkretne. Pff! Cud się stanie, jeśli w ogóle je znajdę.~
+@60097 = ~To miejsce jest moim ciałem i całym moim światem. Nie wiem, gdzie dokładnie znajdziesz to ziele. Na twoim miejscu szukałbym jednak w skalistych okolicach. Może rusz na wschód, z dala od słonej bryzy, i szukaj tam, gdzie królują góry.~
+@60098 = ~Wierzę, że może ci się udać. Wygląda na to, że ktoś taki jak ty ma sporo szczęścia.~
+@60099 = ~Odnajdź Ziele duszoserca, proszę. Szukaj tam, gdzie góry wznoszą się ku niebu.~
+@60100 = ~Czuję słodki zapach Ziela duszoserca! Znalazłeś je. Och, ależ to ekscytujące!~ ~Czuję słodki zapach Ziela duszoserca! Znalazłaś je. Och, ależ to ekscytujące!~
+@60101 = ~Teraz zanieś ziele na ołtarz, na którym umieściłeś figurkę, i połóż je tam również. Skupię swoją moc i wyciągnę z groty uwięzioną przez figurkę moc nieumarłości. Pamiętaj jednak, że skażenie zostanie wyrwane ze ścian i będziesz musiał się z nim zmierzyć. Proszę, nie zgiń, kiedy to nastąpi.~ ~Teraz zanieś ziele na ołtarz, na którym umieściłaś figurkę, i połóż je tam również. Skupię swoją moc i wyciągnę z groty uwięzioną przez figurkę moc nieumarłości. Pamiętaj jednak, że skażenie zostanie wyrwane ze ścian i będziesz musiała się z nim zmierzyć. Proszę, nie zgiń, kiedy to nastąpi.~
+@60102 = ~Idź i połóż ziele na ołtarzu. Na tym samym, na którym umieściłeś figurkę serca i gdzie napadli cię kopacze opętani gniewem Kozaha.~ ~Idź i połóż ziele na ołtarzu. Na tym samym, na którym umieściłaś figurkę serca i gdzie napadli cię kopacze opętani gniewem Kozaha.~
+@60103 = ~Wyczuwam, że Ucieleśnienie skażenia wciąż żyje. Zabij je!~
+@60104 = ~Doprawdy niezwykła z ciebie istota, szamanie. Mmm. I jakiż z ciebie smakowity kąsek.~ ~Doprawdy niezwykła z ciebie istota, szamanko. Mmm. I jakiż z ciebie smakowity kąsek.~
+@60105 = ~Chwila... co masz na myśli?~
+@60106 = ~Mmm. Mam bardzo złe przeczucia.~
+@60107 = ~Bardzo mi pomogłeś, tylko że... skoro żadne z tych zadań nie stanowiło dla ciebie większego wyzwania, znowu zaczynam się nudzić.~ ~Bardzo mi pomogłaś, tylko że... skoro żadne z tych zadań nie stanowiło dla ciebie większego wyzwania, znowu zaczynam się nudzić.~
+@60108 = ~Skąd nagle ta zmiana tonu? Mów!~
+@60109 = ~Nie wiem, o czym mówisz. Wyjaśnij mi, co się dzieje.~
+@60110 = ~Już ci mówiłem. Żywię się doświadczeniami. Nadzieją. Snami. Lecz także strachem. Dreszczem emocji. Rozkoszą. I wieloma innymi doznaniami. Kiedy tamci kopacze mnie przebudzili, poczułem głód. Dlatego próbowałem się z tobą skontaktować. Wyczułem cię już wtedy, gdy rozprawiałeś się z kopaczami. Czułem, że jesteś... silniejszy. I zaintrygowałeś mnie.~ ~Już ci mówiłem. Żywię się doświadczeniami. Nadzieją. Snami. Lecz także strachem. Dreszczem emocji. Rozkoszą. I wieloma innymi doznaniami. Kiedy tamci kopacze mnie przebudzili, poczułem głód. Dlatego próbowałem się z tobą skontaktować. Wyczułem cię już wtedy, gdy rozprawiałaś się z kopaczami. Czułem, że jesteś... silniejsza. I zaintrygowałaś mnie.~
+@60111 = ~Te zadania nie służyły wyłącznie oczyszczeniu tego miejsca. Owszem, także temu, ale... byłem głodny doznań. Byłem...~
+@60112 = ~...znudzony. Ty zaś jesteś niczym wyborna przekąska. Tylko że po kolejnym twoim zwycięstwie czuję, że pora na zmianę. Chcę czegoś więcej niż dotąd. Wybacz, ale każdy musi się czymś żywić, a ja właśnie tak zaspokajam swój głód.~
+@60113 = ~Więc to wszystko było podstępem?~
+@60114 = ~Duchy potrafią być naprawdę zdradliwe. Przygotuj się, <CHARNAME>. Czuję, do czego to wszystko zmierza.~
+@60115 = ~Na wszystkie duchy, cóż to ma znaczyć? <CHARNAME>, miej się na baczności. Czuję zmianę w powietrzu.~
+@60116 = ~Wygląda na to, że ktoś się nami zabawił.~
+@60117 = ~Boo uważa, że to serce brzmi teraz inaczej. *piszczy*~
+@60118 = ~Więc co to jest? Pułapka? Xsa nindol k'lar!~
+@60119 = ~Kiedy się nudzę, sny bledną i zaczynam szukać nowych doznań. A od ciebie chcę ich jeszcze więcej. Więcej i więcej, i więcej, i...~
+@60120 = ~...po prostu tego potrzebuję. Wybacz, to nic osobistego, ale wciąż jestem taki głodny.~
+@60121 = ~Wystarczy. Jestem nieśmiertelny, a ty jesteś silny. Pokonałeś te drobne istoty, które stworzyłem. Ja... szanuję cię. Chyba nie powinienem dręczyć kogoś, kto próbował mi pomóc. Ten krótki dreszcz emocji trochę mnie nasycił. Postaram się opanować apetyt.~ ~Wystarczy. Jestem nieśmiertelny, a ty jesteś silna. Pokonałaś te drobne istoty, które stworzyłem. Ja... szanuję cię. Chyba nie powinienem dręczyć kogoś, kto próbował mi pomóc. Ten krótki dreszcz emocji trochę mnie nasycił. Postaram się opanować apetyt.~
+@60122 = ~Mam nadzieję, że mi wybaczysz.~
+@60123 = ~Spróbuję.~
+@60124 = ~Przed chwilą próbowałeś mnie zabić!~
+@60125 = ~Bogowie, czym ty jesteś? Jesteś gorszy od Kozaha!~
+@60126 = ~Dziękuję. Jesteś bardzo wyrozumiały.~ ~Dziękuję. Jesteś bardzo wyrozumiała.~
+@60127 = ~Za to również przepraszam. Muszę też przyznać, że niełatwo cię schrupać.~
+@60128 = ~Tak właściwie żywiłem się snami Kozaha, więc... Mimo wszystko nie jestem nim. Powinienem był o tym pamiętać, nim spróbowałem cię zabić.~
+@60129 = ~Jak zapewne zauważyłeś, nie możesz mnie zabić, więc może po prostu... zapomnijmy o tym. Pozwolę ci odejść. Pomagałeś mi już od dłuższego czasu i naprawdę to doceniam. Poza tym coś ci obiecałem. Znajdziesz to na ołtarzu, w tym wcieleniu Złotego Snu.~ ~Jak zapewne zauważyłaś, nie możesz mnie zabić, więc może po prostu... zapomnijmy o tym. Pozwolę ci odejść. Pomagałaś mi już od dłuższego czasu i naprawdę to doceniam. Poza tym coś ci obiecałem. Znajdziesz to na ołtarzu, w tym wcieleniu Złotego Snu.~
+@60130 = ~Mam nadzieję, że pewnego dnia odnajdziesz spokój i zaspokoisz swój głód. Mnie już jednak przy tym nie będzie. Mam dość.~
+@60131 = ~Twój głód musi być naprawdę ogromny, skoro mnie zaatakowałeś. Chociaż chyba trudno się dziwić. Pewnie spałeś przez wiele lat i obudziłeś się... głodny.~
+@60132 = ~To prawda. Żywię się opowieściami, obietnicami i fantazjami. Kiedy się przebudziłem, wyczułem na zewnątrz jednego z kopaczy. Czytał coś... książkę. Wtedy dotarło do mnie, jak bardzo jestem pusty. Jak bardzo pragnę czymś się wypełnić. Czymkolwiek. Strachem. Nadzieją. Wiarą. Wizjami gniewu, świętowania, seksu i intryg! Właśnie takich doznań była pełna ta książka. Szkoda, że ten człowiek nie żyje, a jego rzeczy zabrali jacyś bandyci. Wciąż zastanawiam się, jak kończyła się ta historia.~
+@60133 = ~Wiem, że może to zabrzmieć głupio, ale... a gdybym przyniósł ci tę książkę? Pamiętasz jej tytuł?~ ~Wiem, że może to zabrzmieć głupio, ale... a gdybym przyniosła ci tę książkę? Pamiętasz jej tytuł?~
+@60134 = ~Nie obchodzi mnie, czego chcesz, ani jak się czujesz. Mam dość. Zabiorę nagrodę i odejdę.~
+@60135 = ~Naprawdę zrobiłbyś to dla mnie? To byłoby coś... nowego.~ ~Naprawdę zrobiłabyś to dla mnie? To byłoby coś... nowego.~
+@60136 = ~Chyba była to opowieść o... Martwej Trójce. Bardzo chciałbym ją przeczytać. Nigdy nie miałem własnej książki.~
+@60137 = ~Byłbym ci wdzięczny, gdybyś przyniósł mi tę książkę.~ ~Byłbym ci wdzięczny, gdybyś przyniosła mi tę książkę.~
+@60138 = ~Oczywiście. Powiem ci coś, szamanie. Wierzę, że stać cię na wielkie rzeczy. Pamiętaj o tym, gdy będziesz kroczył drogą własnej historii.~ ~Oczywiście. Powiem ci coś, szamanko. Wierzę, że stać cię na wielkie rzeczy. Pamiętaj o tym, gdy będziesz kroczyła drogą własnej historii.~
+@60139 = ~Przepraszam też za całą tę wrogość.~
+@60140 = ~Możesz mi wierzyć albo nie, ale cieszę się, że przeżyłeś.~ ~Możesz mi wierzyć albo nie, ale cieszę się, że przeżyłaś.~
+@60141 = ~Dobrze. Wybacz, ale muszę już iść.~
+@60142 = ~Mam książkę, o której mówiłeś. Proszę. Zostawię ją na tym kamieniu.~
+@60143 = ~Ty... naprawdę przyniosłeś mi książkę? Jesteś pełen niespodzianek, szamanie.~ ~Ty... naprawdę przyniosłaś mi książkę? Jesteś pełna niespodzianek, szamanko.~
+@60144 = ~Mówiłem już, że możesz zabrać łuk, ale pozwól, że podzielę się z tobą także tym, czego sam doświadczyłem. Pokażę ci przebłyski tego, co niegdyś widziałem...~
+@60145 = ~Powiem ci jeszcze jedno. Myślę, że jest w tobie coś, co... może zaskoczyć nawet ciebie, tak jak ty zaskoczyłeś dziś mnie. Stać cię na wielkie rzeczy. Pamiętaj o tym.~ ~Powiem ci jeszcze jedno. Myślę, że jest w tobie coś, co... może zaskoczyć nawet ciebie, tak jak ty zaskoczyłaś dziś mnie. Stać cię na wielkie rzeczy. Pamiętaj o tym.~
+@60146 = ~Z jakiegoś powodu twoje zwykłe sny zaczynają przybierać inną postać. Widzisz jaskinię pełną niezwykłych malowideł. Wydają się żywe, niemal urzekające. Nie wiesz, jak to możliwe, lecz odbijają się echem w twoim umyśle, sercu i duszy, aż w końcu... przemieniają się w głos. Głos, który wabi cię z powrotem do odwiedzonego już niegdyś miejsca – na stanowisko archeologiczne. Trudno stwierdzić, czy to tylko sztuczka twojego umysłu, czy coś więcej. Sen staje się coraz wyraźniejszy. Obrazy zmieniają się w słowa, a słowa w głos, zupełnie inny od wszystkiego, co dane ci było kiedykolwiek słyszeć. Powtarza on wciąż to samo zdanie: „wejdź w popiół i wyśnij to, co niegdyś zostało wyśnione... i utracone”.~ [LEKTC01]
+@60147 = ~Serce Snów~
+@60148 = ~Serce Snów
+
+Jaskinia została oczyszczona ze skażenia, a Serce Snów otrzymało nową książkę, której treścią może się pożywić. Sprawa dobiegła końca, a duch spoczywa zadowolony w swojej jaskini.~ 
+@60149 = ~Serce Snów
+
+Mieliśmy proroczy sen, w którym ujrzeliśmy niezwykłą, niemal baśniową wersję jaskini na stanowisku archeologicznym. Czujemy, że powinniśmy tam wrócić i sprawdzić, co się dzieje.~ 
+@60150 = ~Serce Snów
+
+Spotkaliśmy Serce Snów, ducha zamieszkującego jaskinię. Próbowało nakłonić nas do wykonania zadania, którego nie chcieliśmy się podjąć.~ 
+@60151 = ~Serce Snów
+
+Spotkaliśmy Serce Snów, ducha zamieszkującego jaskinię. Poprosiło nas o pomoc w oczyszczeniu tego miejsca ze skażenia. Musimy odnaleźć pobliskie stado nieumarłych wilków i je zgładzić.~ 
+@60152 = ~Serce Snów
+
+Wilki zostały pokonane, a na dowód mamy głowę przywódcy stada. Powinniśmy wrócić do Serca Snów.~ 
+@60153 = ~Serce Snów
+
+Serce Snów poprosiło nas o odnalezienie rzadkiego Ziela duszoserca. Nie potrafiło powiedzieć, gdzie dokładnie rośnie, zasugerowało jednak, byśmy szukali w górzystych okolicach, być może na wschód stąd.~ 
+@60154 = ~Serce Snów
+
+Odnaleźliśmy Ziele duszoserca. Możemy teraz wrócić do Serca Snów i wreszcie oczyścić jaskinię ze skażenia.~ 
+@60155 = ~Serce Snów
+
+Zadania Serca Snów zdają się nie mieć końca. Stworzyliśmy strażnika, a potem duch poprosił nas o umieszczenie figurki na ołtarzu. Odmówiliśmy.~ 
+@60156 = ~Serce Snów
+
+Gdy strażnik znalazł się już na swoim miejscu, Serce Snów poprosiło nas o umieszczenie figurki na ołtarzu.~ 
+@60157 = ~Serce Snów
+
+Pokonaliśmy Ucieleśnienie skażenia, które pojawiło się po położeniu Ziela duszoserca na ołtarzu. Powinniśmy wrócić do Serca Snów i z nim porozmawiać.~ 
+@60158 = ~Serce Snów
+
+Jaskinia została oczyszczona ze skażenia. Serce Snów zapragnęło doznać czegoś więcej ze świata żywych i postanowiło wystawić nas na próbę w walce. Sprawa dobiegła końca, a duch spoczywa teraz w swojej jaskini, spokojny i zadowolony.~ 
+@60159 = ~Serce Snów
+
+Jaskinia została oczyszczona ze skażenia. Serce Snów zapragnęło doznać czegoś więcej ze świata żywych i postanowiło wystawić nas na próbę w walce. Zwyciężyliśmy, a duch zainteresował się książką opowiadającą o Martwej Trójce.~
+@60160 = ~Gliniane naczynie~
+@60161 = ~To proste naczynie z terakoty pokryto równą warstwą przezroczystego szkliwa. Obecnie jest puste.
+
+PARAMETRY:
+
+Waga: 5~
+@60162 = ~Napełnione gliniane naczynie~
+@60163 = ~To proste naczynie z terakoty pokryto równą warstwą przezroczystego szkliwa. Napełniłeś je wodą z wodospadu.
+
+PARAMETRY:
+
+Waga: 25~ ~To proste naczynie z terakoty pokryto równą warstwą przezroczystego szkliwa. Napełniłaś je wodą z wodospadu.
+
+PARAMETRY:
+
+Waga: 25~
+@60164 = ~Nasiono strażnika~
+@60165 = ~Serce Snów powierzyło ci to niezwykłe nasiono. Masz zasadzić je w ziemi przed wejściem do jego jaskini.
+
+PARAMETRY:
+
+Waga: 0~
+@60166 = ~Napełniasz gliniane naczynie wodą z wodospadu.~
+@60167 = ~Znajdujesz skrawek miękkiej, odsłoniętej ziemi i sadzisz w nim nasiono. Następnie podlewasz je wodą z glinianego naczynia.~
+@60168 = ~Naprawdę świetnie sobie radzisz z przywracaniem temu miejscu dawnego ładu, szamanie... Te plugawe wilki już nie żyją, a jaskinia została oczyszczona ze skażenia. Powinniśmy jednak zadbać o to, by żadne podobne stworzenia więcej nie niepokoiły naszego pięknego sanktuarium. Dlatego chciałbym stworzyć sobie strażnika.~ ~Naprawdę świetnie sobie radzisz z przywracaniem temu miejscu dawnego ładu, szamanko... Te plugawe wilki już nie żyją, a jaskinia została oczyszczona ze skażenia. Powinniśmy jednak zadbać o to, by żadne podobne stworzenia więcej nie niepokoiły naszego pięknego sanktuarium. Dlatego chciałbym stworzyć sobie strażnika.~
+@60169 = ~Strażnika?~
+@60170 = ~Ech, oczywiście, że jest jeszcze coś do zrobienia. Zaczynam mieć wrażenie, że chcesz mnie tu zatrzymać na dobre.~
+@60171 = ~Mam dość wykonywania twoich poleceń. Nie. To zabiera mi zbyt wiele cennego czasu.~
+@60172 = ~Tak. Właśnie strażnika.~
+@60173 = ~Chcę przede wszystkim, by to miejsce było bezpieczne i pozostało w doskonałym stanie, szamanie. Na to właśnie zasługuje. I my również.~ ~Chcę przede wszystkim, by to miejsce było bezpieczne i pozostało w doskonałym stanie, szamanko. Na to właśnie zasługuje. I my również.~
+@60174 = ~Proszę, oto niezwykłe nasiono. Chcę, byś zasadził je przed wejściem, tam, gdzie po raz pierwszy spotkałeś kopaczy. Jest tam idealne miejsce, między obecnym wejściem a starym, które teraz właściwie... nie nadaje się do użytku.~ ~Proszę, oto niezwykłe nasiono. Chcę, byś zasadziła je przed wejściem, tam, gdzie po raz pierwszy spotkałaś kopaczy. Jest tam idealne miejsce, między obecnym wejściem a starym, które teraz właściwie... nie nadaje się do użytku.~
+@60175 = ~Potem je podlej. Będziesz potrzebować możliwie najświeższej wody. Gdzieś tu było jakieś naczynie... ach! Tutaj! I wiem, skąd wziąć taką wodę. W pobliżu jest wodospad. Podstaw pod niego naczynie, napełnij je, a potem podlej nasiono i patrz, jak dzieją się cuda!~
+@60176 = ~Świetnie poradziłeś sobie z poprzednimi zadaniami, więc proszę, nie rezygnuj jeszcze. Już prawie skończyliśmy.~ ~Świetnie poradziłaś sobie z poprzednimi zadaniami, więc proszę, nie rezygnuj jeszcze. Już prawie skończyliśmy.~
+@60177 = ~Już prawie skończyliśmy. Proszę, przemyśl to jeszcze. Zaczerpnij świeżego powietrza i wróć do mnie. Nie powinniśmy jeszcze kończyć naszej współpracy, szamanie. Byłoby naprawdę szkoda...~ ~Już prawie skończyliśmy. Proszę, przemyśl to jeszcze. Zaczerpnij świeżego powietrza i wróć do mnie. Nie powinniśmy jeszcze kończyć naszej współpracy, szamanko. Byłoby naprawdę szkoda...~
+@60178 = ~Już czuję, jak korzenie strażnika zagłębiają się w miękkiej ziemi. Dziękuję ci, szamanie.~ ~Już czuję, jak korzenie strażnika zagłębiają się w miękkiej ziemi. Dziękuję ci, szamanko.~
+@60179 = ~Witaj ponownie, szamanie. Przemyślałeś sprawę strażnika?~ ~Witaj ponownie, szamanko. Przemyślałaś sprawę strażnika?~
+@60180 = ~Nie. Nie zmieniłem zdania.~ ~Nie. Nie zmieniłam zdania.~
+@60181 = ~Chyba mogę cię wysłuchać.~
+@60182 = ~Witaj ponownie, szamanie. Znalazłeś wodospad?~ ~Witaj ponownie, szamanko. Znalazłaś wodospad?~
+@60183 = ~Jeszcze nie. Wrócę, kiedy go znajdę.~
+@60184 = ~Nie mogę go znaleźć.~
+@60185 = ~Będę czekał na twój powrót.~
+@60186 = ~Rusz na południowy wschód. Tam znajdziesz wodospad, a w pobliżu także driadę i jej drzewo.~
+@60187 = ~Po prostu nabierz wody u szczytu wodospadu.~
+@60188 = ~Serce Snów
+
+Stado wilków zostało już pokonane, ale Serce Snów najwyraźniej chce, byśmy dalej tańczyli, jak nam zagra. Tym razem będzie musiało poczekać.~ 
+@60189 = ~Serce Snów
+
+Po pokonaniu stada wilków Serce Snów poprosiło nas o stworzenie strażnika przed jaskinią. Mamy nasiono, ale najpierw musimy napełnić gliniane naczynie wodą z wodospadu na południowym wschodzie.~ 
+@60190 = ~Serce Snów
+
+Odnaleźliśmy wodospad i napełniliśmy gliniane naczynie czystą źródlaną wodą. Powinniśmy wrócić na stanowisko archeologiczne.~ 
+@60191 = ~Serce Snów
+
+Nasiono zostało zasadzone i podlane. Powinniśmy wrócić do Serca Snów.~ 
+@60192 = ~Strażnik Serca Snów~
+@60193 = ~U szczytu wodospadu znajduje się czysta woda. Tutaj powinieneś napełnić gliniane naczynie.~ ~U szczytu wodospadu znajduje się czysta woda. Tutaj powinnaś napełnić gliniane naczynie.~ /////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\ /////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\ /////                                                  \\\\\ ///// Monk - Restoring Saiai no Hito                   \\\\\ /////                                                  \\\\\ /////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\ /////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
+
+
+
+
+
+
+
+
+
+@70006 = ~Taki amulet zwykle ukrywa się w rękojeści katany, tuż pod skórzanym oplotem. Ten konkretny egzemplarz wygląda na bardzo stary.
+
+PARAMETRY:
+
+Waga: 0~
+
+@70008 = ~Wygląda na rękojeść złamanej katany. Być może jest częścią Saiai no Hito, słynnego kozakurańskiego miecza wykonanego przez Ne Kurosunę z myślą o innym mnichu, Shiroume Yakuchim.
+
+Być może wciąż da się go naprawić... jeśli uda się odnaleźć ostrze.
+
+PARAMETRY:
+
+Waga: 1~
+
+@70010 = ~Wygląda na ostrze złamanej katany. Być może jest częścią Saiai no Hito, słynnego kozakurańskiego miecza wykonanego przez Ne Kurosunę z myślą o innym mnichu, Shiroume Yakuchim.
+
+Być może wciąż da się go naprawić... jeśli uda się odnaleźć rękojeść.
+
+PARAMETRY:
+
+Waga: 2~
+
+@70012 = ~Te bransolety powstały w Kozakurze. Są ciepłe w dotyku i choć bardzo lekkie, sprawiają wrażenie niezwykle wytrzymałych. Zaklęła je potężna kapłanka imieniem Ume, nosząca imię jednego z najsłodszych owoców Kozakury. Pomagają zachować jasność i równowagę umysłu nawet wtedy, gdy gniew próbuje przejąć kontrolę nad mnichem. W walce prowadzą też jego ciosy, zwiększając ich celność.
+
+PARAMETRY:
+
+Specjalne:
+– TraK0 w walce wręcz: +2
+– Niewrażliwość na szał
+
+Waga: 1~
+
+@70014 = ~Miecz ten znany jest jako Saiai no Hito. Stworzył go Ne Kurosuna, dawny członek Klasztoru Saku. Należał do pierwszych mnichów, którzy do niego wstąpili, i przez wiele lat pobierał tam nauki. Słynął z bystrego umysłu i pełnych gracji technik. Był też niezwykle silny, prawdopodobnie należał do najsilniejszych mnichów Klasztoru Saku w czasach, gdy jeszcze w nim przebywał.
+
+W dziesiątym roku pobytu w klasztorze zaczął darzyć uczuciem Shiroume Yakuchiego, innego z tamtejszych mnichów. Choć Ne można było nazwać mistrzem dyscypliny, ciała i strategii, na coś takiego nie był przygotowany. Jego poprzedni ukochany zginął z rąk bandytów. Ne nie spodziewał się, że jeszcze kiedykolwiek obdarzy kogoś podobnym uczuciem, a już na pewno nie kogoś z tego samego klasztoru. Budziło to w nim niepokój i rozdzierało między dawną a nową miłością. Nie wiedział, czy powinien kiedykolwiek wyznać Shiroume, co do niego czuje. Co, jeśli ten nie zdoła odwzajemnić jego uczuć? Zmieniłoby to ich przyjaźń? I czy nie byłaby to zdrada wobec jego dawnego ukochanego?
+
+Po kilku miesiącach Ne uznał, że jeśli chce zrozumieć swoje uczucia i zdecydować, co z nimi począć, musi opuścić klasztor. Potrzebował samotności, by rozmyślać, modlić się o odpowiedzi i szukać oświecenia. Ponieważ lubił medytować podczas pracy, zaczął wykuwać miecze. Z czasem doprowadziło go to do stworzenia tej właśnie broni: Saiai no Hito. Miecz miał być podarunkiem dla Shiroume, gdyż Ne doszedł do wniosku, że spokój można osiągnąć jedynie dzięki szczerości. Miał nadzieję, że... być może mistrz Yakuchi go zrozumie, da im szansę albo przynajmniej pomoże ocalić ich przyjaźń. Ne uznał, że byłoby to zdradą jego dawnej miłości. Wciąż szanował swoją przeszłość. Wciąż o niej pamiętał.
+
+Saiai no Hito miało być symbolem miłości, więzi i oświecenia. Ne Kurosuna został jednak zabity w drodze powrotnej do klasztoru. Ostrze przepadło i trudno powiedzieć, jak ono... a właściwie jego części trafiły na Wybrzeże Mieczy. To właśnie tam miecz został ponownie wykuty i odzyskał dawną świetność.
+
+Magia zaklęta w tym mieczu miała wspomagać jego właściciela i zapewniać mu znaczną przewagę w walce. Jeśli wierzyć opowieściom, miała również chronić serce mnicha, by już nigdy nie zostało zdruzgotane ani złamane.
+
+PARAMETRY:
+
+Właściwości ładunków:
+– Raz dziennie, po użyciu przez mnicha, zapewnia +1 atak na rundę oraz +10% odporności na obrażenia obuchowe na 3 tury
+
+Specjalne:
+– Traktowana jako broń +3
+
+Obrażenia: 1k10 +1, +1 od ognia
+TraK0: +1
+Typ obrażeń: sieczne
+Opóźnienie: 3
+Rodzaj biegłości: katana
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 6
+
+Waga: 5~
+
+@70016 = ~Pierścień ten znany jest jako Grzywa Inoshishiego. Osoby znające język Kozakury wiedzą, że „inoshishi” oznacza „dzika”.
+
+PARAMETRY:
+
+Specjalne:
+– Klasa Pancerza: +1 przeciw broniom obuchowym
+
+Waga: 0~
+
+/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
+/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
+/////                                                  \\\\\
+///// The Calling - Thief's Quest                      \\\\\
+/////                                                  \\\\\
+/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
+/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\/////\\\\\
+
+@80009 = ~Ta magiczna maczuga jest zimna w dotyku. Wyraźnie zaklęto ją tak, by zadawała dodatkowe obrażenia i powodowała odmrożenia. W drewnie wyryto niewielkie serce, a obok napis: „Lulu + Grong”. Być może broń wykonano z gałęzi, która miała być symbolem miłości, lecz... uczucie nie przetrwało.
+
+PARAMETRY:
+
+Specjalne:
+– 75% szans na zadanie dodatkowego 1 obrażenia od zimna przy trafieniu
+
+Obrażenia: 1k6 +1
+TraK0: +1
+Typ obrażeń: obuchowe
+Opóźnienie: 3
+Rodzaj biegłości: maczuga
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 5
+
+Waga: 2~
+
+@80012 = ~Ten amulet przypomina nieco inny, znany jako „Utracony dar”. Oba pozwalają właścicielowi miotać potężnymi ognistymi pociskami, jednak ten jest również... przeklęty. Utrudnia skupienie myśli i sprawia, że nawet całkiem jasna rozmowa może nagle stać się trudna do śledzenia.
+
+PARAMETRY:
+
+Właściwości ładunków:
+– Pociski
+Obrażenia: 6k6 od ognia (połowa po rzucie obronnym przeciw czarom)
+Zasięg: 15 metrów
+Obszar działania: w promieniu 5 metrów
+
+Specjalne:
+– Inteligencja: -2
+– Można zdjąć wyłącznie za pomocą czaru Zdjęcie klątwy
+
+Waga: 1~
+
+@80015 = ~Chichocząca stara śliwka została stworzona przez zieloną wiedźmę z Wybrzeża Mieczy. To potężna broń, niezwykle ostra i niebezpieczna, lecz każdy, kto zechce się nią posługiwać, będzie musiał przywyknąć do jej kapryśnego charakteru. Ostrze potrafi chronić właściciela, ale wystarczy chwycić je nie tak, jak trzeba, albo potraktować zbyt obcesowo, a odbierze część tej ochrony. Jeśli zaś nie będzie już czego odbierać, może nawet osłabić tego, kto je dzierży.
+
+PARAMETRY:
+
+Specjalne:
+– Odporność na magię: +6%
+– Można zdjąć wyłącznie za pomocą czaru Zdjęcie klątwy
+– 10% szans przy trafieniu na obniżenie odporności na magię właściciela o 2% na 3 rundy. Ta złośliwa klątwa niezwykle bawi broń, więc za każdym razem, gdy zadziała, sztylet wybuchnie śmiechem... co może być dość irytujące i, mówiąc wprost, zwyczajnie bezczelne
+
+Obrażenia: 1k4 +2
+TraK0: +2
+Typ obrażeń: kłute
+Opóźnienie: 1
+Rodzaj biegłości: sztylet
+Typ broni: 1-ręczna
+
+Waga: 1~
+
+@80018 = ~Ten przeklęty pierścień znany jest jako Pierścień śmierdzących stóp. Stworzył go sembijski bard, który chciał zrobić kawał swojemu przyjacielowi. Podarował mu pierścień, ale... z jakiegoś powodu tamten nadal go nosił i twierdził, że bardzo mu się podoba. Doprawdy osobliwy jegomość.
+
+PARAMETRY:
+
+Specjalne:
+– Charyzma: -1
+– Krycie się w cieniu: -5%
+– Można zdjąć wyłącznie za pomocą czaru Zdjęcie klątwy
+
+Waga: 0~
+
+@80020 = ~Bdharlanie,
+
+rozumiem, że chcesz dołączyć do naszej grupy. Kto wie, może się w niej odnajdziesz. Narlen pewnie jednak zechce najpierw sprawdzić, czy się nadajesz. Zależy mu na tym, by nowi nie tchórzyli i by można było na nich liczyć, kiedy zrobi się gorąco.
+
+Tylko pamiętaj! Jeśli do ciebie podejdzie, NIGDY nie komentuj sposobu, w jaki mówi. My już się przyzwyczailiśmy, ale on jest na tym punkcie naprawdę przewrażliwiony. Jeśli dobrze wam się będzie razem pracowało, może trafi ci się pierwsza okazja, by zarobić parę monet.
+
+Pozdrawiam,
+Przyjaciel~
+
+@80023 = ~Ten zestaw magicznych wytrychów z pewnością przyda się każdemu, kto chce jak najszybciej uporać się z zamkiem i zniknąć z... miejsca, w którym akurat dokonuje skoku.
+
+PARAMETRY:
+
+Właściwości ładunków:
+– Otwarcie, raz dziennie
+
+Specjalne:
+– Otwieranie zamków: +10%
+
+Waga: 0~
+
+@100002 = ~Ta niewielka brązowa odznaka zawieszona jest na delikatnym, cienkim łańcuszku. Znaleziono ją przy zwłokach bandyty i być może właściwy kupiec zechce za nią dobrze zapłacić.
+
+PARAMETRY:
+
+Waga: 0~

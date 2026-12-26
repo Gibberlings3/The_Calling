@@ -54,6 +54,8 @@ COPY ~thecalling/2da/cd41sha.2da~  ~override~
 						
 ADD_JOURNAL TITLE (@60147) @60148 @60149 @60150 @60151 @60152 @60153 @60154 @60155 @60156 @60157 @60158 @60159 @60188 @60189 @60190 @60191
 
+LAF HANDLE_AUDIO STR_VAR audio_path = ~thecalling/audio/60~ oggdec_path = ~thecalling/audio~ sox_path = ~thecalling/audio~ END // textscreen, audio
+
 /////                                                  \\\\\
 ///// area work                                        \\\\\
 /////                                                  \\\\\
